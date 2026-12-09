@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Google Sheets CMS Setup &amp; Live Tester | HP Exam Hub</title>
+  <meta name="description" content="Connect a public Google Sheet to HP Exam Hub on GitHub Pages to update mock tests, questions, govt jobs, books, papers, and all site links without editing HTML." />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" href="/assets/logo.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+
+<body class="bg-gray-100 text-gray-800 font-nunito">
+  <div id="header-placeholder"></div>
+
+  <section class="bg-gradient-to-r from-blue-700 to-blue-900 text-white py-12 text-center">
+    <div class="max-w-4xl mx-auto px-4">
+      <h1 class="text-3xl sm:text-4xl font-bold mb-3">Google Sheets Live Database &amp; Link Manager</h1>
+      <p class="text-lg text-blue-100">Update Mock Tests, Govt Jobs, Books, Papers &amp; Every Website Link on GitHub Pages from Google Sheets</p>
+    </div>
+  </section>
+
+  <main class="max-w-6xl mx-auto px-4 py-10 space-y-8">
+
+    <!-- 4-Step Setup -->
+    <section class="bg-white rounded-xl shadow p-6 sm:p-8">
+      <h2 class="text-2xl font-bold text-blue-800 mb-4">How to Connect Your Google Sheet</h2>
+      <ol class="list-decimal list-inside space-y-3 text-gray-700">
+        <li>Create a Google Sheet with tabs named <strong>exactly</strong> (all lowercase): <code>exams</code>, <code>mock_tests</code>, <code>questions</code>, <code>jobs</code>, <code>books</code>, <code>papers</code>, <code>links</code>, and <code>settings</code>.</li>
+        <li>Click <strong>Share → General access → Anyone with the link (Viewer)</strong>.</li>
+        <li>Paste your <strong>full Google Sheet Share link</strong> (or just the Sheet ID) into the Live Tester below and click <strong>Test All 8 Tabs</strong> to check for any column typos (for example, <code>settings</code> cell <code>A1</code> must be <code>key</code>, not <code>d</code>).</li>
+        <li>Paste that Sheet ID (or full share URL) into <code>googleSheetId</code> inside <code>/assets/sheet-config.js</code> and commit to GitHub. Your live GitHub Pages site will immediately read updates from Google Sheets!</li>
+      </ol>
+    </section>
+
+    <!-- Live Connection Tester -->
+    <section class="bg-white rounded-xl shadow p-6 sm:p-8">
+      <h2 class="text-2xl font-bold text-blue-800 mb-3">🔌 Live Google Sheet Diagnostic &amp; Tester</h2>
+      <p class="text-sm text-gray-600 mb-4">Paste either your <strong>full Google Sheet Share link</strong> (e.g. <code>https://docs.google.com/spreadsheets/d/.../edit?usp=sharing</code>) or just the <strong>Sheet ID</strong>.</p>
+      <div class="flex flex-col sm:flex-row gap-3 mb-4">
+        <input type="text" id="test-sheet-id" placeholder="Paste Google Sheet Share URL or Sheet ID"
+          class="flex-1 p-3 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+        <select id="test-tab-name" class="p-3 border border-gray-300 rounded-lg text-sm bg-white">
+          <option value="exams">exams</option>
+          <option value="mockTests">mock_tests</option>
+          <option value="questions">questions</option>
+          <option value="jobs">jobs</option>
+          <option value="books">books</option>
+          <option value="papers">papers</option>
+          <option value="links">links</option>
+          <option value="settings">settings</option>
+        </select>
+        <button type="button" id="run-sheet-test-btn"
+          class="bg-blue-600 hover:bg-blue-700 text-white font-bold px-5 py-3 rounded-lg text-sm transition">
+          Test Tab
+        </button>
+        <button type="button" id="run-all-tabs-btn"
+          class="bg-green-600 hover:bg-green-700 text-white font-bold px-5 py-3 rounded-lg text-sm transition">
+          Test All 8 Tabs
+        </button>
+      </div>
+      <div id="config-snippet-box" class="hidden mb-4 bg-blue-50 border border-blue-200 rounded-lg p-3 text-xs text-blue-900">
+        Copy this line into <code>/assets/sheet-config.js</code>: <code id="config-snippet-code" class="font-bold select-all"></code>
+      </div>
+      <pre id="sheet-test-output" class="bg-gray-900 text-green-300 text-xs p-4 rounded-lg overflow-x-auto hidden whitespace-pre-wrap"></pre>
+    </section>
+
+    <!-- Full Pre-filled Data Export -->
+    <section class="bg-blue-50 border border-blue-200 rounded-xl p-6 sm:p-8">
+      <h2 class="text-2xl font-bold text-blue-800 mb-2">🚀 Export Complete Current Site Data to CSV</h2>
+      <p class="text-sm text-gray-700 mb-4">Instead of typing 7 exams, 35 mock tests, 183 questions, and all 40+ links manually, download the full pre-filled CSVs and import them directly into Google Sheets (<strong>File → Import → Replace current sheet</strong>).</p>
+      <div class="flex flex-wrap gap-3" id="full-export-buttons">
+        <button type="button" data-full-export="exams" class="bg-white border border-blue-600 text-blue-700 hover:bg-blue-600 hover:text-white font-bold px-4 py-2 rounded-lg text-xs transition">Export All 7 Exams CSV</button>
+        <button type="button" data-full-export="mock_tests" class="bg-white border border-blue-600 text-blue-700 hover:bg-blue-600 hover:text-white font-bold px-4 py-2 rounded-lg text-xs transition">Export All 35 Mock Tests CSV</button>
+        <button type="button" data-full-export="questions" class="bg-white border border-blue-600 text-blue-700 hover:bg-blue-600 hover:text-white font-bold px-4 py-2 rounded-lg text-xs transition">Export All 183 Questions CSV</button>
+        <button type="button" data-full-export="jobs" class="bg-white border border-blue-600 text-blue-700 hover:bg-blue-600 hover:text-white font-bold px-4 py-2 rounded-lg text-xs transition">Export Jobs CSV</button>
+        <button type="button" data-full-export="books" class="bg-white border border-blue-600 text-blue-700 hover:bg-blue-600 hover:text-white font-bold px-4 py-2 rounded-lg text-xs transition">Export Books CSV</button>
+        <button type="button" data-full-export="papers" class="bg-white border border-blue-600 text-blue-700 hover:bg-blue-600 hover:text-white font-bold px-4 py-2 rounded-lg text-xs transition">Export Papers CSV</button>
+        <button type="button" data-full-export="links" class="bg-white border border-blue-600 text-blue-700 hover:bg-blue-600 hover:text-white font-bold px-4 py-2 rounded-lg text-xs transition">Export All Site Links CSV</button>
+      </div>
+    </section>
+
+    <!-- Sample CSV Downloads -->
+    <section class="bg-white rounded-xl shadow p-6 sm:p-8">
+      <h2 class="text-2xl font-bold text-blue-800 mb-4">📥 Starter Sample CSV Templates (Exact Required Headers)</h2>
+      <p class="text-sm text-gray-600 mb-6">Make sure row 1 of each tab matches these exact column headers.</p>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4" id="csv-templates-grid"></div>
+    </section>
+  </main>
+
+  <div id="footer-placeholder"></div>
+  <script src="/load-components.js"></script>
+  <script src="/assets/sheet-config.js"></script>
+  <script src="/assets/sheet-db.js"></script>
+  <script>
+    (function () {
+      var EXPECTED_HEADERS = {
+        exams: ['exam_id', 'name', 'category', 'description', 'badge', 'duration_minutes', 'negative_marking', 'active'],
+        mockTests: ['exam_id', 'test_id', 'test_number', 'title', 'subtitle', 'duration_minutes', 'active'],
+        questions: ['exam_id', 'test_id', 'question_id', 'section', 'question_text', 'option_a', 'option_b', 'option_c', 'option_d', 'correct_index', 'explanation'],
+        jobs: ['id', 'title', 'department', 'category', 'badge', 'start_date', 'last_date', 'total_posts', 'stipend_or_pay', 'detail_url', 'active'],
+        books: ['id', 'title', 'author', 'category', 'price', 'exam_tags', 'description', 'affiliate_url', 'active'],
+        papers: ['id', 'title', 'category', 'year', 'description', 'url', 'action_label', 'active'],
+        links: ['key', 'label', 'url', 'category', 'active'],
+        settings: ['key', 'value']
+      };
+
+      var TEMPLATES = [
+        {
+          name: 'exams.csv',
+          tab: 'exams',
+          desc: 'Add or edit exams (5 mock tests per exam)',
+          csv: 'exam_id,name,category,description,badge,duration_minutes,negative_marking,active\nhp-police,HP Police Constable,Police & Defense,HP GK Reasoning Maths Hindi & Science,5 Free Mock Tests,20,0,TRUE\n'
+        },
+        {
+          name: 'mock_tests.csv',
+          tab: 'mock_tests',
+          desc: 'Add Mock Test 1–5 rows under any exam_id',
+          csv: 'exam_id,test_id,test_number,title,subtitle,duration_minutes,active\nhp-police,police-1,1,Mock Test 1: Full Syllabus,HP GK & Reasoning,20,TRUE\n'
+        },
+        {
+          name: 'questions.csv',
+          tab: 'questions',
+          desc: 'Add MCQs with options A-D, correct index (0-3 or A-D) & explanation',
+          csv: 'exam_id,test_id,question_id,section,question_text,option_a,option_b,option_c,option_d,correct_index,explanation\nhp-police,police-1,q1,HP GK,Which river is known as Askini in Vedic texts?,Satluj,Beas,Chenab,Ravi,2,Chenab is called Askini in Vedic texts.\n'
+        },
+        {
+          name: 'jobs.csv',
+          tab: 'jobs',
+          desc: 'Add new HP Govt Job rows (auto-renders on notifications/govt.html)',
+          csv: 'id,title,department,category,badge,start_date,last_date,total_posts,stipend_or_pay,detail_url,active\nhp-patwari-2027,HP Patwari Recruitment 2027,Revenue Dept,Patwari,New,01/02/2027,28/02/2027,530,As per HP Govt,https://hprca.hp.gov.in,TRUE\n'
+        },
+        {
+          name: 'books.csv',
+          tab: 'books',
+          desc: 'Manage Amazon/Flipkart affiliate book cards across all pages',
+          csv: 'id,title,author,category,price,exam_tags,description,affiliate_url,active\nhp-gk-balokhra,The Wonderland Himachal Pradesh,Jagmohan Balokhra,HP GK,Check Price,"all,has,police,patwari",Most trusted HP GK reference book.,https://www.amazon.in/dp/B000000000?tag=YOUR_TAG,TRUE\n'
+        },
+        {
+          name: 'papers.csv',
+          tab: 'papers',
+          desc: 'Add downloadable paper PDFs & practice links to Previous Year Papers',
+          csv: 'id,title,category,year,description,url,action_label,active\nhas-2025,HAS Prelims 2025 Paper,HPPSC Exams,2025,Solved GS Paper with answer key,/mock-tests/index.html?exam=hppsc-has,Attempt Online,TRUE\n'
+        },
+        {
+          name: 'links.csv',
+          tab: 'links',
+          desc: 'Control EVERY portal, paper PDF, nav & social link across the site',
+          csv: 'key,label,url,category,active\ntelegram_channel,Telegram Channel,https://t.me/hpexamhub,social,TRUE\nportal_hppsc,HPPSC Official Portal,https://www.hppsc.hp.gov.in/,portal,TRUE\npaper_has_2023,HAS Prelims 2023,https://drive.google.com/file/d/EXAMPLE/view,paper,TRUE\n'
+        },
+        {
+          name: 'settings.csv',
+          tab: 'settings',
+          desc: 'Control UPI ID, Telegram URL, Form Help & Sponsor (A1 MUST be key)',
+          csv: 'key,value\nupiId,yourname@okicici\nupiName,HP Exam Hub\ntelegramUrl,https://t.me/hpexamhub\nsponsorEnabled,FALSE\nsponsorTitle,Shimla Study Circle\nsponsorDescription,Offline & online batches for HAS & Allied Services.\nsponsorUrl,https://example.com\n'
+        }
+      ];
+
+      function csvCell(v) {
+        var s = String(v === undefined || v === null ? '' : v);
+        if (/[",\n\r]/.test(s)) {
+          return '"' + s.replace(/"/g, '""') + '"';
+        }
+        return s;
+      }
+
+      function toCsv(headers, rows) {
+        var lines = [headers.map(csvCell).join(',')];
+        rows.forEach(function (r) {
+          lines.push(headers.map(function (h) { return csvCell(r[h]); }).join(','));
+        });
+        return lines.join('\n') + '\n';
+      }
+
+      function downloadCsv(filename, csvText) {
+        var blob = new Blob([csvText], { type: 'text/csv;charset=utf-8;' });
+        var a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = filename;
+        a.click();
+      }
+
+      var grid = document.getElementById('csv-templates-grid');
+      grid.innerHTML = TEMPLATES.map(function (t, idx) {
+        return (
+          '<div class="border border-gray-200 rounded-xl p-4 bg-gray-50 flex flex-col justify-between">' +
+            '<div>' +
+              '<p class="text-xs font-bold text-blue-700 uppercase">Tab: ' + t.tab + '</p>' +
+              '<h3 class="font-bold text-gray-900 mt-1 mb-1">' + t.name + '</h3>' +
+              '<p class="text-xs text-gray-600 mb-4">' + t.desc + '</p>' +
+            '</div>' +
+            '<button type="button" data-tpl-idx="' + idx + '" class="dl-csv-btn w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 px-3 rounded-lg text-xs transition">' +
+              'Download ' + t.name +
+            '</button>' +
+          '</div>'
+        );
+      }).join('');
+
+      document.querySelectorAll('.dl-csv-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var tpl = TEMPLATES[parseInt(this.getAttribute('data-tpl-idx'), 10)];
+          downloadCsv(tpl.name, tpl.csv);
+        });
+      });
+
+      document.querySelectorAll('[data-full-export]').forEach(function (btn) {
+        btn.addEventListener('click', async function () {
+          var type = this.getAttribute('data-full-export');
+          if (type === 'exams' || type === 'mock_tests' || type === 'questions') {
+            var res = await fetch('/data/mock-tests.json');
+            var data = await res.json();
+            if (type === 'exams') {
+              var rows = data.exams.map(function (e) {
+                return {
+                  exam_id: e.id, name: e.name, category: e.category, description: e.description,
+                  badge: e.badge, duration_minutes: e.durationMinutes, negative_marking: e.negativeMarking, active: 'TRUE'
+                };
+              });
+              downloadCsv('hpexamhub-all-exams.csv', toCsv(EXPECTED_HEADERS.exams, rows));
+            } else if (type === 'mock_tests') {
+              var rows = [];
+              data.exams.forEach(function (e) {
+                (e.tests || []).forEach(function (t) {
+                  rows.push({
+                    exam_id: e.id, test_id: t.id, test_number: t.number, title: t.title,
+                    subtitle: t.subtitle, duration_minutes: t.durationMinutes, active: 'TRUE'
+                  });
+                });
+              });
+              downloadCsv('hpexamhub-all-mock-tests.csv', toCsv(EXPECTED_HEADERS.mockTests, rows));
+            } else {
+              var rows = [];
+              data.exams.forEach(function (e) {
+                (e.tests || []).forEach(function (t) {
+                  (t.questions || []).forEach(function (q) {
+                    rows.push({
+                      exam_id: e.id, test_id: t.id, question_id: q.id, section: q.section,
+                      question_text: q.text, option_a: q.options[0] || '', option_b: q.options[1] || '',
+                      option_c: q.options[2] || '', option_d: q.options[3] || '',
+                      correct_index: q.correct, explanation: q.explanation || ''
+                    });
+                  });
+                });
+              });
+              downloadCsv('hpexamhub-all-questions.csv', toCsv(EXPECTED_HEADERS.questions, rows));
+            }
+            return;
+          }
+          var jsonPath = '/data/' + type + '.json';
+          var r = await fetch(jsonPath);
+          var list = await r.json();
+          downloadCsv('hpexamhub-' + type + '.csv', toCsv(EXPECTED_HEADERS[type], list));
+        });
+      });
+
+      // Pre-fill configured sheetId if already set
+      var inputEl = document.getElementById('test-sheet-id');
+      if (window.HPEXAMHUB_CONFIG && window.HPEXAMHUB_CONFIG.googleSheetId) {
+        inputEl.value = window.HPEXAMHUB_CONFIG.googleSheetId;
+      }
+
+      function validateHeaders(tabKey, rows) {
+        if (!rows || !rows.length) return ['No data rows found (check tab name spelling or add at least 1 data row under headers).'];
+        var actual = Object.keys(rows[0]);
+        var expected = EXPECTED_HEADERS[tabKey] || [];
+        var missing = expected.filter(function (col) { return actual.indexOf(col) === -1; });
+        var warnings = [];
+        if (missing.length) {
+          warnings.push('Missing/misspelled column header(s): ' + missing.join(', ') + ' (found: ' + actual.join(', ') + ')');
+        }
+        return warnings;
+      }
+
+      async function runSingleTest(rawInput, tabKey) {
+        var sheetId = SheetDB.extractSheetId(rawInput);
+        var snippetBox = document.getElementById('config-snippet-box');
+        var snippetCode = document.getElementById('config-snippet-code');
+        if (sheetId) {
+          snippetBox.classList.remove('hidden');
+          snippetCode.textContent = 'googleSheetId: "' + sheetId + '",';
+        }
+        var rows = await SheetDB.fetchSheetTab(tabKey, sheetId, { bypassCache: true });
+        var meta = SheetDB.getLastMeta(tabKey) || {};
+        return { sheetId: sheetId, tabKey: tabKey, rows: rows, meta: meta };
+      }
+
+      document.getElementById('run-sheet-test-btn').addEventListener('click', async function () {
+        var rawInput = inputEl.value.trim();
+        var tabKey = document.getElementById('test-tab-name').value;
+        var out = document.getElementById('sheet-test-output');
+        out.classList.remove('hidden');
+        if (!rawInput) {
+          out.textContent = 'Please paste your Google Sheet Share URL or Sheet ID first.';
+          return;
+        }
+        out.textContent = 'Fetching tab "' + tabKey + '" from Google Sheets (bypassing cache)...';
+        var res = await runSingleTest(rawInput, tabKey);
+        if (!res.rows) {
+          out.textContent = 'ERROR connecting to tab "' + tabKey + '":\n' +
+            'Extracted Sheet ID: ' + (res.sheetId || '(invalid)') + '\n' +
+            'Fetched URL: ' + (res.meta.url || 'N/A') + '\n' +
+            'Reason: ' + (res.meta.message || 'Check sharing permission: Anyone with the link (Viewer).');
+          return;
+        }
+        var warnings = validateHeaders(tabKey, res.rows);
+        out.textContent =
+          'SUCCESS! Extracted Sheet ID: ' + res.sheetId + '\n' +
+          'Loaded ' + res.rows.length + ' row(s) from "' + tabKey + '"\n' +
+          (warnings.length ? '\n⚠️ HEADER WARNING:\n- ' + warnings.join('\n- ') + '\n' : '✅ All headers look valid!\n') +
+          '\nSample Rows:\n' + JSON.stringify(res.rows.slice(0, 3), null, 2);
+      });
+
+      document.getElementById('run-all-tabs-btn').addEventListener('click', async function () {
+        var rawInput = inputEl.value.trim();
+        var out = document.getElementById('sheet-test-output');
+        out.classList.remove('hidden');
+        if (!rawInput) {
+          out.textContent = 'Please paste your Google Sheet Share URL or Sheet ID first.';
+          return;
+        }
+        var tabKeys = ['exams', 'mockTests', 'questions', 'jobs', 'books', 'papers', 'links', 'settings'];
+        out.textContent = 'Testing all 8 tabs...\n';
+        var report = [];
+        for (var i = 0; i < tabKeys.length; i++) {
+          var k = tabKeys[i];
+          var res = await runSingleTest(rawInput, k);
+          if (!res.rows) {
+            report.push('❌ ' + k + ': FAILED (' + (res.meta.message || 'not readable') + ')');
+          } else {
+            var w = validateHeaders(k, res.rows);
+            if (w.length) {
+              report.push('⚠️ ' + k + ': Connected (' + res.rows.length + ' rows) — ' + w.join('; '));
+            } else {
+              report.push('✅ ' + k + ': OK (' + res.rows.length + ' rows, all headers valid)');
+            }
+          }
+        }
+        out.textContent = 'Extracted Sheet ID: ' + SheetDB.extractSheetId(rawInput) + '\n\n' + report.join('\n');
+      });
+    })();
+  </script>
+</body>
+
+</html>

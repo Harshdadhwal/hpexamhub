@@ -1,0 +1,102 @@
+[
+  {
+    "id": "jbt-2025-interactive",
+    "title": "HP JBT Entrance 2025 Full Paper & Interactive Mock Test",
+    "category": "Teaching Exams",
+    "year": "2025",
+    "description": "100 Questions with instant scoring & Hindi/English/Maths/HP GK explanations.",
+    "url": "/entrance-exams/jbt/jbt-papers/jbt-2025.html",
+    "action_label": "Attempt Online",
+    "active": "true"
+  },
+  {
+    "id": "jbt-guide",
+    "title": "HP JBT Entrance Complete Syllabus, Pattern & Cutoff Guide",
+    "category": "Teaching Exams",
+    "year": "2025",
+    "description": "Section-wise Hindi, English, Numerical Ability & HP GK preparation guide.",
+    "url": "/entrance-exams/jbt/jbt.html",
+    "action_label": "View Guide",
+    "active": "true"
+  },
+  {
+    "id": "bed-entrance",
+    "title": "HPU / SPU B.Ed Entrance Exam Papers & Guide",
+    "category": "Teaching Exams",
+    "year": "2024",
+    "description": "Previous year papers, syllabus and seat breakdown for HP B.Ed entrance.",
+    "url": "/entrance-exams/bed/bed.html",
+    "action_label": "View Guide",
+    "active": "true"
+  },
+  {
+    "id": "mca-entrance",
+    "title": "HPU MCA Entrance Previous Year Question Papers",
+    "category": "Entrance Exams",
+    "year": "2024",
+    "description": "Computer Science, Mathematics & Reasoning entrance papers for HPU Shimla.",
+    "url": "/entrance-exams/mca/mca.html",
+    "action_label": "View Papers",
+    "active": "true"
+  },
+  {
+    "id": "bsc-1-maths",
+    "title": "BSc 1st Year Mathematics Previous Year Papers (HPU)",
+    "category": "College Exams",
+    "year": "2024",
+    "description": "Differential Calculus, Algebra & Matrices previous year question papers.",
+    "url": "/papers/college/bsc-1-maths.html",
+    "action_label": "View Papers",
+    "active": "true"
+  },
+  {
+    "id": "bsc-3-physics",
+    "title": "BSc 3rd Year Physics Previous Year Papers (HPU)",
+    "category": "College Exams",
+    "year": "2024",
+    "description": "Quantum Mechanics, Nuclear & Solid State Physics previous year papers.",
+    "url": "/papers/college/bsc-3-physics.html",
+    "action_label": "View Papers",
+    "active": "true"
+  },
+  {
+    "id": "msc-chem-sem1",
+    "title": "MSc Chemistry Semester 1 Previous Year Papers (HPU)",
+    "category": "College Exams",
+    "year": "2024",
+    "description": "Inorganic, Organic & Physical Chemistry Sem-1 university question papers.",
+    "url": "/papers/college/msc-chemistry-sem1.html",
+    "action_label": "View Papers",
+    "active": "true"
+  },
+  {
+    "id": "hp-police-mock",
+    "title": "HP Police Constable Free 5-Test Practice Series",
+    "category": "Police & Revenue",
+    "year": "2026",
+    "description": "Interactive practice tests covering HP GK, Reasoning, Maths, Hindi & English.",
+    "url": "/mock-tests/?exam=hp-police",
+    "action_label": "Start Mock Test",
+    "active": "true"
+  },
+  {
+    "id": "hp-patwari-mock",
+    "title": "HP Patwari Free 5-Test Practice Series",
+    "category": "Police & Revenue",
+    "year": "2026",
+    "description": "Arithmetic, Mensuration, Hindi, English & HP GK practice tests.",
+    "url": "/mock-tests/?exam=hp-patwari",
+    "action_label": "Start Mock Test",
+    "active": "true"
+  },
+  {
+    "id": "hppsc-has-mock",
+    "title": "HPPSC HAS & Allied Prelims Free 5-Test Practice Series",
+    "category": "HPPSC Exams",
+    "year": "2026",
+    "description": "HP History, Geography, Indian Polity, Economy & General Science practice.",
+    "url": "/mock-tests/?exam=hppsc-has",
+    "action_label": "Start Mock Test",
+    "active": "true"
+  }
+]

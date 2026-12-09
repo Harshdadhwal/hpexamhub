@@ -11,18 +11,18 @@
 <meta name="author" content="HP Exam Hub">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <meta name="googlebot" content="index, follow">
-<link rel="canonical" href="https://hpexamhub.com/notifications/hpscb-junior-clerk-recruitment-2026">
+<link rel="canonical" href="https://hpexamhub.in/govt/hpscb-clerk-2026.html">
 <meta property="og:title" content="HPSCB Junior Clerk Recruitment 2026 | 91 Vacancies | Last Date 29 May">
 <meta property="og:description" content="Apply for HP State Cooperative Bank Junior Clerk posts under PACS/OCS quota. ₹50,000 salary, online exam, no interview. Download notification and apply online before 29/05/2026.">
-<meta property="og:image" content="https://hpexamhub.com/assets/og-hpscb-clerk-2026.jpg">
+<meta property="og:image" content="https://hpexamhub.in/assets/hpexam.png">
 <meta property="og:image:alt" content="HPSCB Junior Clerk Recruitment 2026 - 91 Vacancies">
-<meta property="og:url" content="https://hpexamhub.com/notifications/hpscb-junior-clerk-recruitment-2026">
+<meta property="og:url" content="https://hpexamhub.in/govt/hpscb-clerk-2026.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_IN">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="HPSCB Junior Clerk 2026: Apply for 91 Posts, Last Date 29/05">
 <meta name="twitter:description" content="Online applications open for HPSCB Junior Clerk (PACS/OCS quota). Check age limit, exam pattern, fee, and apply before 29 May 2026.">
-<meta name="twitter:image" content="https://hpexamhub.com/assets/twitter-hpscb-clerk-2026.jpg">
+<meta name="twitter:image" content="https://hpexamhub.in/assets/hpexam.png">
 <meta name="application-name" content="HP Exam Hub">
 <meta name="theme-color" content="#166534">
 <title>HPSCB Junior Clerk Recruitment 2026: 91 Vacancies PACS/OCS Quota, Apply Online, Exam Date, Syllabus | HP Exam Hub</title>
@@ -80,8 +80,8 @@
   <div class="bg-green-50 py-3 px-4">
     <div class="max-w-7xl mx-auto text-sm">
       <a href="/" class="text-green-700 hover:underline">Home</a> >
-      <a href="/notifications/" class="text-green-700 hover:underline">Notifications</a> >
-      <a href="/notifications/bank-jobs/" class="text-green-700 hover:underline">Bank Jobs</a> >
+      <a href="/notifications/govt.html" class="text-green-700 hover:underline">Notifications</a> >
+      <a href="/notifications/govt.html#hp-jobs" class="text-green-700 hover:underline">HP Bank & Govt Jobs</a> >
       <span class="text-gray-600">HPSCB Junior Clerk 2026</span>
     </div>
   </div>
@@ -354,14 +354,27 @@
         </div>
       </div>
     </section>
+    <!-- Recommended Books & Support -->
+    <section class="mt-10" id="clerk-books-container"></section>
+    <section class="mt-8" id="clerk-support-container"></section>
   </main>
 
   <!-- Footer -->
   <div id="footer-placeholder"></div>
   <script src="/load-components.js"></script>
+  <script src="/assets/load-analytics.js"></script>
+  <script src="/assets/sheet-config.js"></script>
+  <script src="/assets/sheet-db.js"></script>
 
   <script>
     (function() {
+      document.addEventListener('DOMContentLoaded', function() {
+        if (window.SheetDB) {
+          SheetDB.renderRecommendedBooks('clerk-books-container', 'clerk', 'Recommended Books for HPSCB Clerk');
+          SheetDB.renderSupportWidget('clerk-support-container');
+        }
+      });
+
       // FAQ toggle functionality
       const faqButtons = document.querySelectorAll('.faq-button');
       faqButtons.forEach(button => {
@@ -373,11 +386,6 @@
           }
         });
       });
-
-      // Simple handling for header/footer if load-components fails (fallback)
-      if (typeof window.loadHeaderFooter === 'undefined') {
-        console.warn('Component loader not found. Ensure load-components.js is present.');
-      }
     })();
   </script>
 </body>

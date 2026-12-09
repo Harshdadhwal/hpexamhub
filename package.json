@@ -1,0 +1,15 @@
+{
+  "name": "hpexamhub",
+  "version": "1.0.0",
+  "description": "Official Site for HP Exam Hub - Himachal Pradesh exam Papers and Notifications",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --check server.js",
+    "lint": "node --check server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

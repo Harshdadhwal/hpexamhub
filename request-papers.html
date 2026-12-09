@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Request Previous Year Papers &amp; Mock Tests | HP Exam Hub</title>
+  <meta name="description"
+    content="Request missing Himachal Pradesh competitive exam papers, HPU college question papers, or mock tests on HP Exam Hub." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://hpexamhub.in/request-papers.html" />
+  <link rel="icon" href="/assets/logo.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+
+<body class="bg-gray-100 text-gray-800 font-nunito">
+  <div id="header-placeholder"></div>
+
+  <section class="bg-gradient-to-r from-blue-600 to-blue-800 text-white py-12 text-center">
+    <div class="max-w-4xl mx-auto px-4">
+      <h1 class="text-3xl sm:text-4xl font-bold mb-3">Request Exam Papers or Mock Tests</h1>
+      <p class="text-lg text-blue-100">Tell us which HP exam or college paper you need next</p>
+    </div>
+  </section>
+
+  <nav aria-label="Breadcrumb" class="bg-blue-50 py-3 px-4 border-b border-blue-100">
+    <div class="max-w-7xl mx-auto text-sm">
+      <a href="/" class="text-blue-600 hover:underline">Home</a> &gt;
+      <a href="/papers/previous-year.html" class="text-blue-600 hover:underline">Previous Year Papers</a> &gt;
+      <span class="text-gray-700 font-medium">Request Papers</span>
+    </div>
+  </nav>
+
+  <main class="max-w-3xl mx-auto px-4 py-10 space-y-8">
+    <section class="bg-white rounded-xl shadow p-6 sm:p-8">
+      <h2 class="text-2xl font-bold text-blue-800 mb-4">Paper Request Form</h2>
+      <form id="paper-request-form" class="space-y-4">
+        <div>
+          <label for="req-category" class="block text-sm font-semibold text-gray-700 mb-1">Exam Category</label>
+          <select id="req-category" class="w-full p-3 border border-gray-300 rounded-lg text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <option>HPPSC / HPRCA Govt Exam</option>
+            <option>HP Police / Patwari / Forest Guard</option>
+            <option>Teaching (JBT / B.Ed / HP TET)</option>
+            <option>HPU / SPU College Exam (BSc / BA / BCom / MSc)</option>
+            <option>5-Test Mock Test Request</option>
+          </select>
+        </div>
+        <div>
+          <label for="req-title" class="block text-sm font-semibold text-gray-700 mb-1">Exam / Subject Name &amp; Year</label>
+          <input type="text" id="req-title" required placeholder="e.g. HP Patwari 2019 Paper or BSc 2nd Year Physics"
+            class="w-full p-3 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+        </div>
+        <div>
+          <label for="req-notes" class="block text-sm font-semibold text-gray-700 mb-1">Additional Details (Optional)</label>
+          <textarea id="req-notes" rows="3" placeholder="Specific shift, semester, or syllabus notes..."
+            class="w-full p-3 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white font-bold px-6 py-3 rounded-lg text-sm transition">
+            Submit Request
+          </button>
+          <a href="/mock-tests/index.html" class="bg-yellow-400 hover:bg-yellow-500 text-black font-bold px-6 py-3 rounded-lg text-sm transition">
+            Try Free Mock Tests Meanwhile
+          </a>
+        </div>
+      </form>
+      <div id="req-confirmation" class="hidden mt-5 bg-green-50 border border-green-200 rounded-lg p-4 text-sm text-green-900"></div>
+    </section>
+
+    <div id="req-support-container"></div>
+  </main>
+
+  <div id="footer-placeholder"></div>
+  <script src="/load-components.js"></script>
+  <script src="/assets/load-analytics.js"></script>
+  <script src="/assets/sheet-config.js"></script>
+  <script src="/assets/sheet-db.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', async function () {
+      var settings = await SheetDB.getSettings();
+      SheetDB.renderSupportWidget('req-support-container');
+
+      document.getElementById('paper-request-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var cat = document.getElementById('req-category').value;
+        var title = document.getElementById('req-title').value.trim();
+        var notes = document.getElementById('req-notes').value.trim();
+
+        // Save locally so user sees history
+        try {
+          var prev = JSON.parse(localStorage.getItem('hpexamhub_paper_requests') || '[]');
+          prev.push({ category: cat, title: title, notes: notes, date: new Date().toISOString() });
+          localStorage.setItem('hpexamhub_paper_requests', JSON.stringify(prev));
+        } catch (err) {}
+
+        var email = settings.contactEmail || 'contact@hpexamhub.in';
+        var subject = encodeURIComponent('Paper Request: ' + title);
+        var body = encodeURIComponent('Category: ' + cat + '\nRequested Paper: ' + title + '\nNotes: ' + notes);
+
+        var box = document.getElementById('req-confirmation');
+        box.innerHTML = '<strong>Request noted!</strong> To send it directly to our team right now: ' +
+          '<a href="mailto:' + email + '?subject=' + subject + '&body=' + body + '" class="underline font-bold text-blue-700">Send via Email</a> or ' +
+          '<a href="' + SheetDB.escapeHtml(settings.telegramUrl || 'https://t.me/hpexamhub') + '" target="_blank" rel="noopener noreferrer" class="underline font-bold text-sky-700">Ping us on Telegram</a>.';
+        box.classList.remove('hidden');
+      });
+    });
+  </script>
+</body>
+
+</html>

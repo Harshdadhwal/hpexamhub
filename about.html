@@ -81,34 +81,43 @@
         </div>
       </section>
 
-      <!-- Our Promise -->
-      <section class="bg-blue-50 rounded-xl p-8 mb-16">
+    <!-- Our Promise -->
+      <section class="bg-blue-50 rounded-xl p-8 mb-12">
         <div class="max-w-4xl mx-auto text-center">
           <h2 class="text-3xl font-bold text-blue-800 mb-6">Our Promise to You</h2>
           <div class="prose max-w-none mx-auto">
-            <p class="text-lg mb-4">Everything on HP Exam Hub will always remain completely free.</p>
-            <p class="text-lg mb-4">We're committed to maintaining this as a public resource, supported by volunteers who believe in making education accessible to all.</p>
+            <p class="text-lg mb-4">Everything on HP Exam Hub will always remain completely free and ad-free.</p>
+            <p class="text-lg mb-4">We're committed to maintaining this as a public resource, supported by volunteers and optional book recommendations/community tips.</p>
             <p class="text-lg">This is our small contribution to help fellow aspirants achieve their dreams of government service.</p>
           </div>
         </div>
       </section>
+
+      <!-- Support Widget -->
+      <section class="mb-12" id="about-support-container"></section>
 
       <!-- Call to Action -->
       <section class="bg-gradient-to-r from-blue-600 to-blue-800 text-white rounded-xl p-8 text-center">
         <h2 class="text-3xl font-bold mb-4">Ready to Start Your Preparation?</h2>
         <p class="text-xl mb-6">Access all our free resources and begin your journey today</p>
         <div class="flex flex-wrap justify-center gap-4">
+          <a href="/mock-tests/index.html" class="bg-yellow-400 hover:bg-yellow-500 text-black font-bold py-3 px-6 rounded-lg transition">Take Free Mock Tests</a>
           <a href="/papers/previous-year.html" class="bg-white hover:bg-gray-100 text-blue-800 font-bold py-3 px-6 rounded-lg transition">Browse Study Materials</a>
-          <a href="/notifications/govt.html" class="bg-yellow-400 hover:bg-yellow-500 text-black font-bold py-3 px-6 rounded-lg transition">View Job Notifications</a>
+          <a href="/notifications/govt.html" class="bg-blue-900 hover:bg-blue-950 text-white border border-blue-400 font-bold py-3 px-6 rounded-lg transition">View Job Notifications</a>
         </div>
       </section>
     </main>
 
     <!-- Footer -->
     <div id="footer-placeholder"></div>
-   <!-- Include the component loader -->
-  <script src="/load-components.js"></script>
-  <!-- Load Analytics Dynamically -->
-<script src="/assets/load-analytics.js"></script>
+    <script src="/load-components.js"></script>
+    <script src="/assets/load-analytics.js"></script>
+    <script src="/assets/sheet-config.js"></script>
+    <script src="/assets/sheet-db.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        if (window.SheetDB) SheetDB.renderSupportWidget('about-support-container');
+      });
+    </script>
 </body>
 </html>

@@ -1,0 +1,78 @@
+[
+  { "key": "nav_home", "label": "Home", "url": "/", "category": "nav", "active": "true" },
+  { "key": "nav_mock_tests", "label": "Mock Tests", "url": "/mock-tests/index.html", "category": "nav", "active": "true" },
+  { "key": "nav_papers", "label": "Govt. Exam Papers", "url": "/papers/previous-year.html", "category": "nav", "active": "true" },
+  { "key": "nav_entrance", "label": "Entrance Exams", "url": "/entrance-exams/entrance.html", "category": "nav", "active": "true" },
+  { "key": "nav_college", "label": "College Papers", "url": "/papers/college-previous-year.html", "category": "nav", "active": "true" },
+  { "key": "nav_govt", "label": "Govt Notifications", "url": "/notifications/govt.html", "category": "nav", "active": "true" },
+  { "key": "nav_about", "label": "About Us", "url": "/about.html", "category": "nav", "active": "true" },
+
+  { "key": "telegram_channel", "label": "Telegram Channel", "url": "https://t.me/hpexamhub", "category": "social", "active": "true" },
+  { "key": "contact_page", "label": "Contact & Sponsor", "url": "/contact.html", "category": "support", "active": "true" },
+  { "key": "form_help_link", "label": "Need Form-Filling Help?", "url": "/contact.html#form-help", "category": "support", "active": "true" },
+  { "key": "support_link", "label": "Support Initiative", "url": "/contact.html#support", "category": "support", "active": "true" },
+  { "key": "request_papers_link", "label": "Request Papers", "url": "/request-papers.html", "category": "support", "active": "true" },
+
+  { "key": "portal_hppsc", "label": "HPPSC Official Portal", "url": "https://www.hppsc.hp.gov.in/", "category": "portal", "active": "true" },
+  { "key": "portal_hprca", "label": "HPRCA Hamirpur Portal", "url": "https://hprca.hp.gov.in/", "category": "portal", "active": "true" },
+  { "key": "portal_hp_police", "label": "HP Police Recruitment", "url": "https://citizenportal.hppolice.gov.in/", "category": "portal", "active": "true" },
+  { "key": "portal_hpbose", "label": "HPBOSE (TET / JBT / DElEd)", "url": "https://www.hpbose.org/", "category": "portal", "active": "true" },
+  { "key": "portal_hpsebl_apprentice", "label": "HPSEBL Apprenticeship Portal", "url": "https://apprenticeship.hpseb.in/", "category": "portal", "active": "true" },
+  { "key": "portal_hpscb", "label": "HPSCB Cooperative Bank", "url": "https://www.hpscb.com/", "category": "portal", "active": "true" },
+  { "key": "portal_high_court", "label": "HP High Court Recruitment", "url": "https://hphighcourt.nic.in/", "category": "portal", "active": "true" },
+  { "key": "portal_nats", "label": "NATS Portal (mhrdnats)", "url": "https://nats.education.gov.in/", "category": "portal", "active": "true" },
+
+  { "key": "org_ssc", "label": "Staff Selection Commission (SSC)", "url": "https://ssc.gov.in/", "category": "central_org", "active": "true" },
+  { "key": "org_ibps", "label": "Banking (IBPS)", "url": "https://www.ibps.in/", "category": "central_org", "active": "true" },
+  { "key": "org_rrb", "label": "Railway Recruitment (RRB)", "url": "https://www.rrbcdg.gov.in/", "category": "central_org", "active": "true" },
+  { "key": "org_army", "label": "Join Indian Army", "url": "https://joinindianarmy.nic.in/", "category": "central_org", "active": "true" },
+  { "key": "org_upsc", "label": "UPSC Civil Services", "url": "https://upsc.gov.in/", "category": "central_org", "active": "true" },
+  { "key": "org_ncs", "label": "National Career Service", "url": "https://www.ncs.gov.in/", "category": "central_org", "active": "true" },
+
+  { "key": "state_uppsc", "label": "UPPSC Portal", "url": "https://uppsc.up.nic.in/", "category": "other_state", "active": "true" },
+  { "key": "state_rpsc", "label": "RPSC Rajasthan", "url": "https://rpsc.rajasthan.gov.in/", "category": "other_state", "active": "true" },
+  { "key": "state_tnpsc", "label": "TNPSC Tamil Nadu", "url": "https://www.tnpsc.gov.in/", "category": "other_state", "active": "true" },
+  { "key": "state_kpsc", "label": "Kerala PSC", "url": "https://www.keralapsc.gov.in/", "category": "other_state", "active": "true" },
+  { "key": "state_wbpsc", "label": "WBPSC West Bengal", "url": "https://psc.wb.gov.in/", "category": "other_state", "active": "true" },
+
+  { "key": "job_hpsebl_women_apply", "label": "HPSEBL Women Notification Details", "url": "/govt/hpsebl-women.html", "category": "jobs", "active": "true" },
+  { "key": "job_panchayat_secretary_apply", "label": "Panchayat Secretary Notification Details", "url": "/govt/panchayat-secretary-2026.html", "category": "jobs", "active": "true" },
+  { "key": "job_hpscb_clerk_apply", "label": "HPSCB Clerk Notification Details", "url": "/govt/hpscb-clerk-2026.html", "category": "jobs", "active": "true" },
+
+  { "key": "paper_has_2023", "label": "HAS Prelims 2023", "url": "/mock-tests/index.html?exam=hppsc-has", "category": "paper", "active": "true" },
+  { "key": "paper_has_2022", "label": "HAS Prelims 2022", "url": "/mock-tests/index.html?exam=hppsc-has", "category": "paper", "active": "true" },
+  { "key": "paper_has_2021", "label": "HAS Mains 2021", "url": "/request-papers.html?exam=HAS+Mains+2021", "category": "paper", "active": "true" },
+  { "key": "paper_has_2020", "label": "HAS Mains 2020", "url": "/request-papers.html?exam=HAS+Mains+2020", "category": "paper", "active": "true" },
+  { "key": "paper_hps_2022", "label": "HPS 2022", "url": "/mock-tests/index.html?exam=hppsc-has", "category": "paper", "active": "true" },
+  { "key": "paper_tehsildar_2021", "label": "Tehsildar 2021", "url": "/mock-tests/index.html?exam=hppsc-has", "category": "paper", "active": "true" },
+  { "key": "paper_bdo_2020", "label": "BDO 2020", "url": "/mock-tests/index.html?exam=hppsc-has", "category": "paper", "active": "true" },
+  { "key": "paper_eto_2019", "label": "ETO 2019", "url": "/request-papers.html?exam=ETO+2019", "category": "paper", "active": "true" },
+
+  { "key": "paper_police_si_2023", "label": "HP Police SI 2023", "url": "/mock-tests/index.html?exam=hp-police", "category": "paper", "active": "true" },
+  { "key": "paper_police_constable_2022", "label": "Constable Exam 2022", "url": "/mock-tests/index.html?exam=hp-police", "category": "paper", "active": "true" },
+  { "key": "paper_driver_2021", "label": "Driver Constable 2021", "url": "/mock-tests/index.html?exam=hp-police", "category": "paper", "active": "true" },
+  { "key": "paper_female_constable_2020", "label": "Female Constable 2020", "url": "/mock-tests/index.html?exam=hp-police", "category": "paper", "active": "true" },
+
+  { "key": "paper_patwari_2023", "label": "Patwari Exam 2023", "url": "/mock-tests/index.html?exam=hp-patwari", "category": "paper", "active": "true" },
+  { "key": "paper_kanungo_2022", "label": "Kanungo Exam 2022", "url": "/mock-tests/index.html?exam=hp-patwari", "category": "paper", "active": "true" },
+  { "key": "paper_patwari_2021", "label": "Patwari Exam 2021", "url": "/mock-tests/index.html?exam=hp-patwari", "category": "paper", "active": "true" },
+  { "key": "paper_revenue_2020", "label": "Revenue Officer 2020", "url": "/mock-tests/index.html?exam=hp-patwari", "category": "paper", "active": "true" },
+
+  { "key": "paper_tgt_arts_2023", "label": "TGT Arts 2023", "url": "/mock-tests/index.html?exam=hp-tet", "category": "paper", "active": "true" },
+  { "key": "paper_pgt_science_2022", "label": "PGT Science 2022", "url": "/mock-tests/index.html?exam=hp-tet", "category": "paper", "active": "true" },
+  { "key": "paper_jbt_2021", "label": "JBT Exam 2021", "url": "/entrance-exams/jbt/jbt-papers/jbt-2025.html", "category": "paper", "active": "true" },
+  { "key": "paper_lecturer_2020", "label": "Lecturer College 2020", "url": "/request-papers.html?exam=Lecturer+2020", "category": "paper", "active": "true" },
+
+  { "key": "paper_mo_2023", "label": "Medical Officer 2023", "url": "/request-papers.html?exam=Medical+Officer+2023", "category": "paper", "active": "true" },
+  { "key": "paper_staff_nurse_2022", "label": "Staff Nurse 2022", "url": "/request-papers.html?exam=Staff+Nurse+2022", "category": "paper", "active": "true" },
+  { "key": "paper_anm_2021", "label": "ANM Exam 2021", "url": "/request-papers.html?exam=ANM+Exam+2021", "category": "paper", "active": "true" },
+  { "key": "paper_bsc_nursing_2020", "label": "BSc Nursing Entrance 2020", "url": "/request-papers.html?exam=BSc+Nursing+2020", "category": "paper", "active": "true" },
+
+  { "key": "entrance_jbt", "label": "HP JBT Entrance Guide", "url": "/entrance-exams/jbt/jbt.html", "category": "entrance", "active": "true" },
+  { "key": "entrance_jbt_2025", "label": "JBT 2025 Interactive Paper", "url": "/entrance-exams/jbt/jbt-papers/jbt-2025.html", "category": "entrance", "active": "true" },
+  { "key": "entrance_bed", "label": "HP B.Ed Entrance Guide", "url": "/entrance-exams/bed/bed.html", "category": "entrance", "active": "true" },
+  { "key": "entrance_mca", "label": "HPU MCA Entrance Papers", "url": "/entrance-exams/mca/mca.html", "category": "entrance", "active": "true" },
+  { "key": "college_bsc1_maths", "label": "BSc 1st Year Maths", "url": "/papers/college/bsc-1-maths.html", "category": "college", "active": "true" },
+  { "key": "college_bsc3_physics", "label": "BSc 3rd Year Physics", "url": "/papers/college/bsc-3-physics.html", "category": "college", "active": "true" },
+  { "key": "college_msc_chem", "label": "MSc Chemistry Sem 1", "url": "/papers/college/msc-chemistry-sem1.html", "category": "college", "active": "true" }
+]

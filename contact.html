@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact, Support, Form Help &amp; Partnerships | HP Exam Hub</title>
+  <meta name="description"
+    content="Contact HP Exam Hub for HP government exam form-filling help, volunteering, optional UPI support, or direct local education sponsorships." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://hpexamhub.in/contact.html" />
+  <link rel="icon" href="/assets/logo.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+
+<body class="bg-gray-100 text-gray-800 font-nunito">
+  <div id="header-placeholder"></div>
+
+  <section class="bg-gradient-to-r from-blue-600 to-blue-800 text-white py-14 text-center">
+    <div class="max-w-4xl mx-auto px-4">
+      <h1 class="text-3xl sm:text-5xl font-bold mb-3">Contact, Support &amp; Aspirant Help</h1>
+      <p class="text-lg sm:text-xl text-blue-100">Keeping HP Exam Hub 100% free &amp; ad-free for Himachal Pradesh students</p>
+    </div>
+  </section>
+
+  <nav aria-label="Breadcrumb" class="bg-blue-50 py-3 px-4 border-b border-blue-100">
+    <div class="max-w-7xl mx-auto text-sm">
+      <a href="/" class="text-blue-600 hover:underline">Home</a> &gt;
+      <span class="text-gray-700 font-medium">Contact &amp; Support</span>
+    </div>
+  </nav>
+
+  <main class="max-w-6xl mx-auto px-4 py-10 space-y-10">
+
+    <!-- Optional Support Section -->
+    <section id="support" class="bg-white rounded-xl shadow p-6 sm:p-8">
+      <h2 class="text-2xl font-bold text-blue-800 mb-2">💙 Support HP Exam Hub (100% Optional)</h2>
+      <p class="text-gray-700 mb-5">
+        Every previous year paper, govt notification, and mock test on HP Exam Hub is free with zero banner ads. If this website helped you, voluntary contributions help cover our domain &amp; resource costs.
+      </p>
+      <div id="contact-upi-box" class="bg-blue-50 border border-blue-200 rounded-xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <p class="text-sm text-gray-600">Support Details (Editable via Google Sheets <code>settings</code> tab)</p>
+          <p id="upi-display" class="text-lg font-bold text-blue-900 mt-1">Configure your UPI ID in /assets/sheet-config.js or Google Sheets</p>
+        </div>
+        <button type="button" id="copy-upi-btn"
+          class="hidden bg-blue-600 hover:bg-blue-700 text-white font-bold px-5 py-2.5 rounded-lg text-sm transition">
+          Copy UPI ID
+        </button>
+      </div>
+    </section>
+
+    <!-- Form-Filling & Document Assistance -->
+    <section id="form-help" class="bg-white rounded-xl shadow p-6 sm:p-8">
+      <h2 class="text-2xl font-bold text-blue-800 mb-2">📝 HP Govt Form-Filling &amp; Document Help</h2>
+      <p class="text-gray-700 mb-5">
+        Need help converting CGPA to aggregate %, resizing your photo/signature for HPPSC/HPRCA/HPSEBL portals, or verifying required documents before applying? Send your request below.
+      </p>
+      <form id="help-form" class="grid sm:grid-cols-2 gap-4">
+        <div>
+          <label for="help-name" class="block text-sm font-semibold text-gray-700 mb-1">Your Name</label>
+          <input type="text" id="help-name" required placeholder="Enter your full name"
+            class="w-full p-3 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+        </div>
+        <div>
+          <label for="help-exam" class="block text-sm font-semibold text-gray-700 mb-1">Exam / Portal</label>
+          <input type="text" id="help-exam" required placeholder="e.g. HPSEBL Women, HPRCA, HPPSC"
+            class="w-full p-3 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+        </div>
+        <div class="sm:col-span-2">
+          <label for="help-msg" class="block text-sm font-semibold text-gray-700 mb-1">How can we help?</label>
+          <textarea id="help-msg" rows="3" required placeholder="Describe your query (photo/signature size, eligibility check, form submission)..."
+            class="w-full p-3 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+        </div>
+        <div class="sm:col-span-2 flex flex-wrap items-center gap-3">
+          <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white font-bold px-6 py-2.5 rounded-lg text-sm transition">
+            Prepare Message via Email
+          </button>
+          <a href="https://t.me/hpexamhub" target="_blank" rel="noopener noreferrer"
+            class="bg-sky-600 hover:bg-sky-700 text-white font-bold px-6 py-2.5 rounded-lg text-sm transition">
+            Message on Telegram
+          </a>
+        </div>
+      </form>
+      <p id="help-status" class="hidden mt-3 text-sm text-green-700 font-semibold"></p>
+    </section>
+
+    <!-- Ethical Education Partner / Sponsorships & Volunteering -->
+    <div class="grid md:grid-cols-2 gap-6">
+      <section id="sponsor" class="bg-white rounded-xl shadow p-6">
+        <h2 class="text-xl font-bold text-blue-800 mb-2">🤝 Local Education Partnerships (No Ad Spam)</h2>
+        <p class="text-sm text-gray-700 mb-4">
+          Instead of distracting banner ads, HP Exam Hub partners with 1–2 verified HP coaching institutes, reading libraries, or book publishers per month as clean Education Partners.
+        </p>
+        <p class="text-sm text-gray-600">
+          Partnerships can be enabled directly from your Google Sheet <code>settings</code> tab (<code>sponsorEnabled</code>, <code>sponsorTitle</code>, <code>sponsorUrl</code>).
+        </p>
+      </section>
+
+      <section id="volunteer" class="bg-white rounded-xl shadow p-6">
+        <h2 class="text-xl font-bold text-blue-800 mb-2">🙋 Volunteer or Contribute Question Papers</h2>
+        <p class="text-sm text-gray-700 mb-4">
+          Have a recent Himachal Pradesh competitive or HPU college question paper PDF? Share it with us so thousands of fellow aspirants can prepare for free.
+        </p>
+        <a href="/request-papers.html" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold px-5 py-2.5 rounded-lg text-sm transition">
+          Submit / Request a Paper →
+        </a>
+      </section>
+    </div>
+  </main>
+
+  <div id="footer-placeholder"></div>
+  <script src="/load-components.js"></script>
+  <script src="/assets/load-analytics.js"></script>
+  <script src="/assets/sheet-config.js"></script>
+  <script src="/assets/sheet-db.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', async function () {
+      var settings = await SheetDB.getSettings();
+      var upiDisplay = document.getElementById('upi-display');
+      var copyBtn = document.getElementById('copy-upi-btn');
+
+      if (settings.upiId) {
+        upiDisplay.textContent = settings.upiId + ' (' + (settings.upiName || 'HP Exam Hub') + ')';
+        copyBtn.classList.remove('hidden');
+        copyBtn.addEventListener('click', function () {
+          if (navigator.clipboard) {
+            navigator.clipboard.writeText(settings.upiId);
+            copyBtn.textContent = 'Copied!';
+            setTimeout(function () { copyBtn.textContent = 'Copy UPI ID'; }, 2000);
+          }
+        });
+      }
+
+      document.getElementById('help-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = document.getElementById('help-name').value.trim();
+        var exam = document.getElementById('help-exam').value.trim();
+        var msg = document.getElementById('help-msg').value.trim();
+        var email = settings.contactEmail || 'contact@hpexamhub.in';
+        var subject = encodeURIComponent('HP Exam Hub Help Request: ' + exam);
+        var body = encodeURIComponent('Name: ' + name + '\nExam: ' + exam + '\n\nQuery:\n' + msg);
+        var status = document.getElementById('help-status');
+        status.innerHTML = 'Message ready! <a href="mailto:' + email + '?subject=' + subject + '&body=' + body + '" class="underline text-blue-700">Click here to send via your email app</a> or message us on Telegram.';
+        status.classList.remove('hidden');
+      });
+    });
+  </script>
+</body>
+
+</html>

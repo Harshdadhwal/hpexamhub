@@ -10,7 +10,7 @@
   <link rel="icon" href="/assets/logo.png" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="/styles.css" />
 </head>
 
 <body class="bg-gray-100 text-gray-800 font-nunito">
@@ -31,7 +31,7 @@
   <div class="bg-blue-50 py-3 px-4">
     <div class="max-w-7xl mx-auto text-sm">
       <a href="/" class="text-blue-600 hover:underline">Home</a> >
-      <a href="/papers/" class="text-blue-600 hover:underline">Papers</a> >
+      <a href="/papers/previous-year.html" data-sheet-link="nav_papers" class="text-blue-600 hover:underline">Papers</a> >
       <span class="text-gray-600">Entrance Exams</span>
     </div>
   </div>
@@ -49,7 +49,7 @@
         <ul class="space-y-2">
           <li class="flex justify-between items-center">
             <span>Previous Year Papers</span>
-            <a href="/entrance-exams/mca/mca.html" class="text-blue-600 hover:underline text-sm">View All</a>
+            <a href="/entrance-exams/mca/mca.html" data-sheet-link="entrance_mca" class="text-blue-600 hover:underline text-sm">View All</a>
           </li>
         </ul>
       </div>
@@ -60,7 +60,7 @@
         <ul class="space-y-2">
           <li class="flex justify-between items-center">
             <span>Previous Year Papers</span>
-            <a href="/entrance-exams/jbt/jbt.html" class="text-blue-600 hover:underline text-sm">View All</a>
+            <a href="/entrance-exams/jbt/jbt.html" data-sheet-link="entrance_jbt" class="text-blue-600 hover:underline text-sm">View All</a>
           </li>
         </ul>
       </div>
@@ -71,7 +71,7 @@
         <ul class="space-y-2">
           <li class="flex justify-between items-center">
             <span>Previous Year Papers</span>
-            <a href="/entrance-exams/bed/bed.html" class="text-blue-600 hover:underline text-sm">View All</a>
+            <a href="/entrance-exams/bed/bed.html" data-sheet-link="entrance_bed" class="text-blue-600 hover:underline text-sm">View All</a>
           </li>
         </ul>
       </div>
@@ -130,7 +130,7 @@
                 <h4 class="font-medium">MCA Entrance</h4>
                 <p class="text-sm text-gray-600">HP University papers</p>
               </div>
-              <a href="/entrance-exams/mca/" class="text-blue-600 hover:underline font-medium">View Papers</a>
+              <a href="/entrance-exams/mca/mca.html" data-sheet-link="entrance_mca" class="text-blue-600 hover:underline font-medium">View Papers</a>
             </div>
             <div class="flex justify-between items-center p-3 hover:bg-blue-50 rounded">
               <div>
@@ -160,23 +160,21 @@
                 <h4 class="font-medium">JBT Entrance</h4>
                 <p class="text-sm text-gray-600">Junior Basic Training papers</p>
               </div>
-              <a href="/entrance-exams/jbt/" class="text-blue-600 hover:underline font-medium">View Papers</a>
+              <a href="/entrance-exams/jbt/jbt.html" data-sheet-link="entrance_jbt" class="text-blue-600 hover:underline font-medium">View Papers</a>
             </div>
             <div class="flex justify-between items-center p-3 hover:bg-blue-50 rounded">
               <div>
                 <h4 class="font-medium">B.Ed Entrance</h4>
                 <p class="text-sm text-gray-600">Bachelor of Education papers</p>
               </div>
-              <a href="/entrance-exams/bed/" class="text-blue-600 hover:underline font-medium">View Papers</a>
+              <a href="/entrance-exams/bed/bed.html" data-sheet-link="entrance_bed" class="text-blue-600 hover:underline font-medium">View Papers</a>
             </div>
             <div class="flex justify-between items-center p-3 hover:bg-blue-50 rounded">
               <div>
                 <h4 class="font-medium">HP TET</h4>
-                <p class="text-sm text-gray-600">Teacher Eligibility Test</p>
+                <p class="text-sm text-gray-600">Teacher Eligibility Test (5 Free Mock Tests)</p>
               </div>
-              <span class="bg-gray-100 text-gray-500 text-sm px-3 py-1 rounded border border-gray-300">
-                Coming Soon
-              </span>
+              <a href="/mock-tests/index.html?exam=hp-tet" class="text-blue-600 hover:underline font-medium">Mock Tests →</a>
             </div>
           </div>
         </div>
@@ -188,7 +186,7 @@
   <section class="bg-white rounded-xl shadow p-8 text-center">
     <h2 class="text-2xl font-bold mb-4 text-blue-800">Need Specific Entrance Exam Papers?</h2>
     <p class="text-gray-700 mb-6 max-w-2xl mx-auto">Can't find the papers you're looking for? Request them and we'll prioritize adding them to our collection.</p>
-    <a href="/request-papers.html" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg transition">Request Papers</a>
+    <a href="/request-papers.html" data-sheet-link="request_papers_link" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg transition">Request Papers</a>
   </section>
 </main>
 

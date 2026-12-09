@@ -1,80 +1,128 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Homepage (Highest Priority) -->
+  <!-- Homepage -->
   <url>
     <loc>https://hpexamhub.in/</loc>
-    <lastmod>2025-05-19</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
 
-  <!-- Core Pages -->
+  <!-- Free Mock Tests Hub -->
   <url>
-    <loc>https://hpexamhub.in/about.html</loc>
-    <lastmod>2025-05-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://hpexamhub.in/college-previous-year.html</loc>
-    <lastmod>2025-05-19</lastmod>
+    <loc>https://hpexamhub.in/mock-tests/index.html</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://hpexamhub.in/previous-year.html</loc>
-    <lastmod>2025-05-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.95</priority>
   </url>
 
-  <!-- High-Traffic Exam Pages -->
+  <!-- Latest Government Job Notifications -->
   <url>
-    <loc>https://hpexamhub.in/exams/entrance.html</loc>
-    <lastmod>2025-05-19</lastmod>
+    <loc>https://hpexamhub.in/notifications/govt.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://hpexamhub.in/govt/hpsebl-women.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://hpexamhub.in/govt/hpscb-clerk-2026.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://hpexamhub.in/govt/panchayat-secretary-2026.html</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
 
-  <!-- Notification Pages -->
+  <!-- Question Papers & Entrance Guides -->
   <url>
-    <loc>https://hpexamhub.in/notifications/govt.html</loc>
-    <lastmod>2025-05-19</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
+    <loc>https://hpexamhub.in/papers/previous-year.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
-
-  <!-- Popular College Papers (Prioritize STEM subjects) -->
   <url>
-    <loc>https://hpexamhub.in/entrance-exams/mca/mca.html</loc>
-    <lastmod>2025-05-26</lastmod>
+    <loc>https://hpexamhub.in/papers/college-previous-year.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://hpexamhub.in/entrance-exams/entrance.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://hpexamhub.in/entrance-exams/jbt/jbt.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://hpexamhub.in/entrance-exams/jbt/jbt-papers/jbt-2025.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://hpexamhub.in/entrance-exams/bed/bed.html</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-</url>
+  </url>
+  <url>
+    <loc>https://hpexamhub.in/entrance-exams/mca/mca.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- College Papers -->
   <url>
     <loc>https://hpexamhub.in/papers/college/bsc-3-physics.html</loc>
-    <lastmod>2025-05-19</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.75</priority>
   </url>
   <url>
     <loc>https://hpexamhub.in/papers/college/bsc-1-maths.html</loc>
-    <lastmod>2025-05-19</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://hpexamhub.in/papers/college/msc-chemistry-sem1.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
   </url>
 
-  <!-- Additional Resources -->
+  <!-- Core Support & About Pages -->
   <url>
-    <loc>https://hpexamhub.in/links/telegramuploads.html</loc>
-    <lastmod>2025-05-19</lastmod>
+    <loc>https://hpexamhub.in/about.html</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://hpexamhub.in/getjobfast.html</loc>
-    <lastmod>2025-05-19</lastmod>
+    <loc>https://hpexamhub.in/contact.html</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hpexamhub.in/request-papers.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
   </url>
 </urlset>

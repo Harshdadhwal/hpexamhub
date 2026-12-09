@@ -1,0 +1,57 @@
+[
+  {
+    "id": "hp-gk-balokhra",
+    "title": "The Wonderland Himachal Pradesh",
+    "author": "Jagmohan Balokhra",
+    "category": "HP GK (Must-Have)",
+    "price": "Check Price",
+    "exam_tags": "all,has,police,patwari,jbt,tet,hpsebl,clerk",
+    "description": "Most trusted encyclopedic book for Himachal Pradesh history, geography, culture, economy & administrative GK.",
+    "affiliate_url": "https://www.amazon.in/s?k=The+Wonderland+Himachal+Pradesh+Jagmohan+Balokhra",
+    "active": "true"
+  },
+  {
+    "id": "hp-darpan",
+    "title": "Himachal Darpan / HP GK Objective",
+    "author": "Akash / HP Exam Series",
+    "category": "Objective Practice",
+    "price": "Check Price",
+    "exam_tags": "all,police,patwari,jbt,tet,clerk",
+    "description": "Topic-wise Himachal GK MCQs and previous year solved questions for Class III & Class IV HP state exams.",
+    "affiliate_url": "https://www.amazon.in/s?k=Himachal+Pradesh+General+Knowledge+MCQ+book",
+    "active": "true"
+  },
+  {
+    "id": "lucent-gk",
+    "title": "Lucent's General Knowledge",
+    "author": "Dr. Binay Karna",
+    "category": "General Studies",
+    "price": "Check Price",
+    "exam_tags": "all,police,patwari,jbt,tet,has,clerk",
+    "description": "Standard all-in-one GK reference covering Indian History, Polity, Geography, Economy & General Science.",
+    "affiliate_url": "https://www.amazon.in/s?k=Lucents+General+Knowledge+latest+edition",
+    "active": "true"
+  },
+  {
+    "id": "rs-aggarwal-quant",
+    "title": "Quantitative Aptitude for Competitive Exams",
+    "author": "Dr. R.S. Aggarwal",
+    "category": "Maths & Reasoning",
+    "price": "Check Price",
+    "exam_tags": "all,police,patwari,jbt,clerk",
+    "description": "Complete arithmetic, percentage, ratio, mensuration & data interpretation practice for HP Police, Patwari & Bank Clerk.",
+    "affiliate_url": "https://www.amazon.in/s?k=Quantitative+Aptitude+RS+Aggarwal+latest+edition",
+    "active": "true"
+  },
+  {
+    "id": "arihant-hindi",
+    "title": "Samanya Hindi (General Hindi Grammar)",
+    "author": "Arihant / Lucent Hindi",
+    "category": "Hindi Grammar",
+    "price": "Check Price",
+    "exam_tags": "police,patwari,jbt,tet",
+    "description": "Covers Sandhi, Samas, Muhavare, Vilom, Paryayvachi & Vyakaran asked in HP JBT, Patwari & Police exams.",
+    "affiliate_url": "https://www.amazon.in/s?k=Lucent+Samanya+Hindi+book",
+    "active": "true"
+  }
+]

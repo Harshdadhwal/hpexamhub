@@ -3,15 +3,22 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="HP Exam Hub - Previous year question papers for Himachal Pradesh exams. Free downloads for HAS, HP Police, Patwari, Teaching exams and more.">
-    <title>Previous Year Papers | HP Exam Hub</title>
+    <title>Previous Year Question Papers (HPPSC, Police, Patwari, JBT) | HP Exam Hub</title>
+    <meta name="description" content="Download &amp; practice free previous year question papers for Himachal Pradesh exams: HAS, HP Police, Patwari, JBT, B.Ed, MCA &amp; HPU College Papers." />
+    <meta name="keywords" content="HP Previous Year Question Papers, HPPSC HAS Papers, HP Police Paper, HP Patwari Paper, HP JBT Paper, HP Exam Hub" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+    <link rel="canonical" href="https://hpexamhub.in/papers/previous-year.html" />
     <link rel="icon" href="/assets/logo.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="HP Previous Year Question Papers &amp; Practice Sets | HP Exam Hub" />
+    <meta property="og:description" content="Free previous year question papers and interactive practice tests for HP competitive and university exams." />
+    <meta property="og:url" content="https://hpexamhub.in/papers/previous-year.html" />
     <script src="https://cdn.tailwindcss.com"></script>
     <link
       href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="/styles.css" />
   </head>
   <body class="bg-gray-100 text-gray-800 font-nunito">
     <!-- Header -->
@@ -33,29 +40,35 @@
     <!-- Breadcrumb -->
     <div class="bg-blue-50 py-3 px-4">
       <div class="max-w-7xl mx-auto text-sm">
-        <a href="/" class="text-blue-600 hover:underline">Home</a> > 
-        <a href="/papers/" class="text-blue-600 hover:underline">Papers</a> > 
+        <a href="/" class="text-blue-600 hover:underline">Home</a> &gt;
         <span class="text-gray-600">Previous Year Papers</span>
       </div>
     </div>
 
     <!-- Main Content -->
     <main class="max-w-7xl mx-auto px-4 py-12">
-      <!-- Search Section -->
+      <!-- Working Search & Live SheetDB Papers Directory -->
       <section class="mb-12">
         <div class="bg-white p-6 rounded-xl shadow">
-          <h2 class="text-2xl font-bold mb-4 text-blue-800">Find Your Exam Papers</h2>
-          <div class="flex flex-col md:flex-row gap-4">
-            <input type="text" placeholder="Search for exam (e.g. HAS 2022, Patwari 2020)" class="flex-grow p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
-            <select class="p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
-              <option>All Categories</option>
-              <option>HPPSC Exams</option>
-              <option>Police & Revenue</option>
-              <option>Teaching Exams</option>
-              <option>Medical Exams</option>
-              <option>Other Govt Exams</option>
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+            <h2 class="text-2xl font-bold text-blue-800">Find Available Papers &amp; Practice Sets</h2>
+            <a href="/mock-tests/index.html" class="text-sm font-semibold text-blue-600 hover:underline">Try 5 Free Mock Tests per Exam →</a>
+          </div>
+          <div class="flex flex-col md:flex-row gap-4 mb-6">
+            <input type="text" id="paper-search-input" placeholder="Search for exam (e.g. JBT, HAS, Police, Patwari, Physics)"
+              class="flex-grow p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <select id="paper-category-filter" class="p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white">
+              <option value="all">All Categories</option>
+              <option value="Teaching Exams">Teaching Exams</option>
+              <option value="Police &amp; Revenue">Police &amp; Revenue</option>
+              <option value="HPPSC Exams">HPPSC Exams</option>
+              <option value="Entrance Exams">Entrance Exams</option>
+              <option value="College Exams">College Exams</option>
             </select>
-            <button class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg transition">Search Papers</button>
+            <button type="button" id="paper-search-btn" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg transition">Search Papers</button>
+          </div>
+          <div id="live-papers-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div class="col-span-full text-center text-gray-500 py-4 text-sm">Loading available papers...</div>
           </div>
         </div>
       </section>
@@ -80,32 +93,32 @@
                     <h4 class="font-medium">HAS Preliminary Exam 2023</h4>
                     <p class="text-sm text-gray-600">With official answer key</p>
                   </div>
-                  <a href="#" class="text-blue-600 hover:underline font-medium">Download</a>
+                  <a href="/mock-tests/index.html?exam=hppsc-has" data-sheet-link="paper_has_2023" class="text-blue-600 hover:underline font-medium">Practice / PDF</a>
                 </div>
                 <div class="flex justify-between items-center p-3 hover:bg-blue-50 rounded">
                   <div>
                     <h4 class="font-medium">HAS Mains Exam 2022</h4>
                     <p class="text-sm text-gray-600">All papers (GS I-IV)</p>
                   </div>
-                  <a href="#" class="text-blue-600 hover:underline font-medium">Download</a>
+                  <a href="/mock-tests/index.html?exam=hppsc-has" data-sheet-link="paper_has_2022" class="text-blue-600 hover:underline font-medium">Practice / PDF</a>
                 </div>
                 <div class="flex justify-between items-center p-3 hover:bg-blue-50 rounded">
                   <div>
                     <h4 class="font-medium">HAS Preliminary Exam 2021</h4>
                     <p class="text-sm text-gray-600">With solved questions</p>
                   </div>
-                  <a href="#" class="text-blue-600 hover:underline font-medium">Download</a>
+                  <a href="/request-papers.html?exam=HAS+Mains+2021" data-sheet-link="paper_has_2021" class="text-blue-600 hover:underline font-medium">Get Paper</a>
                 </div>
                 <div class="flex justify-between items-center p-3 hover:bg-blue-50 rounded">
                   <div>
                     <h4 class="font-medium">HAS Mains Exam 2020</h4>
                     <p class="text-sm text-gray-600">All papers (GS I-IV)</p>
                   </div>
-                  <a href="#" class="text-blue-600 hover:underline font-medium">Download</a>
+                  <a href="/request-papers.html?exam=HAS+Mains+2020" data-sheet-link="paper_has_2020" class="text-blue-600 hover:underline font-medium">Get Paper</a>
                 </div>
               </div>
               <div class="mt-4 text-right">
-                <a href="/papers/hppsc/has.html" class="text-blue-600 hover:underline font-medium">View all HAS papers →</a>
+                <a href="/mock-tests/index.html?exam=hppsc-has" class="text-blue-600 hover:underline font-medium">Practice HAS Mock Tests →</a>
               </div>
             </div>
             
@@ -123,32 +136,32 @@
                     <h4 class="font-medium">HPS (Himachal Police Service) 2022</h4>
                     <p class="text-sm text-gray-600">Prelims + Mains</p>
                   </div>
-                  <a href="#" class="text-blue-600 hover:underline font-medium">Download</a>
+                  <a href="/mock-tests/index.html?exam=hppsc-has" data-sheet-link="paper_hps_2022" class="text-blue-600 hover:underline font-medium">Practice / PDF</a>
                 </div>
                 <div class="flex justify-between items-center p-3 hover:bg-blue-50 rounded">
                   <div>
                     <h4 class="font-medium">Tehsildar Exam 2021</h4>
                     <p class="text-sm text-gray-600">Complete question paper</p>
                   </div>
-                  <a href="#" class="text-blue-600 hover:underline font-medium">Download</a>
+                  <a href="/mock-tests/index.html?exam=hppsc-has" data-sheet-link="paper_tehsildar_2021" class="text-blue-600 hover:underline font-medium">Practice / PDF</a>
                 </div>
                 <div class="flex justify-between items-center p-3 hover:bg-blue-50 rounded">
                   <div>
                     <h4 class="font-medium">Block Development Officer 2020</h4>
                     <p class="text-sm text-gray-600">With answer key</p>
                   </div>
-                  <a href="#" class="text-blue-600 hover:underline font-medium">Download</a>
+                  <a href="/mock-tests/index.html?exam=hppsc-has" data-sheet-link="paper_bdo_2020" class="text-blue-600 hover:underline font-medium">Practice / PDF</a>
                 </div>
                 <div class="flex justify-between items-center p-3 hover:bg-blue-50 rounded">
                   <div>
-                    <h4 class="font-medium">Excise & Taxation Officer 2019</h4>
+                    <h4 class="font-medium">Excise &amp; Taxation Officer 2019</h4>
                     <p class="text-sm text-gray-600">Complete question paper</p>
                   </div>
-                  <a href="#" class="text-blue-600 hover:underline font-medium">Download</a>
+                  <a href="/request-papers.html?exam=ETO+2019" data-sheet-link="paper_eto_2019" class="text-blue-600 hover:underline font-medium">Get Paper</a>
                 </div>
               </div>
               <div class="mt-4 text-right">
-                <a href="/papers/hppsc/allied.html" class="text-blue-600 hover:underline font-medium">View all PSC papers →</a>
+                <a href="/mock-tests/index.html?exam=hppsc-has" class="text-blue-600 hover:underline font-medium">Practice Allied Mock Tests →</a>
               </div>
             </div>
           </div>
@@ -175,32 +188,32 @@
                     <h4 class="font-medium">HP Police SI 2023</h4>
                     <p class="text-sm text-gray-600">Complete question paper</p>
                   </div>
-                  <a href="#" class="text-blue-600 hover:underline font-medium">Download</a>
+                  <a href="/mock-tests/index.html?exam=hp-police" data-sheet-link="paper_police_si_2023" class="text-blue-600 hover:underline font-medium">Practice / PDF</a>
                 </div>
                 <div class="flex justify-between items-center p-3 hover:bg-blue-50 rounded">
                   <div>
                     <h4 class="font-medium">Constable Exam 2022</h4>
                     <p class="text-sm text-gray-600">With answer key</p>
                   </div>
-                  <a href="#" class="text-blue-600 hover:underline font-medium">Download</a>
+                  <a href="/mock-tests/index.html?exam=hp-police" data-sheet-link="paper_police_constable_2022" class="text-blue-600 hover:underline font-medium">Practice / PDF</a>
                 </div>
                 <div class="flex justify-between items-center p-3 hover:bg-blue-50 rounded">
                   <div>
                     <h4 class="font-medium">Driver Constable 2021</h4>
                     <p class="text-sm text-gray-600">Written exam paper</p>
                   </div>
-                  <a href="#" class="text-blue-600 hover:underline font-medium">Download</a>
+                  <a href="/mock-tests/index.html?exam=hp-police" data-sheet-link="paper_driver_2021" class="text-blue-600 hover:underline font-medium">Practice / PDF</a>
                 </div>
                 <div class="flex justify-between items-center p-3 hover:bg-blue-50 rounded">
                   <div>
                     <h4 class="font-medium">Female Constable 2020</h4>
                     <p class="text-sm text-gray-600">Complete question paper</p>
                   </div>
-                  <a href="#" class="text-blue-600 hover:underline font-medium">Download</a>
+                  <a href="/mock-tests/index.html?exam=hp-police" data-sheet-link="paper_female_constable_2020" class="text-blue-600 hover:underline font-medium">Practice / PDF</a>
                 </div>
               </div>
               <div class="mt-4 text-right">
-                <a href="/papers/police/" class="text-blue-600 hover:underline font-medium">View all Police papers →</a>
+                <a href="/mock-tests/index.html?exam=hp-police" class="text-blue-600 hover:underline font-medium">Practice Police Mock Tests →</a>
               </div>
             </div>
             
@@ -218,32 +231,32 @@
                     <h4 class="font-medium">Patwari Exam 2023</h4>
                     <p class="text-sm text-gray-600">With answer key</p>
                   </div>
-                  <a href="#" class="text-blue-600 hover:underline font-medium">Download</a>
+                  <a href="/mock-tests/index.html?exam=hp-patwari" data-sheet-link="paper_patwari_2023" class="text-blue-600 hover:underline font-medium">Practice / PDF</a>
                 </div>
                 <div class="flex justify-between items-center p-3 hover:bg-blue-50 rounded">
                   <div>
                     <h4 class="font-medium">Kanungo Exam 2022</h4>
                     <p class="text-sm text-gray-600">Complete question paper</p>
                   </div>
-                  <a href="#" class="text-blue-600 hover:underline font-medium">Download</a>
+                  <a href="/mock-tests/index.html?exam=hp-patwari" data-sheet-link="paper_kanungo_2022" class="text-blue-600 hover:underline font-medium">Practice / PDF</a>
                 </div>
                 <div class="flex justify-between items-center p-3 hover:bg-blue-50 rounded">
                   <div>
                     <h4 class="font-medium">Patwari Exam 2021</h4>
                     <p class="text-sm text-gray-600">With solved questions</p>
                   </div>
-                  <a href="#" class="text-blue-600 hover:underline font-medium">Download</a>
+                  <a href="/mock-tests/index.html?exam=hp-patwari" data-sheet-link="paper_patwari_2021" class="text-blue-600 hover:underline font-medium">Practice / PDF</a>
                 </div>
                 <div class="flex justify-between items-center p-3 hover:bg-blue-50 rounded">
                   <div>
                     <h4 class="font-medium">Revenue Officer 2020</h4>
                     <p class="text-sm text-gray-600">Complete question paper</p>
                   </div>
-                  <a href="#" class="text-blue-600 hover:underline font-medium">Download</a>
+                  <a href="/mock-tests/index.html?exam=hp-patwari" data-sheet-link="paper_revenue_2020" class="text-blue-600 hover:underline font-medium">Practice / PDF</a>
                 </div>
               </div>
               <div class="mt-4 text-right">
-                <a href="/papers/revenue/" class="text-blue-600 hover:underline font-medium">View all Revenue papers →</a>
+                <a href="/mock-tests/index.html?exam=hp-patwari" class="text-blue-600 hover:underline font-medium">Practice Patwari Mock Tests →</a>
               </div>
             </div>
           </div>
@@ -272,32 +285,32 @@
                     <h4 class="font-medium">TGT (Arts) 2023</h4>
                     <p class="text-sm text-gray-600">Complete question paper</p>
                   </div>
-                  <a href="#" class="text-blue-600 hover:underline font-medium">Download</a>
+                  <a href="/mock-tests/index.html?exam=hp-tet" data-sheet-link="paper_tgt_arts_2023" class="text-blue-600 hover:underline font-medium">Practice / PDF</a>
                 </div>
                 <div class="flex justify-between items-center p-3 hover:bg-blue-50 rounded">
                   <div>
                     <h4 class="font-medium">PGT (Science) 2022</h4>
                     <p class="text-sm text-gray-600">With answer key</p>
                   </div>
-                  <a href="#" class="text-blue-600 hover:underline font-medium">Download</a>
+                  <a href="/mock-tests/index.html?exam=hp-tet" data-sheet-link="paper_pgt_science_2022" class="text-blue-600 hover:underline font-medium">Practice / PDF</a>
                 </div>
                 <div class="flex justify-between items-center p-3 hover:bg-blue-50 rounded">
                   <div>
-                    <h4 class="font-medium">JBT Exam 2021</h4>
-                    <p class="text-sm text-gray-600">Complete question paper</p>
+                    <h4 class="font-medium">JBT Exam 2021 / 2025</h4>
+                    <p class="text-sm text-gray-600">Interactive question paper</p>
                   </div>
-                  <a href="#" class="text-blue-600 hover:underline font-medium">Download</a>
+                  <a href="/entrance-exams/jbt/jbt-papers/jbt-2025.html" data-sheet-link="paper_jbt_2021" class="text-blue-600 hover:underline font-medium">Attempt / PDF</a>
                 </div>
                 <div class="flex justify-between items-center p-3 hover:bg-blue-50 rounded">
                   <div>
                     <h4 class="font-medium">Lecturer (College) 2020</h4>
                     <p class="text-sm text-gray-600">Subject-wise papers</p>
                   </div>
-                  <a href="#" class="text-blue-600 hover:underline font-medium">Download</a>
+                  <a href="/request-papers.html?exam=Lecturer+2020" data-sheet-link="paper_lecturer_2020" class="text-blue-600 hover:underline font-medium">Get Paper</a>
                 </div>
               </div>
               <div class="mt-4 text-right">
-                <a href="/papers/teaching/" class="text-blue-600 hover:underline font-medium">View all Teaching papers →</a>
+                <a href="/mock-tests/index.html?exam=hp-tet" class="text-blue-600 hover:underline font-medium">Practice Teaching Mock Tests →</a>
               </div>
             </div>
             
@@ -315,32 +328,32 @@
                     <h4 class="font-medium">Medical Officer 2023</h4>
                     <p class="text-sm text-gray-600">Complete question paper</p>
                   </div>
-                  <a href="#" class="text-blue-600 hover:underline font-medium">Download</a>
+                  <a href="/request-papers.html?exam=Medical+Officer+2023" data-sheet-link="paper_mo_2023" class="text-blue-600 hover:underline font-medium">Get Paper</a>
                 </div>
                 <div class="flex justify-between items-center p-3 hover:bg-blue-50 rounded">
                   <div>
                     <h4 class="font-medium">Staff Nurse 2022</h4>
                     <p class="text-sm text-gray-600">With answer key</p>
                   </div>
-                  <a href="#" class="text-blue-600 hover:underline font-medium">Download</a>
+                  <a href="/request-papers.html?exam=Staff+Nurse+2022" data-sheet-link="paper_staff_nurse_2022" class="text-blue-600 hover:underline font-medium">Get Paper</a>
                 </div>
                 <div class="flex justify-between items-center p-3 hover:bg-blue-50 rounded">
                   <div>
                     <h4 class="font-medium">ANM Exam 2021</h4>
                     <p class="text-sm text-gray-600">Complete question paper</p>
                   </div>
-                  <a href="#" class="text-blue-600 hover:underline font-medium">Download</a>
+                  <a href="/request-papers.html?exam=ANM+Exam+2021" data-sheet-link="paper_anm_2021" class="text-blue-600 hover:underline font-medium">Get Paper</a>
                 </div>
                 <div class="flex justify-between items-center p-3 hover:bg-blue-50 rounded">
                   <div>
                     <h4 class="font-medium">BSc Nursing Entrance 2020</h4>
                     <p class="text-sm text-gray-600">With solved questions</p>
                   </div>
-                  <a href="#" class="text-blue-600 hover:underline font-medium">Download</a>
+                  <a href="/request-papers.html?exam=BSc+Nursing+2020" data-sheet-link="paper_bsc_nursing_2020" class="text-blue-600 hover:underline font-medium">Get Paper</a>
                 </div>
               </div>
               <div class="mt-4 text-right">
-                <a href="/papers/medical/" class="text-blue-600 hover:underline font-medium">View all Medical papers →</a>
+                <a href="/request-papers.html" class="text-blue-600 hover:underline font-medium">Request Medical Papers →</a>
               </div>
             </div>
           </div>
@@ -382,6 +395,10 @@
         </div>
       </section>
 
+      <!-- Recommended Books & Support -->
+      <section class="mb-12" id="papers-books-container"></section>
+      <section class="mb-12" id="papers-support-container"></section>
+
       <!-- Request Papers Section -->
       <section class="bg-white rounded-xl shadow p-8 text-center">
         <h2 class="text-2xl font-bold mb-4 text-blue-800">Can't Find a Specific Paper?</h2>
@@ -392,9 +409,58 @@
 
     <!-- Footer -->
     <div id="footer-placeholder"></div>
-   <!-- Include the component loader -->
-  <script src="/load-components.js"></script>
-  <!-- Load Analytics Dynamically -->
-<script src="/assets/load-analytics.js"></script>
+    <script src="/load-components.js"></script>
+    <script src="/assets/load-analytics.js"></script>
+    <script src="/assets/sheet-config.js"></script>
+    <script src="/assets/sheet-db.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', async function () {
+        if (!window.SheetDB) return;
+        SheetDB.renderRecommendedBooks('papers-books-container', 'all', 'Recommended Reference Books');
+        SheetDB.renderSupportWidget('papers-support-container');
+
+        var allPapers = await SheetDB.getPapers();
+        var grid = document.getElementById('live-papers-grid');
+        var searchEl = document.getElementById('paper-search-input');
+        var catEl = document.getElementById('paper-category-filter');
+        var btnEl = document.getElementById('paper-search-btn');
+
+        function renderPapers() {
+          var q = (searchEl.value || '').trim().toLowerCase();
+          var cat = catEl.value;
+          var list = allPapers.filter(function (p) {
+            var catMatch = (cat === 'all' || p.category === cat);
+            var hay = (p.title + ' ' + p.category + ' ' + p.description + ' ' + p.year).toLowerCase();
+            return catMatch && (!q || hay.indexOf(q) !== -1);
+          });
+          if (!list.length) {
+            grid.innerHTML = '<div class="col-span-full text-center text-gray-500 py-6">No matching papers found. <a href="/request-papers.html" class="text-blue-600 underline">Request this paper →</a></div>';
+            return;
+          }
+          grid.innerHTML = list.map(function (p) {
+            return (
+              '<div class="border border-gray-200 rounded-xl p-4 flex flex-col justify-between hover:shadow-md transition bg-gray-50/50">' +
+                '<div>' +
+                  '<div class="flex justify-between items-center gap-2 mb-2">' +
+                    '<span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2 py-0.5 rounded-full">' + SheetDB.escapeHtml(p.category) + '</span>' +
+                    (p.year ? '<span class="text-xs font-bold text-gray-500">' + SheetDB.escapeHtml(p.year) + '</span>' : '') +
+                  '</div>' +
+                  '<h3 class="font-bold text-gray-900 text-base mb-1">' + SheetDB.escapeHtml(p.title) + '</h3>' +
+                  '<p class="text-xs text-gray-600 mb-3">' + SheetDB.escapeHtml(p.description || '') + '</p>' +
+                '</div>' +
+                '<a href="' + SheetDB.escapeHtml(p.url || '#') + '" class="inline-block text-center bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 px-3 rounded-lg text-sm transition">' +
+                  SheetDB.escapeHtml(p.action_label || 'Open Resource') + ' →' +
+                '</a>' +
+              '</div>'
+            );
+          }).join('');
+        }
+
+        renderPapers();
+        searchEl.addEventListener('input', renderPapers);
+        catEl.addEventListener('change', renderPapers);
+        btnEl.addEventListener('click', renderPapers);
+      });
+    </script>
 </body>
 </html>
