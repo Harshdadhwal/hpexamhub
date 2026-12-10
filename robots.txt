@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /sheet-setup.html
+
+Sitemap: https://hpexamhub.in/sitemap.xml

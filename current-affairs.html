@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Himachal Pradesh &amp; National Current Affairs | HP Exam Hub</title>
+  <meta name="description"
+    content="Daily Himachal Pradesh and National Current Affairs notes, exam highlights, and linked Daily Quizzes for HPPSC HAS, HP Patwari, HP Police, JBT, TET, and HPRCA exams." />
+  <meta name="keywords"
+    content="HP Current Affairs, Himachal Pradesh Current Affairs, Daily GK Quiz HP, HPPSC HAS Current Affairs, HPRCA GK, HP Exam Hub" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <link rel="canonical" href="https://hpexamhub.in/current-affairs.html" />
+  <link rel="icon" href="/assets/logo.png" />
+
+  <!-- OpenGraph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Himachal Pradesh &amp; National Current Affairs | HP Exam Hub" />
+  <meta property="og:description"
+    content="Exam-focused Himachal Pradesh and National Current Affairs updates synced with Daily Practice Quizzes." />
+  <meta property="og:url" content="https://hpexamhub.in/current-affairs.html" />
+  <meta property="og:site_name" content="HP Exam Hub" />
+  <meta property="og:image" content="https://hpexamhub.in/assets/hpexam.png" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="HP &amp; National Current Affairs | HP Exam Hub" />
+  <meta name="twitter:description"
+    content="Read concise Himachal Pradesh and National Current Affairs and attempt linked Daily Quizzes." />
+
+  <!-- Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "HP Exam Hub Current Affairs",
+    "description": "Himachal Pradesh and National Current Affairs updates with exam takeaways and daily quizzes.",
+    "url": "https://hpexamhub.in/current-affairs.html",
+    "publisher": {
+      "@type": "EducationalOrganization",
+      "name": "HP Exam Hub",
+      "url": "https://hpexamhub.in/"
+    }
+  }
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+
+<body class="bg-gray-100 text-gray-800 font-nunito">
+
+  <!-- Header -->
+  <div id="header-placeholder"></div>
+
+  <!-- Hero -->
+  <section class="bg-gradient-to-r from-blue-600 to-blue-800 text-white py-14 text-center">
+    <div class="max-w-4xl mx-auto px-4">
+      <span class="inline-block bg-yellow-400 text-black text-xs sm:text-sm font-bold px-3 py-1 rounded-full mb-3">
+        Daily Exam Updates • Synced with Google Sheets
+      </span>
+      <h1 class="text-3xl sm:text-5xl font-bold mb-4">Himachal Pradesh &amp; National Current Affairs</h1>
+      <p class="text-lg sm:text-xl text-blue-100 mb-6">
+        Concise daily news digests, state policy notes, and direct links to Daily Quizzes for HPPSC, HPRCA, Police, Patwari &amp; Teaching exams.
+      </p>
+      <div class="flex flex-wrap justify-center gap-3">
+        <a href="#ca-list-section"
+          class="bg-yellow-400 hover:bg-yellow-500 text-black font-bold py-2.5 px-6 rounded-lg shadow transition">
+          Browse Current Affairs
+        </a>
+        <a href="/mock-tests/index.html#daily-quizzes-section"
+          class="bg-white hover:bg-blue-50 text-blue-800 font-bold py-2.5 px-6 rounded-lg shadow transition">
+          Attempt Daily Quizzes →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Breadcrumb -->
+  <nav aria-label="Breadcrumb" class="bg-blue-50 py-3 px-4 border-b border-blue-100">
+    <div class="max-w-7xl mx-auto text-sm flex flex-wrap justify-between items-center gap-2">
+      <div>
+        <a href="/" class="text-blue-600 hover:underline">Home</a> &gt;
+        <span class="text-gray-700 font-medium">Current Affairs</span>
+      </div>
+      <span id="ca-source-badge" class="text-xs text-gray-500"></span>
+    </div>
+  </nav>
+
+  <main id="ca-list-section" class="max-w-7xl mx-auto px-4 py-10 space-y-10">
+
+    <!-- Filter & Search -->
+    <section class="bg-white rounded-xl shadow p-6">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div>
+          <h2 class="text-2xl font-bold text-blue-800">Latest Current Affairs Digest</h2>
+          <p class="text-sm text-gray-600">Filter by category, month, or search topic keywords.</p>
+        </div>
+        <div class="flex flex-col sm:flex-row gap-3">
+          <input type="text" id="ca-search-input" placeholder="Search topic (e.g. HPSEBL, RBI, Solar)..."
+            class="px-4 py-2 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+          <select id="ca-category-filter"
+            class="px-4 py-2 border border-gray-300 rounded-lg text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <option value="all">All Categories</option>
+          </select>
+          <select id="ca-month-filter"
+            class="px-4 py-2 border border-gray-300 rounded-lg text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <option value="all">All Months</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <!-- Current Affairs Cards -->
+    <section id="ca-list" class="grid md:grid-cols-2 gap-6">
+      <div class="col-span-full bg-white rounded-xl p-10 text-center text-gray-500">Loading current affairs...</div>
+    </section>
+
+    <!-- Daily Quiz Banner CTA -->
+    <section class="bg-blue-700 text-white rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-4 shadow">
+      <div>
+        <h2 class="text-2xl font-bold mb-1">Test Your Preparation with Today's Daily Quiz</h2>
+        <p class="text-blue-100 text-sm sm:text-base">
+          Revise Himachal GK, state news, economy, and national events with interactive MCQs synced from Google Sheets.
+        </p>
+      </div>
+      <a href="/mock-tests/index.html#daily-quizzes-section"
+        class="flex-shrink-0 bg-yellow-400 hover:bg-yellow-500 text-black font-bold px-6 py-3 rounded-lg transition">
+        Go to Daily Quizzes →
+      </a>
+    </section>
+
+    <!-- Recommended Books & Support -->
+    <section id="ca-books-container"></section>
+    <section id="ca-support-container"></section>
+
+  </main>
+
+  <!-- Footer -->
+  <div id="footer-placeholder"></div>
+
+  <script src="/load-components.js"></script>
+  <script src="/assets/load-analytics.js"></script>
+  <script src="/assets/sheet-config.js"></script>
+  <script src="/assets/sheet-db.js"></script>
+
+  <script>
+    (function () {
+      var allItems = [];
+      var listEl = document.getElementById('ca-list');
+      var searchEl = document.getElementById('ca-search-input');
+      var catEl = document.getElementById('ca-category-filter');
+      var monthEl = document.getElementById('ca-month-filter');
+
+      function populateFilters(items) {
+        var cats = {};
+        var months = {};
+        items.forEach(function (item) {
+          if (item.category && !cats[item.category]) {
+            cats[item.category] = true;
+            var opt = document.createElement('option');
+            opt.value = item.category;
+            opt.textContent = item.category;
+            catEl.appendChild(opt);
+          }
+          if (item.month && !months[item.month]) {
+            months[item.month] = true;
+            var mOpt = document.createElement('option');
+            mOpt.value = item.month;
+            mOpt.textContent = item.month;
+            monthEl.appendChild(mOpt);
+          }
+        });
+      }
+
+      function renderCards() {
+        var q = (searchEl.value || '').trim().toLowerCase();
+        var cat = catEl.value;
+        var month = monthEl.value;
+
+        var filtered = allItems.filter(function (item) {
+          var matchCat = (cat === 'all' || item.category === cat);
+          var matchMonth = (month === 'all' || item.month === month);
+          var hay = (item.title + ' ' + item.summary + ' ' + (item.key_points || '') + ' ' + (item.category || '')).toLowerCase();
+          var matchQ = (!q || hay.indexOf(q) !== -1);
+          return matchCat && matchMonth && matchQ;
+        });
+
+        if (!allItems.length) {
+          listEl.innerHTML = '<div class="col-span-full bg-white rounded-xl p-10 text-center text-gray-500">No active current affairs updates found in the Google Sheet <code>current_affairs</code> tab.</div>';
+          return;
+        }
+
+        if (!filtered.length) {
+          listEl.innerHTML = '<div class="col-span-full bg-white rounded-xl p-10 text-center text-gray-500">No current affairs updates matched your filter.</div>';
+          return;
+        }
+
+        listEl.innerHTML = filtered.map(function (item) {
+          var points = String(item.key_points || '')
+            .split('|')
+            .map(function (p) { return p.trim(); })
+            .filter(Boolean);
+
+          var pointsHtml = points.length
+            ? '<ul class="list-disc pl-5 space-y-1 text-sm text-gray-700 mb-5 bg-blue-50/70 rounded-lg p-3.5">' +
+                points.map(function (p) { return '<li>' + SheetDB.escapeHtml(p) + '</li>'; }).join('') +
+              '</ul>'
+            : '';
+
+          var quizAction = item.quiz_id
+            ? '<a href="/mock-tests/index.html?quiz=' + encodeURIComponent(item.quiz_id) + '" ' +
+                'class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold px-4 py-2 rounded-lg text-sm transition">' +
+                'Practice Related Daily Quiz →</a>'
+            : '<a href="/mock-tests/index.html#daily-quizzes-section" ' +
+                'class="inline-block bg-gray-100 hover:bg-gray-200 text-blue-800 font-semibold px-4 py-2 rounded-lg text-sm transition">' +
+                'Open Daily Quizzes →</a>';
+
+          var articleIdAttr = item.id ? ' id="' + SheetDB.escapeHtml(item.id) + '"' : '';
+
+          return (
+            '<article' + articleIdAttr + ' class="bg-white rounded-xl shadow hover:shadow-md transition p-6 border border-gray-100 flex flex-col justify-between">' +
+              '<div>' +
+                '<div class="flex flex-wrap items-center justify-between gap-2 mb-3">' +
+                  '<div class="flex flex-wrap items-center gap-2">' +
+                    '<span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">' + SheetDB.escapeHtml(item.category || 'Current Affairs') + '</span>' +
+                    (item.month ? '<span class="bg-gray-100 text-gray-700 text-xs font-medium px-2.5 py-0.5 rounded-full">' + SheetDB.escapeHtml(item.month) + '</span>' : '') +
+                  '</div>' +
+                  (item.date ? '<time class="text-xs font-semibold text-gray-500">' + SheetDB.escapeHtml(item.date) + '</time>' : '') +
+                '</div>' +
+                '<h3 class="text-xl font-bold text-gray-900 mb-2">' + SheetDB.escapeHtml(item.title) + '</h3>' +
+                '<p class="text-sm text-gray-700 leading-relaxed mb-4">' + SheetDB.escapeHtml(item.summary) + '</p>' +
+                pointsHtml +
+              '</div>' +
+              '<div class="pt-3 border-t flex items-center justify-between gap-3">' +
+                quizAction +
+                '<span class="text-xs text-gray-400">Exam Digest</span>' +
+              '</div>' +
+            '</article>'
+          );
+        }).join('');
+      }
+
+      searchEl.addEventListener('input', renderCards);
+      catEl.addEventListener('change', renderCards);
+      monthEl.addEventListener('change', renderCards);
+
+      document.addEventListener('DOMContentLoaded', async function () {
+        allItems = await SheetDB.getCurrentAffairs();
+        var meta = SheetDB.getLastMeta('currentAffairs');
+        var badge = document.getElementById('ca-source-badge');
+        if (badge) {
+          badge.textContent = (meta && meta.ok)
+            ? 'Live Sync: Google Sheets (' + allItems.length + (allItems.length === 1 ? ' Update' : ' Updates') + ')'
+            : 'Unable to connect to Google Sheets';
+        }
+        populateFilters(allItems);
+        renderCards();
+
+        SheetDB.renderRecommendedBooks('ca-books-container', 'all', 'Recommended GK & Current Affairs Books');
+        SheetDB.renderSupportWidget('ca-support-container');
+      });
+    })();
+  </script>
+</body>
+
+</html>

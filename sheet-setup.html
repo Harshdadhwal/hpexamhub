@@ -5,7 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Google Sheets CMS Setup &amp; Live Tester | HP Exam Hub</title>
-  <meta name="description" content="Connect a public Google Sheet to HP Exam Hub on GitHub Pages to update mock tests, questions, govt jobs, books, papers, and all site links without editing HTML." />
+  <meta name="description" content="Connect a public Google Sheet to HP Exam Hub on GitHub Pages to update current affairs, daily quizzes, mock tests, questions, govt jobs, books, papers, and all site links without editing HTML." />
   <meta name="robots" content="noindex, nofollow" />
   <link rel="icon" href="/assets/logo.png" />
   <script src="https://cdn.tailwindcss.com"></script>
@@ -18,8 +18,8 @@
 
   <section class="bg-gradient-to-r from-blue-700 to-blue-900 text-white py-12 text-center">
     <div class="max-w-4xl mx-auto px-4">
-      <h1 class="text-3xl sm:text-4xl font-bold mb-3">Google Sheets Live Database &amp; Link Manager</h1>
-      <p class="text-lg text-blue-100">Update Mock Tests, Govt Jobs, Books, Papers &amp; Every Website Link on GitHub Pages from Google Sheets</p>
+      <h1 class="text-3xl sm:text-4xl font-bold mb-3">Google Sheets Live Database &amp; Content Manager</h1>
+      <p class="text-lg text-blue-100">Update Current Affairs, Daily Quizzes, Mock Tests, Govt Jobs, Books, Papers &amp; Site Links on GitHub Pages from Google Sheets</p>
     </div>
   </section>
 
@@ -27,23 +27,31 @@
 
     <!-- 4-Step Setup -->
     <section class="bg-white rounded-xl shadow p-6 sm:p-8">
-      <h2 class="text-2xl font-bold text-blue-800 mb-4">How to Connect Your Google Sheet</h2>
+      <h2 class="text-2xl font-bold text-blue-800 mb-4">How to Connect Your Google Sheet (10 Tabs)</h2>
       <ol class="list-decimal list-inside space-y-3 text-gray-700">
-        <li>Create a Google Sheet with tabs named <strong>exactly</strong> (all lowercase): <code>exams</code>, <code>mock_tests</code>, <code>questions</code>, <code>jobs</code>, <code>books</code>, <code>papers</code>, <code>links</code>, and <code>settings</code>.</li>
+        <li>Create these tabs in your Google Sheet named <strong>exactly</strong> (all lowercase): <code>current_affairs</code>, <code>daily_quizzes</code>, <code>exams</code>, <code>mock_tests</code>, <code>questions</code>, <code>jobs</code>, <code>books</code>, <code>papers</code>, <code>links</code>, and <code>settings</code>.</li>
         <li>Click <strong>Share → General access → Anyone with the link (Viewer)</strong>.</li>
-        <li>Paste your <strong>full Google Sheet Share link</strong> (or just the Sheet ID) into the Live Tester below and click <strong>Test All 8 Tabs</strong> to check for any column typos (for example, <code>settings</code> cell <code>A1</code> must be <code>key</code>, not <code>d</code>).</li>
-        <li>Paste that Sheet ID (or full share URL) into <code>googleSheetId</code> inside <code>/assets/sheet-config.js</code> and commit to GitHub. Your live GitHub Pages site will immediately read updates from Google Sheets!</li>
+        <li>Paste your <strong>full Google Sheet Share link</strong> (or just the Sheet ID) into the Live Tester below and click <strong>Test All 10 Tabs</strong> to check connection &amp; headers.</li>
+        <li><strong>Adding Current Affairs + Daily Quiz Questions (3 tabs only):</strong>
+          <ul class="list-disc list-inside ml-5 mt-1 space-y-1 text-sm">
+            <li><strong>Step A (<code>current_affairs</code> tab):</strong> Add your news row and set <code>quiz_id</code> (e.g. <code>dq-hp-dec-2</code>).</li>
+            <li><strong>Step B (<code>daily_quizzes</code> tab):</strong> Add 1 row with the matching <code>quiz_id = dq-hp-dec-2</code>, title, date, and <code>active = TRUE</code>. (You do <strong>not</strong> need to add it to <code>mock_tests</code>.)</li>
+            <li><strong>Step C (<code>questions</code> tab):</strong> Add each MCQ row with <code>exam_id = daily-quiz</code>, <code>test_id = dq-hp-dec-2</code>, unique <code>question_id</code> (e.g. <code>dec2-q1</code>), options A–D, and <code>correct_index</code> (<code>0</code>=A, <code>1</code>=B, <code>2</code>=C, <code>3</code>=D).</li>
+          </ul>
+        </li>
       </ol>
     </section>
 
     <!-- Live Connection Tester -->
     <section class="bg-white rounded-xl shadow p-6 sm:p-8">
       <h2 class="text-2xl font-bold text-blue-800 mb-3">🔌 Live Google Sheet Diagnostic &amp; Tester</h2>
-      <p class="text-sm text-gray-600 mb-4">Paste either your <strong>full Google Sheet Share link</strong> (e.g. <code>https://docs.google.com/spreadsheets/d/.../edit?usp=sharing</code>) or just the <strong>Sheet ID</strong>.</p>
+      <p class="text-sm text-gray-600 mb-4">Paste either your <strong>full Google Sheet Share link</strong> or just the <strong>Sheet ID</strong>.</p>
       <div class="flex flex-col sm:flex-row gap-3 mb-4">
         <input type="text" id="test-sheet-id" placeholder="Paste Google Sheet Share URL or Sheet ID"
           class="flex-1 p-3 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
         <select id="test-tab-name" class="p-3 border border-gray-300 rounded-lg text-sm bg-white">
+          <option value="currentAffairs">current_affairs</option>
+          <option value="dailyQuizzes">daily_quizzes</option>
           <option value="exams">exams</option>
           <option value="mockTests">mock_tests</option>
           <option value="questions">questions</option>
@@ -59,7 +67,7 @@
         </button>
         <button type="button" id="run-all-tabs-btn"
           class="bg-green-600 hover:bg-green-700 text-white font-bold px-5 py-3 rounded-lg text-sm transition">
-          Test All 8 Tabs
+          Test All 10 Tabs
         </button>
       </div>
       <div id="config-snippet-box" class="hidden mb-4 bg-blue-50 border border-blue-200 rounded-lg p-3 text-xs text-blue-900">
@@ -68,14 +76,20 @@
       <pre id="sheet-test-output" class="bg-gray-900 text-green-300 text-xs p-4 rounded-lg overflow-x-auto hidden whitespace-pre-wrap"></pre>
     </section>
 
-    <!-- Full Pre-filled Data Export -->
+    <!-- Full Pre-filled Data Export & JBT 2025 Extractor -->
     <section class="bg-blue-50 border border-blue-200 rounded-xl p-6 sm:p-8">
-      <h2 class="text-2xl font-bold text-blue-800 mb-2">🚀 Export Complete Current Site Data to CSV</h2>
-      <p class="text-sm text-gray-700 mb-4">Instead of typing 7 exams, 35 mock tests, 183 questions, and all 40+ links manually, download the full pre-filled CSVs and import them directly into Google Sheets (<strong>File → Import → Replace current sheet</strong>).</p>
+      <h2 class="text-2xl font-bold text-blue-800 mb-2">🚀 Export Site Data &amp; Extract 2025 JBT Paper to CSV</h2>
+      <p class="text-sm text-gray-700 mb-4">
+        Download complete CSV files (including extracting the full <strong>100-question 2025 HP JBT Paper</strong> and Daily Quiz questions) and import them into Google Sheets via <strong>File → Import → Replace current sheet</strong> or append to your <code>questions</code> tab.
+      </p>
       <div class="flex flex-wrap gap-3" id="full-export-buttons">
+        <button type="button" data-full-export="current_affairs" class="bg-white border border-blue-600 text-blue-700 hover:bg-blue-600 hover:text-white font-bold px-4 py-2 rounded-lg text-xs transition">Export Current Affairs CSV</button>
+        <button type="button" data-full-export="daily_quizzes" class="bg-white border border-indigo-600 text-indigo-700 hover:bg-indigo-600 hover:text-white font-bold px-4 py-2 rounded-lg text-xs transition">Export Daily Quizzes CSV</button>
+        <button type="button" data-full-export="daily_quiz_questions" class="bg-white border border-indigo-600 text-indigo-700 hover:bg-indigo-600 hover:text-white font-bold px-4 py-2 rounded-lg text-xs transition">Export Daily Quiz Questions CSV</button>
+        <button type="button" data-full-export="jbt_2025_questions" class="bg-green-600 hover:bg-green-700 text-white font-bold px-4 py-2 rounded-lg text-xs transition shadow-sm">Extract JBT 2025 (100 Questions) CSV</button>
         <button type="button" data-full-export="exams" class="bg-white border border-blue-600 text-blue-700 hover:bg-blue-600 hover:text-white font-bold px-4 py-2 rounded-lg text-xs transition">Export All 7 Exams CSV</button>
-        <button type="button" data-full-export="mock_tests" class="bg-white border border-blue-600 text-blue-700 hover:bg-blue-600 hover:text-white font-bold px-4 py-2 rounded-lg text-xs transition">Export All 35 Mock Tests CSV</button>
-        <button type="button" data-full-export="questions" class="bg-white border border-blue-600 text-blue-700 hover:bg-blue-600 hover:text-white font-bold px-4 py-2 rounded-lg text-xs transition">Export All 183 Questions CSV</button>
+        <button type="button" data-full-export="mock_tests" class="bg-white border border-blue-600 text-blue-700 hover:bg-blue-600 hover:text-white font-bold px-4 py-2 rounded-lg text-xs transition">Export All Mock Tests CSV</button>
+        <button type="button" data-full-export="questions" class="bg-white border border-blue-600 text-blue-700 hover:bg-blue-600 hover:text-white font-bold px-4 py-2 rounded-lg text-xs transition">Export All Mock Questions CSV</button>
         <button type="button" data-full-export="jobs" class="bg-white border border-blue-600 text-blue-700 hover:bg-blue-600 hover:text-white font-bold px-4 py-2 rounded-lg text-xs transition">Export Jobs CSV</button>
         <button type="button" data-full-export="books" class="bg-white border border-blue-600 text-blue-700 hover:bg-blue-600 hover:text-white font-bold px-4 py-2 rounded-lg text-xs transition">Export Books CSV</button>
         <button type="button" data-full-export="papers" class="bg-white border border-blue-600 text-blue-700 hover:bg-blue-600 hover:text-white font-bold px-4 py-2 rounded-lg text-xs transition">Export Papers CSV</button>
@@ -87,7 +101,7 @@
     <section class="bg-white rounded-xl shadow p-6 sm:p-8">
       <h2 class="text-2xl font-bold text-blue-800 mb-4">📥 Starter Sample CSV Templates (Exact Required Headers)</h2>
       <p class="text-sm text-gray-600 mb-6">Make sure row 1 of each tab matches these exact column headers.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4" id="csv-templates-grid"></div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4" id="csv-templates-grid"></div>
     </section>
   </main>
 
@@ -98,6 +112,8 @@
   <script>
     (function () {
       var EXPECTED_HEADERS = {
+        currentAffairs: ['id', 'date', 'month', 'category', 'title', 'summary', 'key_points', 'quiz_id', 'active'],
+        dailyQuizzes: ['quiz_id', 'title', 'date', 'category', 'description', 'duration_minutes', 'active'],
         exams: ['exam_id', 'name', 'category', 'description', 'badge', 'duration_minutes', 'negative_marking', 'active'],
         mockTests: ['exam_id', 'test_id', 'test_number', 'title', 'subtitle', 'duration_minutes', 'active'],
         questions: ['exam_id', 'test_id', 'question_id', 'section', 'question_text', 'option_a', 'option_b', 'option_c', 'option_d', 'correct_index', 'explanation'],
@@ -110,46 +126,58 @@
 
       var TEMPLATES = [
         {
+          name: 'current_affairs.csv',
+          tab: 'current_affairs',
+          desc: 'Publish HP & National Current Affairs cards and link each to a Daily Quiz',
+          csv: 'id,date,month,category,title,summary,key_points,quiz_id,active\nca-hp-sample,2026-12-09,December 2026,Himachal Pradesh,HP Solar & Hydro Highlights,Overview of new state green energy updates relevant for HP exams.,Point 1 | Point 2 | Point 3,dq-hp-dec-1,TRUE\n'
+        },
+        {
+          name: 'daily_quizzes.csv',
+          tab: 'daily_quizzes',
+          desc: 'Create Daily Quiz cards shown on Mock Tests; add matching questions via test_id = quiz_id',
+          csv: 'quiz_id,title,date,category,description,duration_minutes,active\ndq-hp-dec-1,Daily Quiz: Himachal Pradesh GK,2026-12-09,HP Current Affairs,Quick 5-question practice quiz for HPPSC and HPRCA exams.,10,TRUE\n'
+        },
+        {
           name: 'exams.csv',
           tab: 'exams',
-          desc: 'Add or edit exams (5 mock tests per exam)',
-          csv: 'exam_id,name,category,description,badge,duration_minutes,negative_marking,active\nhp-police,HP Police Constable,Police & Defense,HP GK Reasoning Maths Hindi & Science,5 Free Mock Tests,20,0,TRUE\n'
+          desc: 'Add or edit mock test exams',
+          csv: 'exam_id,name,category,description,badge,duration_minutes,negative_marking,active\nhp-police,HP Police Constable,Police & Defense,HP GK Reasoning Maths Hindi & Science,5 Mock Tests,20,0,TRUE\n'
         },
         {
           name: 'mock_tests.csv',
           tab: 'mock_tests',
-          desc: 'Add Mock Test 1–5 rows under any exam_id',
+          desc: 'Add Mock Test rows under any exam_id',
           csv: 'exam_id,test_id,test_number,title,subtitle,duration_minutes,active\nhp-police,police-1,1,Mock Test 1: Full Syllabus,HP GK & Reasoning,20,TRUE\n'
         },
         {
           name: 'questions.csv',
           tab: 'questions',
-          desc: 'Add MCQs with options A-D, correct index (0-3 or A-D) & explanation',
-          csv: 'exam_id,test_id,question_id,section,question_text,option_a,option_b,option_c,option_d,correct_index,explanation\nhp-police,police-1,q1,HP GK,Which river is known as Askini in Vedic texts?,Satluj,Beas,Chenab,Ravi,2,Chenab is called Askini in Vedic texts.\n'
+          desc: 'Add MCQs for Mock Tests OR Daily Quizzes (set exam_id=daily-quiz & test_id=quiz_id)',
+          csv: 'exam_id,test_id,question_id,section,question_text,option_a,option_b,option_c,option_d,correct_index,explanation\ndaily-quiz,dq-hp-dec-1,dq_1,HP GK,Which river is known as Askini in Vedic texts?,Satluj,Beas,Chenab,Ravi,2,Chenab is called Askini in Vedic texts.\n'
         },
         {
           name: 'jobs.csv',
           tab: 'jobs',
-          desc: 'Add new HP Govt Job rows (auto-renders on notifications/govt.html)',
+          desc: 'Add HP Govt Job rows (auto-renders on notifications/govt.html)',
           csv: 'id,title,department,category,badge,start_date,last_date,total_posts,stipend_or_pay,detail_url,active\nhp-patwari-2027,HP Patwari Recruitment 2027,Revenue Dept,Patwari,New,01/02/2027,28/02/2027,530,As per HP Govt,https://hprca.hp.gov.in,TRUE\n'
         },
         {
           name: 'books.csv',
           tab: 'books',
-          desc: 'Manage Amazon/Flipkart affiliate book cards across all pages',
+          desc: 'Manage book recommendation cards across all pages',
           csv: 'id,title,author,category,price,exam_tags,description,affiliate_url,active\nhp-gk-balokhra,The Wonderland Himachal Pradesh,Jagmohan Balokhra,HP GK,Check Price,"all,has,police,patwari",Most trusted HP GK reference book.,https://www.amazon.in/dp/B000000000?tag=YOUR_TAG,TRUE\n'
         },
         {
           name: 'papers.csv',
           tab: 'papers',
-          desc: 'Add downloadable paper PDFs & practice links to Previous Year Papers',
-          csv: 'id,title,category,year,description,url,action_label,active\nhas-2025,HAS Prelims 2025 Paper,HPPSC Exams,2025,Solved GS Paper with answer key,/mock-tests/index.html?exam=hppsc-has,Attempt Online,TRUE\n'
+          desc: 'Add paper PDFs & guides to College & Entrance Papers',
+          csv: 'id,title,category,year,description,url,action_label,active\njbt-2025-interactive,HP JBT 2025 Paper,Teaching Exams,2025,100 Questions with explanations,/mock-tests/index.html?exam=hp-jbt&test=jbt-2025-full,Attempt Online,TRUE\n'
         },
         {
           name: 'links.csv',
           tab: 'links',
-          desc: 'Control EVERY portal, paper PDF, nav & social link across the site',
-          csv: 'key,label,url,category,active\ntelegram_channel,Telegram Channel,https://t.me/hpexamhub,social,TRUE\nportal_hppsc,HPPSC Official Portal,https://www.hppsc.hp.gov.in/,portal,TRUE\npaper_has_2023,HAS Prelims 2023,https://drive.google.com/file/d/EXAMPLE/view,paper,TRUE\n'
+          desc: 'Control portal, paper PDF, nav & social links across the site',
+          csv: 'key,label,url,category,active\nnav_current_affairs,Current Affairs,/current-affairs.html,nav,TRUE\ntelegram_channel,Telegram Channel,https://t.me/hpexamhub,social,TRUE\nportal_hppsc,HPPSC Official Portal,https://www.hppsc.hp.gov.in/,portal,TRUE\n'
         },
         {
           name: 'settings.csv',
@@ -209,6 +237,63 @@
       document.querySelectorAll('[data-full-export]').forEach(function (btn) {
         btn.addEventListener('click', async function () {
           var type = this.getAttribute('data-full-export');
+
+          if (type === 'jbt_2025_questions') {
+            var jbtRows = await SheetDB.getJbt2025FlatQuestions();
+            downloadCsv('hpexamhub-jbt-2025-100q.csv', toCsv(EXPECTED_HEADERS.questions, jbtRows));
+            return;
+          }
+
+          if (type === 'current_affairs') {
+            var caRes = await fetch('/data/current-affairs.json');
+            var caRows = await caRes.json();
+            downloadCsv('hpexamhub-current-affairs.csv', toCsv(EXPECTED_HEADERS.currentAffairs, caRows));
+            return;
+          }
+
+          if (type === 'daily_quizzes') {
+            var dqRes = await fetch('/data/daily-quizzes.json');
+            var dqList = await dqRes.json();
+            var dqRows = dqList.map(function (qz) {
+              return {
+                quiz_id: qz.quiz_id,
+                title: qz.title,
+                date: qz.date,
+                category: qz.category,
+                description: qz.description,
+                duration_minutes: qz.duration_minutes,
+                active: qz.active
+              };
+            });
+            downloadCsv('hpexamhub-daily-quizzes.csv', toCsv(EXPECTED_HEADERS.dailyQuizzes, dqRows));
+            return;
+          }
+
+          if (type === 'daily_quiz_questions') {
+            var dqRes2 = await fetch('/data/daily-quizzes.json');
+            var dqList2 = await dqRes2.json();
+            var qRows = [];
+            dqList2.forEach(function (qz) {
+              (qz.questions || []).forEach(function (q) {
+                qRows.push({
+                  exam_id: 'daily-quiz',
+                  test_id: qz.quiz_id,
+                  question_id: q.id,
+                  section: q.section || qz.category,
+                  question_text: q.text,
+                  option_a: (q.options && q.options[0]) || '',
+                  option_b: (q.options && q.options[1]) || '',
+                  option_c: (q.options && q.options[2]) || '',
+                  option_d: (q.options && q.options[3]) || '',
+                  correct_index: q.correct,
+                  explanation: q.explanation || ''
+                });
+              });
+            });
+            downloadCsv('hpexamhub-daily-quiz-questions.csv', toCsv(EXPECTED_HEADERS.questions, qRows));
+            return;
+          }
+
           if (type === 'exams' || type === 'mock_tests' || type === 'questions') {
             var res = await fetch('/data/mock-tests.json');
             var data = await res.json();
@@ -321,8 +406,8 @@
           out.textContent = 'Please paste your Google Sheet Share URL or Sheet ID first.';
           return;
         }
-        var tabKeys = ['exams', 'mockTests', 'questions', 'jobs', 'books', 'papers', 'links', 'settings'];
-        out.textContent = 'Testing all 8 tabs...\n';
+        var tabKeys = ['currentAffairs', 'dailyQuizzes', 'exams', 'mockTests', 'questions', 'jobs', 'books', 'papers', 'links', 'settings'];
+        out.textContent = 'Testing all 10 tabs...\n';
         var report = [];
         for (var i = 0; i < tabKeys.length; i++) {
           var k = tabKeys[i];

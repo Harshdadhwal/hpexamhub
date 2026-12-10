@@ -2,1096 +2,750 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description"
-        content="Free HP JBT 2025 Mock Test - Practice with actual exam pattern questions for Hindi, English, Numerical Ability, and General Awareness">
-    <title>HP JBT 2025 Mock Test | HPExamHub.in</title>
-    <link rel="icon" href="/assets/logo.png" />
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
-    <style>
-        body {
-            font-family: 'Nunito', sans-serif;
-        }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>HP JBT 2025 Solved Question Paper (100 Qs Exam Mode) | HP Exam Hub</title>
+  <meta name="description"
+    content="Attempt the complete 100-question HP JBT 2025 Entrance Exam solved paper in real timed exam mode with Hindi, English, Mathematics, and HP GK sections plus detailed answer explanations." />
+  <meta name="keywords"
+    content="HP JBT 2025 paper, HP JBT 2025 solved question paper, HP DElEd 2025 paper, JBT 2025 answer key HP, HP JBT mock test 2025, Himachal JBT entrance paper" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <link rel="canonical" href="https://hpexamhub.in/entrance-exams/jbt/jbt-papers/jbt-2025.html" />
+  <link rel="icon" href="/assets/logo.png" />
 
-        /* Fullscreen test mode styles */
-        .test-mode {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: white;
-            z-index: 1000;
-            overflow-y: auto;
-            display: none;
-        }
+  <!-- OpenGraph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="HP JBT 2025 Full Solved Paper (100 Questions Exam Mode) | HP Exam Hub" />
+  <meta property="og:description"
+    content="Solve all 100 questions of the HP JBT / DElEd 2025 exam paper online with timer, section tabs, score breakdown, and complete answer key." />
+  <meta property="og:url" content="https://hpexamhub.in/entrance-exams/jbt/jbt-papers/jbt-2025.html" />
+  <meta property="og:site_name" content="HP Exam Hub" />
+  <meta property="og:image" content="https://hpexamhub.in/assets/hpexam.png" />
 
-        /* Enhanced animations */
-        .fade-in {
-            animation: fadeIn 0.4s ease-in-out;
-        }
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="HP JBT 2025 Solved Paper (100 Questions) | HP Exam Hub" />
+  <meta name="twitter:description"
+    content="Practice the 2025 HP JBT Entrance 100-question full paper in timed exam mode with detailed solutions." />
+  <meta name="twitter:image" content="https://hpexamhub.in/assets/hpexam.png" />
 
-        .slide-in {
-            animation: slideIn 0.3s ease-out;
-        }
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Quiz",
+    "name": "HP JBT 2025 Full Solved Question Paper (100 Questions)",
+    "description": "Timed 120-minute interactive question paper for Himachal Pradesh Junior Basic Training (JBT / DElEd) 2025 covering Hindi, English, Numerical Ability, and General Awareness.",
+    "educationalLevel": "Entrance Exam",
+    "numberOfQuestions": 100,
+    "timeRequired": "PT120M",
+    "url": "https://hpexamhub.in/entrance-exams/jbt/jbt-papers/jbt-2025.html",
+    "provider": {
+      "@type": "EducationalOrganization",
+      "name": "HP Exam Hub",
+      "url": "https://hpexamhub.in/"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://hpexamhub.in/" },
+      { "@type": "ListItem", "position": 2, "name": "College & Entrance Papers", "item": "https://hpexamhub.in/papers/college-previous-year.html" },
+      { "@type": "ListItem", "position": 3, "name": "HP JBT Entrance", "item": "https://hpexamhub.in/entrance-exams/jbt/jbt.html" },
+      { "@type": "ListItem", "position": 4, "name": "JBT 2025 Full Paper", "item": "https://hpexamhub.in/entrance-exams/jbt/jbt-papers/jbt-2025.html" }
+    ]
+  }
+  </script>
 
-        @keyframes fadeIn {
-            from {
-                opacity: 0;
-                transform: translateY(15px);
-            }
-
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        @keyframes slideIn {
-            from {
-                opacity: 0;
-                transform: translateX(-20px);
-            }
-
-            to {
-                opacity: 1;
-                transform: translateX(0);
-            }
-        }
-
-        /* Timer animations */
-        .timer-warning {
-            animation: pulse 1.5s infinite;
-            color: #f59e0b;
-        }
-
-        .timer-critical {
-            animation: urgentPulse 1s infinite;
-            color: #ef4444;
-        }
-
-        @keyframes pulse {
-
-            0%,
-            100% {
-                opacity: 1;
-            }
-
-            50% {
-                opacity: 0.7;
-            }
-        }
-
-        @keyframes urgentPulse {
-
-            0%,
-            100% {
-                opacity: 1;
-                transform: scale(1);
-            }
-
-            50% {
-                opacity: 0.8;
-                transform: scale(1.05);
-            }
-        }
-
-        /* Question option hover effects */
-        .option-hover {
-            transition: all 0.2s ease;
-        }
-
-        .option-hover:hover {
-            transform: translateX(4px);
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-        }
-
-        /* Section progress indicator */
-        .progress-bar {
-            transition: width 0.3s ease;
-        }
-
-        /* Loading spinner */
-        .spinner {
-            border: 3px solid #f3f4f6;
-            border-top: 3px solid #3b82f6;
-            border-radius: 50%;
-            width: 40px;
-            height: 40px;
-            animation: spin 1s linear infinite;
-        }
-
-        @keyframes spin {
-            0% {
-                transform: rotate(0deg);
-            }
-
-            100% {
-                transform: rotate(360deg);
-            }
-        }
-
-        /* Enhanced button styles */
-        .btn-primary {
-            background: linear-gradient(135deg, #3b82f6, #1d4ed8);
-            transition: all 0.3s ease;
-        }
-
-        .btn-primary:hover {
-            background: linear-gradient(135deg, #1d4ed8, #1e40af);
-            transform: translateY(-2px);
-            box-shadow: 0 10px 25px rgba(59, 130, 246, 0.3);
-        }
-
-        .btn-success {
-            background: linear-gradient(135deg, #10b981, #059669);
-        }
-
-        .btn-success:hover {
-            background: linear-gradient(135deg, #059669, #047857);
-            transform: translateY(-2px);
-            box-shadow: 0 10px 25px rgba(16, 185, 129, 0.3);
-        }
-
-        /* Make sure your modal has these CSS properties */
-        #test-complete-modal {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-color: rgba(0, 0, 0, 0.5);
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            z-index: 9999;
-        }
-
-        #test-complete-modal.hidden {
-            display: none !important;
-        }
-
-        /* Modal content */
-        #test-complete-modal .modal-content {
-            background: white;
-            padding: 2rem;
-            border-radius: 8px;
-            max-width: 500px;
-            width: 90%;
-            text-align: center;
-        }
-    </style>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+    body { font-family: 'Nunito', sans-serif; }
+    .timer-warning { color: #d97706; }
+    .timer-critical { color: #dc2626; animation: pulse 1s infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.65; } }
+  </style>
 </head>
 
-<body class="bg-gray-100 text-gray-800">
+<body class="bg-gray-100 text-gray-800 font-nunito">
 
-    <!-- Mock Test Landing Page -->
-    <div id="landing-page" class="fade-in">
-        <!-- Header -->
-        <header class="bg-white shadow-sm">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="flex justify-between h-16 items-center">
-                    <div class="flex items-center">
-                        <a href="/" class="flex items-center">
-                            <img src="/assets/logo.png" alt="HP Exam Hub" class="h-8 w-auto"
-                                onerror="this.style.display='none'">
-                            <span class="ml-2 text-xl font-bold text-blue-800">HP Exam Hub</span>
-                        </a>
-                    </div>
-                    <nav class="hidden md:flex space-x-8">
-                        <a href="/" class="text-gray-700 hover:text-blue-600 px-3 py-2 font-medium transition">Home</a>
-                        <a href="/papers"
-                            class="text-gray-700 hover:text-blue-600 px-3 py-2 font-medium transition">Papers</a>
-                        <a href="/notifications"
-                            class="text-gray-700 hover:text-blue-600 px-3 py-2 font-medium transition">Notifications</a>
-                    </nav>
-                </div>
-            </div>
-        </header>
+  <!-- Standard Header -->
+  <div id="header-placeholder"></div>
 
-        <!-- Main Content -->
-        <section class="py-12 bg-gradient-to-br from-blue-50 to-indigo-100">
-            <div class="max-w-6xl mx-auto px-4">
-                <div class="text-center mb-12">
-                    <h1 class="text-4xl md:text-5xl font-bold text-blue-900 mb-6">HP JBT 2025 Mock Test</h1>
-                    <p class="text-xl text-gray-700 max-w-3xl mx-auto leading-relaxed">
-                        Experience the actual JBT exam pattern with this comprehensive mock test.
-                        Boost your confidence and identify areas for improvement!
-                    </p>
-                </div>
-
-                <!-- Test Details Card -->
-                <div class="bg-white rounded-2xl shadow-xl p-8 mb-10 slide-in">
-                    <h2 class="text-3xl font-bold text-blue-800 mb-6 text-center">Test Overview</h2>
-                    <div class="grid md:grid-cols-2 gap-8">
-                        <div class="space-y-4">
-                            <h3 class="text-xl font-semibold mb-4 text-gray-800 flex items-center">
-                                <svg class="w-6 h-6 text-blue-600 mr-2" fill="none" stroke="currentColor"
-                                    viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-                                </svg>
-                                Exam Pattern
-                            </h3>
-                            <div class="space-y-3">
-                                <div class="flex items-center p-3 bg-green-50 rounded-lg">
-                                    <div class="w-2 h-2 bg-green-500 rounded-full mr-3"></div>
-                                    <span><strong>Total Questions:</strong> 100</span>
-                                </div>
-                                <div class="flex items-center p-3 bg-blue-50 rounded-lg">
-                                    <div class="w-2 h-2 bg-blue-500 rounded-full mr-3"></div>
-                                    <span><strong>Duration:</strong> 120 minutes</span>
-                                </div>
-                                <div class="flex items-center p-3 bg-purple-50 rounded-lg">
-                                    <div class="w-2 h-2 bg-purple-500 rounded-full mr-3"></div>
-                                    <span><strong>Marking:</strong> No Negative Marking</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="space-y-4">
-                            <h3 class="text-xl font-semibold mb-4 text-gray-800 flex items-center">
-                                <svg class="w-6 h-6 text-green-600 mr-2" fill="none" stroke="currentColor"
-                                    viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
-                                </svg>
-                                Sections
-                            </h3>
-                            <div class="space-y-3">
-                                <div class="flex justify-between items-center p-3 bg-orange-50 rounded-lg">
-                                    <span class="font-medium">Hindi</span>
-                                    <span class="bg-orange-200 px-2 py-1 rounded-full text-sm">25 Q</span>
-                                </div>
-                                <div class="flex justify-between items-center p-3 bg-red-50 rounded-lg">
-                                    <span class="font-medium">English</span>
-                                    <span class="bg-red-200 px-2 py-1 rounded-full text-sm">25 Q</span>
-                                </div>
-                                <div class="flex justify-between items-center p-3 bg-indigo-50 rounded-lg">
-                                    <span class="font-medium">Numerical Ability</span>
-                                    <span class="bg-indigo-200 px-2 py-1 rounded-full text-sm">25 Q</span>
-                                </div>
-                                <div class="flex justify-between items-center p-3 bg-cyan-50 rounded-lg">
-                                    <span class="font-medium">General Awareness</span>
-                                    <span class="bg-cyan-200 px-2 py-1 rounded-full text-sm">25 Q</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Start Test Button -->
-                <div class="text-center">
-                    <button id="start-test-btn"
-                        class="btn-success text-white font-bold py-4 px-12 rounded-xl text-xl transition transform hover:scale-105 shadow-lg">
-                        <svg class="w-6 h-6 inline mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M14.828 14.828a4 4 0 01-5.656 0M9 10h1.01M15 10h1.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                        </svg>
-                        Start Mock Test
-                    </button>
-                    <p class="text-sm text-gray-600 mt-4">
-                        <svg class="w-4 h-4 inline mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
-                        </svg>
-                        No registration required • Fullscreen mode • Auto-save progress
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Instructions Section -->
-        <section class="py-16 bg-white">
-            <div class="max-w-4xl mx-auto px-4">
-                <h2 class="text-3xl font-bold text-center mb-12 text-blue-800">Important Instructions</h2>
-
-                <div class="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-2xl shadow-lg p-8">
-                    <div class="grid md:grid-cols-2 gap-6">
-                        <div class="space-y-4">
-                            <h3 class="text-lg font-semibold text-gray-800 mb-3">Before You Start</h3>
-                            <ul class="space-y-3">
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-green-500 mr-3 mt-0.5 flex-shrink-0" fill="none"
-                                        stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                            d="M5 13l4 4L19 7" />
-                                    </svg>
-                                    <span class="text-gray-700">Ensure stable internet connection</span>
-                                </li>
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-green-500 mr-3 mt-0.5 flex-shrink-0" fill="none"
-                                        stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                            d="M5 13l4 4L19 7" />
-                                    </svg>
-                                    <span class="text-gray-700">Use laptop/desktop for best experience</span>
-                                </li>
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-green-500 mr-3 mt-0.5 flex-shrink-0" fill="none"
-                                        stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                            d="M5 13l4 4L19 7" />
-                                    </svg>
-                                    <span class="text-gray-700">Find a quiet environment</span>
-                                </li>
-                            </ul>
-                        </div>
-                        <div class="space-y-4">
-                            <h3 class="text-lg font-semibold text-gray-800 mb-3">During the Test</h3>
-                            <ul class="space-y-3">
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-blue-500 mr-3 mt-0.5 flex-shrink-0" fill="none"
-                                        stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                            d="M13 10V3L4 14h7v7l9-11h-7z" />
-                                    </svg>
-                                    <span class="text-gray-700">Navigate freely between sections</span>
-                                </li>
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-blue-500 mr-3 mt-0.5 flex-shrink-0" fill="none"
-                                        stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                            d="M13 10V3L4 14h7v7l9-11h-7z" />
-                                    </svg>
-                                    <span class="text-gray-700">Monitor time with live timer</span>
-                                </li>
-                                <li class="flex items-start">
-                                    <svg class="w-5 h-5 text-blue-500 mr-3 mt-0.5 flex-shrink-0" fill="none"
-                                        stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                            d="M13 10V3L4 14h7v7l9-11h-7z" />
-                                    </svg>
-                                    <span class="text-gray-700">Review answers before submitting</span>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="mt-8 p-4 bg-yellow-100 rounded-lg border-l-4 border-yellow-500">
-                        <div class="flex items-start">
-                            <svg class="w-5 h-5 text-yellow-600 mr-3 mt-0.5 flex-shrink-0" fill="none"
-                                stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
-                            </svg>
-                            <div>
-                                <h4 class="font-semibold text-yellow-800 mb-1">Important Note</h4>
-                                <p class="text-yellow-700 text-sm">This is a practice test designed to simulate the
-                                    actual JBT exam experience. Actual exam pattern and difficulty may vary.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </div>
-
-    <!-- Fullscreen Test Mode -->
-    <div id="test-mode" class="test-mode">
-        <div class="h-full flex flex-col">
-            <!-- Test Header -->
-            <div class="bg-white shadow-sm border-b">
-                <div class="max-w-7xl mx-auto px-4 py-4">
-                    <div class="flex flex-col lg:flex-row justify-between items-start lg:items-center">
-                        <div class="mb-4 lg:mb-0">
-                            <h1 class="text-xl font-bold text-gray-800">HP JBT 2025 Mock Test</h1>
-                            <div class="flex items-center mt-2 text-sm">
-                                <span id="current-section-name" class="font-medium text-blue-600">Loading...</span>
-                                <span class="mx-2 text-gray-400">•</span>
-                                <span id="question-counter" class="text-gray-600">Q1 of 25</span>
-                                <span class="mx-2 text-gray-400">•</span>
-                                <span class="text-gray-600">
-                                    Answered: <span id="answered-count"
-                                        class="font-medium text-green-600">0</span>/<span
-                                        id="total-questions">100</span>
-                                </span>
-                            </div>
-                        </div>
-
-                        <div class="flex items-center space-x-4">
-                            <div id="timer" class="bg-gray-100 px-4 py-2 rounded-lg font-mono font-bold text-lg border">
-                                120:00
-                            </div>
-                            <button id="submit-test-btn"
-                                class="bg-red-600 hover:bg-red-700 text-white font-medium py-2 px-6 rounded-lg transition transform hover:scale-105">
-                                Submit Test
-                            </button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Section Navigation -->
-            <div class="bg-white border-b">
-                <div class="max-w-7xl mx-auto px-4">
-                    <div class="flex overflow-x-auto scrollbar-hide" id="section-tabs">
-                        <!-- Tabs will be loaded dynamically -->
-                    </div>
-                </div>
-            </div>
-
-            <!-- Main Content Area -->
-            <div class="flex-1 overflow-y-auto bg-gray-50">
-                <div class="max-w-4xl mx-auto px-4 py-6">
-                    <!-- Question Container -->
-                    <div id="question-container" class="bg-white rounded-xl shadow-sm p-6 mb-6">
-                        <div class="text-center py-16">
-                            <div class="spinner mx-auto mb-4"></div>
-                            <p class="text-gray-600">Loading questions...</p>
-                        </div>
-                    </div>
-
-                    <!-- Navigation Controls -->
-                    <div class="bg-white rounded-xl shadow-sm p-4">
-                        <div class="flex justify-between items-center">
-                            <button id="prev-btn"
-                                class="bg-gray-200 hover:bg-gray-300 text-gray-800 font-medium py-3 px-6 rounded-lg transition disabled:opacity-50 disabled:cursor-not-allowed"
-                                disabled>
-                                <svg class="w-4 h-4 inline mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M15 19l-7-7 7-7" />
-                                </svg>
-                                Previous
-                            </button>
-
-                            <div class="text-center">
-                                <div class="bg-gray-100 rounded-full h-2 w-64 mx-auto mb-2">
-                                    <div id="progress-bar" class="progress-bar bg-blue-500 h-2 rounded-full"
-                                        style="width: 0%"></div>
-                                </div>
-                                <p class="text-sm text-gray-600">Test Progress</p>
-                            </div>
-
-                            <button id="next-btn"
-                                class="btn-primary text-white font-medium py-3 px-6 rounded-lg transition">
-                                Next
-                                <svg class="w-4 h-4 inline ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M9 5l7 7-7 7" />
-                                </svg>
-                            </button>
-                        </div>
-                    </div>
-                </div>
-            </div>
+  <!-- LANDING VIEW -->
+  <div id="landing-page">
+    <!-- Hero -->
+    <section class="bg-gradient-to-r from-blue-600 to-blue-800 text-white py-12 text-center">
+      <div class="max-w-4xl mx-auto px-4">
+        <span id="sheet-sync-badge" class="inline-block bg-yellow-400 text-black text-xs sm:text-sm font-bold px-3 py-1 rounded-full mb-3">
+          HPBOSE JBT / D.El.Ed CET • Exam Mode
+        </span>
+        <h1 class="text-3xl sm:text-5xl font-bold mb-3">HP JBT 2025 Full Solved Paper</h1>
+        <p class="text-lg sm:text-xl text-blue-100 mb-6">
+          100 Multiple-Choice Questions • 2 Hours Timer • Section-Wise Navigation &amp; Answer Explanations
+        </p>
+        <div class="flex flex-wrap justify-center gap-3">
+          <button type="button" id="start-test-btn"
+            class="bg-yellow-400 hover:bg-yellow-500 text-black font-bold py-3 px-8 rounded-lg shadow transition text-base">
+            Start JBT 2025 Exam Mode →
+          </button>
+          <button type="button" id="view-answer-key-btn"
+            class="bg-white hover:bg-blue-50 text-blue-800 font-bold py-3 px-6 rounded-lg shadow transition text-base">
+            View Full Answer Key ↓
+          </button>
         </div>
-    </div>
+      </div>
+    </section>
 
-    <!-- Test Complete Modal -->
-    <div id="test-complete-modal"
-        class="fixed inset-0 bg-black bg-opacity-60 flex items-center justify-center z-50 hidden">
-        <div class="bg-white rounded-2xl p-8 max-w-md w-full mx-4 shadow-2xl">
-            <div class="text-center">
-                <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                    <svg class="w-8 h-8 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
-                    </svg>
-                </div>
-                <h2 class="text-2xl font-bold text-gray-800 mb-4">Test Completed!</h2>
-                <div class="bg-gray-50 rounded-lg p-4 mb-6">
-                    <p class="text-3xl font-bold text-blue-600 mb-2">
-                        <span id="test-score">0</span><span class="text-lg text-gray-500">/100</span>
-                    </p>
-                    <p class="text-gray-600">Final Score</p>
-                </div>
-                <div class="space-y-3">
-                    <button id="review-test-btn"
-                        class="w-full bg-blue-600 hover:bg-blue-700 text-white font-medium py-3 px-4 rounded-lg transition">
-                        Review Answers
-                    </button>
-                    <button id="retake-test-btn"
-                        class="w-full bg-gray-200 hover:bg-gray-300 text-gray-800 font-medium py-3 px-4 rounded-lg transition">
-                        Take Test Again
-                    </button>
-                    <a href="/jbt/jbt.html"
-                        class="block w-full bg-green-600 hover:bg-green-700 text-white font-medium py-3 px-4 rounded-lg text-center transition">
-                        Back to JBT Resources
-                    </a>
-                </div>
+    <!-- Breadcrumb -->
+    <nav aria-label="Breadcrumb" class="bg-blue-50 py-3 px-4 border-b border-blue-100">
+      <div class="max-w-7xl mx-auto text-sm flex flex-wrap justify-between items-center gap-2">
+        <div>
+          <a href="/" class="text-blue-600 hover:underline">Home</a> &gt;
+          <a href="/papers/college-previous-year.html" data-sheet-link="nav_college" class="text-blue-600 hover:underline">College &amp; Entrance Papers</a> &gt;
+          <a href="/entrance-exams/jbt/jbt.html" data-sheet-link="entrance_jbt" class="text-blue-600 hover:underline">HP JBT</a> &gt;
+          <span class="text-gray-700 font-medium">JBT 2025 Full Paper</span>
+        </div>
+        <span id="data-status-label" class="text-xs font-semibold text-blue-800">Syncing questions...</span>
+      </div>
+    </nav>
+
+    <main class="max-w-6xl mx-auto px-4 py-10 space-y-8">
+      <!-- Stats & Section Summary -->
+      <section class="bg-white rounded-xl shadow p-6 sm:p-8">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+          <div>
+            <h2 class="text-2xl font-bold text-blue-800">Paper Pattern &amp; Loaded Sections</h2>
+            <p class="text-sm text-gray-600">Questions are fetched directly from the connected HP Exam Hub Google Sheet database.</p>
+          </div>
+          <a href="/mock-tests/index.html?exam=hp-jbt&test=jbt-2025-full"
+            class="text-sm font-bold text-blue-600 hover:underline">
+            Open in Main Mock Test Hub →
+          </a>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-6 text-center">
+          <div class="bg-blue-50 p-4 rounded-xl">
+            <p class="text-xs text-gray-500 uppercase font-bold">Total Questions</p>
+            <p id="landing-total-qs" class="text-2xl font-extrabold text-blue-800 mt-1">100</p>
+          </div>
+          <div class="bg-green-50 p-4 rounded-xl">
+            <p class="text-xs text-gray-500 uppercase font-bold">Time Limit</p>
+            <p id="landing-duration" class="text-2xl font-extrabold text-green-700 mt-1">120 Mins</p>
+          </div>
+          <div class="bg-amber-50 p-4 rounded-xl">
+            <p class="text-xs text-gray-500 uppercase font-bold">Total Marks</p>
+            <p class="text-2xl font-extrabold text-amber-700 mt-1">100</p>
+          </div>
+          <div class="bg-indigo-50 p-4 rounded-xl">
+            <p class="text-xs text-gray-500 uppercase font-bold">Negative Marking</p>
+            <p class="text-2xl font-extrabold text-indigo-800 mt-1">None</p>
+          </div>
+        </div>
+
+        <div id="landing-sections-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="col-span-full text-center py-6 text-gray-500 text-sm">Loading section summary from Google Sheets...</div>
+        </div>
+      </section>
+
+      <!-- Instructions -->
+      <section class="bg-white rounded-xl shadow p-6 sm:p-8">
+        <h2 class="text-xl font-bold text-blue-800 mb-3">Exam Mode Features</h2>
+        <div class="grid sm:grid-cols-2 gap-4 text-sm text-gray-700">
+          <div class="bg-gray-50 p-4 rounded-lg border">
+            <p class="font-bold text-gray-900 mb-1">1. Section-Wise Tabs &amp; Question Palette</p>
+            <p>Switch cleanly between Hindi, English, Numerical Ability, and General Awareness at any time using section tabs or numbered palette buttons.</p>
+          </div>
+          <div class="bg-gray-50 p-4 rounded-lg border">
+            <p class="font-bold text-gray-900 mb-1">2. Keyboard Shortcuts &amp; Auto-Save</p>
+            <p>Use keys <strong>1–4</strong> to pick an option and <strong>Left / Right</strong> arrow keys to move between questions. Best scores save automatically in your browser.</p>
+          </div>
+          <div class="bg-gray-50 p-4 rounded-lg border">
+            <p class="font-bold text-gray-900 mb-1">3. Full Answer Key &amp; Explanations</p>
+            <p>After submitting, review your responses side-by-side with the official answer key and explanations stored in Google Sheets.</p>
+          </div>
+          <div class="bg-gray-50 p-4 rounded-lg border">
+            <p class="font-bold text-gray-900 mb-1">4. Related JBT Resources</p>
+            <p><a href="/entrance-exams/jbt/jbt.html" data-sheet-link="entrance_jbt" class="text-blue-600 font-semibold hover:underline">Check HP JBT Syllabus, Cutoffs &amp; Seat Details →</a></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="jbt-books-container"></section>
+      <section id="jbt-support-container"></section>
+    </main>
+  </div>
+
+  <!-- EXAM RUNNER MODE -->
+  <div id="test-mode" class="hidden min-h-screen flex flex-col bg-gray-50">
+    <header class="bg-white shadow-sm border-b sticky top-0 z-40">
+      <div class="max-w-7xl mx-auto px-4 py-3 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3">
+        <div>
+          <h2 class="text-lg sm:text-xl font-bold text-blue-900">HP JBT 2025 Solved Paper – Exam Mode</h2>
+          <div class="flex flex-wrap items-center gap-2 text-xs sm:text-sm text-gray-600 mt-0.5">
+            <span id="current-section-name" class="font-semibold text-blue-600">Hindi</span>
+            <span>•</span>
+            <span id="question-counter">Q1 of 25</span>
+            <span>•</span>
+            <span>Answered: <strong id="answered-count" class="text-green-600">0</strong>/<span id="total-questions">100</span></span>
+          </div>
+        </div>
+        <div class="flex items-center gap-3 w-full sm:w-auto justify-between sm:justify-end">
+          <div id="timer" class="bg-gray-100 border px-3 py-1.5 rounded-lg font-mono font-bold text-base sm:text-lg">
+            02:00:00
+          </div>
+          <div class="flex items-center gap-2">
+            <button type="button" id="exit-exam-btn"
+              class="bg-gray-200 hover:bg-gray-300 text-gray-800 font-semibold px-3 py-2 rounded-lg text-sm transition">
+              Exit
+            </button>
+            <button type="button" id="submit-test-btn"
+              class="bg-red-600 hover:bg-red-700 text-white font-bold px-4 py-2 rounded-lg text-sm transition">
+              Submit Test
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section Tabs -->
+      <div class="max-w-7xl mx-auto px-4 border-t overflow-x-auto">
+        <div id="section-tabs" class="flex gap-2 py-2"></div>
+      </div>
+    </header>
+
+    <div class="flex-1 max-w-7xl w-full mx-auto px-4 py-6 grid lg:grid-cols-4 gap-6">
+      <!-- Question Card -->
+      <div class="lg:col-span-3 space-y-4">
+        <div id="question-container" class="bg-white rounded-xl shadow p-6"></div>
+
+        <!-- Inline Confirmation Banner for Submit/Exit -->
+        <div id="confirm-submit-banner" class="hidden bg-amber-50 border border-amber-300 rounded-xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <p class="text-sm font-semibold text-amber-900">
+            Ready to submit your test? You have answered <span id="confirm-ans-count">0</span> out of <span id="confirm-total-count">100</span> questions.
+          </p>
+          <div class="flex gap-2 flex-shrink-0">
+            <button type="button" id="confirm-submit-yes" class="bg-red-600 hover:bg-red-700 text-white font-bold px-4 py-2 rounded-lg text-sm">Yes, Submit Now</button>
+            <button type="button" id="confirm-submit-no" class="bg-white border border-gray-300 hover:bg-gray-100 text-gray-800 font-semibold px-4 py-2 rounded-lg text-sm">Continue Test</button>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-xl shadow p-4 flex justify-between items-center gap-4">
+          <button type="button" id="prev-btn"
+            class="bg-gray-200 hover:bg-gray-300 text-gray-800 font-semibold px-5 py-2.5 rounded-lg text-sm transition">
+            ← Previous
+          </button>
+          <div class="flex-1 max-w-xs hidden sm:block">
+            <div class="bg-gray-200 rounded-full h-2 overflow-hidden">
+              <div id="progress-bar" class="bg-blue-600 h-2 transition-all" style="width: 0%"></div>
             </div>
+          </div>
+          <button type="button" id="next-btn"
+            class="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-5 py-2.5 rounded-lg text-sm transition">
+            Next →
+          </button>
         </div>
+      </div>
+
+      <!-- Section Palette -->
+      <aside class="bg-white rounded-xl shadow p-5 h-fit">
+        <h3 class="font-bold text-gray-900 mb-3 text-sm uppercase tracking-wider">Section Palette</h3>
+        <div id="section-palette" class="grid grid-cols-5 gap-2 mb-4 max-h-72 overflow-y-auto pr-1"></div>
+        <div class="text-xs text-gray-600 space-y-1 border-t pt-3">
+          <p><span class="inline-block w-3 h-3 rounded bg-blue-600 mr-1.5 align-middle"></span> Current Question</p>
+          <p><span class="inline-block w-3 h-3 rounded bg-green-500 mr-1.5 align-middle"></span> Answered</p>
+          <p><span class="inline-block w-3 h-3 rounded bg-gray-200 mr-1.5 align-middle"></span> Not Answered</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- RESULTS & FULL ANSWER KEY REVIEW VIEW -->
+  <div id="review-view" class="hidden max-w-6xl mx-auto px-4 py-10 space-y-8">
+    <div id="score-summary-card" class="bg-white rounded-2xl shadow-lg p-6 sm:p-8 text-center">
+      <span id="review-badge" class="inline-block bg-green-100 text-green-800 text-xs font-bold px-3 py-1 rounded-full mb-3">
+        JBT 2025 Result &amp; Answer Key
+      </span>
+      <h2 id="review-heading" class="text-2xl sm:text-3xl font-bold text-blue-900 mb-2">Your Score Summary</h2>
+      <p id="review-sub" class="text-sm text-gray-600 mb-6"></p>
+
+      <div id="score-stats-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-6">
+        <div class="bg-blue-50 p-4 rounded-xl">
+          <p class="text-xs text-gray-500 uppercase">Score</p>
+          <p id="res-score" class="text-2xl sm:text-3xl font-extrabold text-blue-700">0 / 100</p>
+        </div>
+        <div class="bg-green-50 p-4 rounded-xl">
+          <p class="text-xs text-gray-500 uppercase">Correct</p>
+          <p id="res-correct" class="text-2xl sm:text-3xl font-extrabold text-green-700">0</p>
+        </div>
+        <div class="bg-red-50 p-4 rounded-xl">
+          <p class="text-xs text-gray-500 uppercase">Wrong</p>
+          <p id="res-wrong" class="text-2xl sm:text-3xl font-extrabold text-red-600">0</p>
+        </div>
+        <div class="bg-amber-50 p-4 rounded-xl">
+          <p class="text-xs text-gray-500 uppercase">Accuracy</p>
+          <p id="res-accuracy" class="text-2xl sm:text-3xl font-extrabold text-amber-700">0%</p>
+        </div>
+      </div>
+
+      <div id="section-score-cards" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-6 text-left"></div>
+
+      <div class="flex flex-wrap justify-center gap-3">
+        <button type="button" id="retake-test-btn"
+          class="bg-blue-600 hover:bg-blue-700 text-white font-bold px-6 py-2.5 rounded-lg transition">
+          Attempt Paper Again
+        </button>
+        <button type="button" id="back-to-overview-btn"
+          class="bg-gray-200 hover:bg-gray-300 text-gray-800 font-bold px-6 py-2.5 rounded-lg transition">
+          Back to Paper Overview
+        </button>
+        <a href="/entrance-exams/jbt/jbt.html" data-sheet-link="entrance_jbt"
+          class="bg-green-600 hover:bg-green-700 text-white font-bold px-6 py-2.5 rounded-lg transition">
+          HP JBT Syllabus &amp; Cutoff →
+        </a>
+      </div>
     </div>
 
-    <!-- Loading Overlay -->
-    <div id="loading-overlay" class="fixed inset-0 bg-white flex items-center justify-center z-40 hidden">
-        <div class="text-center">
-            <div class="spinner mx-auto mb-4"></div>
-            <p class="text-gray-600 text-lg">Loading test data...</p>
+    <div id="review-support-container"></div>
+    <div id="review-books-container"></div>
+
+    <!-- Section filter for Review -->
+    <div class="bg-white rounded-xl shadow p-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5 pb-4 border-b">
+        <div>
+          <h3 class="text-2xl font-bold text-blue-800">Complete Question Paper, Answer Key &amp; Explanations</h3>
+          <p class="text-sm text-gray-600">Filter by section below to inspect every question.</p>
         </div>
+        <select id="review-section-filter" class="px-4 py-2 border border-gray-300 rounded-lg text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+          <option value="all">All Sections (100 Questions)</option>
+        </select>
+      </div>
+      <div id="review-questions-list" class="space-y-5"></div>
     </div>
+  </div>
 
-    <script>
-        // Configuration - Update this path to your JSON file location
-        const JSON_DATA_URL = 'pyq-2025.json'; // Change this to your GitHub raw URL
+  <!-- Standard Footer -->
+  <div id="footer-placeholder"></div>
 
-        let testData = null;
-        let currentState = {
-            currentSection: 0,
-            currentQuestion: 0,
-            answers: {},
-            startTime: null,
-            timerInterval: null,
-            timeRemaining: 120 * 60, // 120 minutes in seconds
-            isTestActive: false,
-            testResults: null
+  <script src="/load-components.js"></script>
+  <script src="/assets/load-analytics.js"></script>
+  <script src="/assets/sheet-config.js"></script>
+  <script src="/assets/sheet-db.js"></script>
+
+  <script>
+    (function () {
+      var SCORE_STORAGE_KEY = 'hpexamhub_mock_scores_v1';
+      var paperBundle = { source: 'local', durationMinutes: 120, flatQuestions: [], sections: [] };
+      var state = {
+        sectionIdx: 0,
+        qIdx: 0,
+        answers: {},
+        timerInterval: null,
+        timeRemaining: 120 * 60,
+        isActive: false
+      };
+
+      var landingPage = document.getElementById('landing-page');
+      var testMode = document.getElementById('test-mode');
+      var reviewView = document.getElementById('review-view');
+      var confirmBanner = document.getElementById('confirm-submit-banner');
+
+      function saveBestScore(score, total) {
+        try {
+          var map = JSON.parse(localStorage.getItem(SCORE_STORAGE_KEY) || '{}');
+          var key = 'hp-jbt::jbt-2025-full';
+          var prev = map[key];
+          if (!prev || score >= prev.best) {
+            map[key] = { best: score, total: total, updatedAt: Date.now() };
+          }
+          localStorage.setItem(SCORE_STORAGE_KEY, JSON.stringify(map));
+        } catch (e) {}
+      }
+
+      function getFlatQuestions() {
+        if (!paperBundle) return [];
+        return paperBundle.flatQuestions || paperBundle.questions || [];
+      }
+
+      function renderLandingSummary() {
+        var flatQs = getFlatQuestions();
+        var sections = (paperBundle && paperBundle.sections) || [];
+        var totalQs = flatQs.length;
+        document.getElementById('landing-total-qs').textContent = totalQs;
+        document.getElementById('landing-duration').textContent = ((paperBundle && paperBundle.durationMinutes) || 120) + ' Mins';
+        document.getElementById('total-questions').textContent = totalQs;
+        document.getElementById('data-status-label').textContent =
+          (paperBundle && paperBundle.source === 'google-sheet')
+            ? 'Live Sync: Google Sheets (' + totalQs + ' Questions)'
+            : 'Offline Ready (' + totalQs + ' Questions)';
+
+        var badge = document.getElementById('sheet-sync-badge');
+        if (paperBundle && paperBundle.source === 'google-sheet') {
+          badge.textContent = 'Live from Google Sheets • ' + totalQs + ' Solved Questions';
+        }
+
+        var grid = document.getElementById('landing-sections-grid');
+        if (!sections.length) {
+          grid.innerHTML = '<div class="col-span-full text-center text-red-600 py-4">Could not load questions. Please refresh or try the Mock Test Hub.</div>';
+          return;
+        }
+        grid.innerHTML = sections.map(function (sec, idx) {
+          return (
+            '<div class="bg-blue-50/70 border border-blue-100 rounded-xl p-4">' +
+              '<span class="text-xs font-bold text-blue-700 uppercase">Section ' + (idx + 1) + '</span>' +
+              '<h3 class="font-bold text-gray-900 text-lg mt-1">' + SheetDB.escapeHtml(sec.title) + '</h3>' +
+              '<p class="text-sm text-gray-600 mt-1">' + sec.questions.length + ' MCQs • ' + sec.questions.length + ' Marks</p>' +
+            '</div>'
+          );
+        }).join('');
+      }
+
+      function stopTimer() {
+        if (state.timerInterval) {
+          clearInterval(state.timerInterval);
+          state.timerInterval = null;
+        }
+      }
+
+      function updateTimerDisplay() {
+        var hrs = Math.floor(state.timeRemaining / 3600);
+        var mins = Math.floor((state.timeRemaining % 3600) / 60);
+        var secs = state.timeRemaining % 60;
+        var el = document.getElementById('timer');
+        el.textContent = String(hrs).padStart(2, '0') + ':' + String(mins).padStart(2, '0') + ':' + String(secs).padStart(2, '0');
+        el.classList.remove('timer-warning', 'timer-critical');
+        if (state.timeRemaining <= 300) el.classList.add('timer-critical');
+        else if (state.timeRemaining <= 900) el.classList.add('timer-warning');
+      }
+
+      function renderSectionTabs() {
+        var container = document.getElementById('section-tabs');
+        container.innerHTML = paperBundle.sections.map(function (sec, idx) {
+          var activeCls = idx === state.sectionIdx
+            ? 'bg-blue-600 text-white'
+            : 'bg-gray-100 hover:bg-gray-200 text-gray-700';
+          return (
+            '<button type="button" data-sec-idx="' + idx + '" class="sec-tab-btn px-4 py-1.5 rounded-lg text-xs sm:text-sm font-bold whitespace-nowrap transition ' + activeCls + '">' +
+              SheetDB.escapeHtml(sec.title) + ' (' + sec.questions.length + ')' +
+            '</button>'
+          );
+        }).join('');
+        container.querySelectorAll('.sec-tab-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            state.sectionIdx = parseInt(this.getAttribute('data-sec-idx'), 10);
+            state.qIdx = 0;
+            renderRunner();
+          });
+        });
+      }
+
+      function renderPalette() {
+        var sec = paperBundle.sections[state.sectionIdx];
+        if (!sec) return;
+        var palette = document.getElementById('section-palette');
+        palette.innerHTML = sec.questions.map(function (q, i) {
+          var cls = 'bg-gray-200 text-gray-800';
+          if (i === state.qIdx) cls = 'bg-blue-600 text-white ring-2 ring-blue-300';
+          else if (state.answers[q.id] !== undefined) cls = 'bg-green-500 text-white';
+          return '<button type="button" data-q-idx="' + i + '" class="pal-btn h-9 rounded-lg font-bold text-xs transition ' + cls + '">' + (i + 1) + '</button>';
+        }).join('');
+        palette.querySelectorAll('.pal-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            state.qIdx = parseInt(this.getAttribute('data-q-idx'), 10);
+            renderRunner();
+          });
+        });
+      }
+
+      function renderRunner() {
+        var sec = paperBundle.sections[state.sectionIdx];
+        if (!sec) return;
+        var q = sec.questions[state.qIdx];
+        if (!q) return;
+
+        renderSectionTabs();
+        renderPalette();
+
+        document.getElementById('current-section-name').textContent = sec.title;
+        document.getElementById('question-counter').textContent = 'Q' + (state.qIdx + 1) + ' of ' + sec.questions.length;
+
+        var totalAnswered = Object.keys(state.answers).length;
+        var totalQs = getFlatQuestions().length || 1;
+        document.getElementById('answered-count').textContent = totalAnswered;
+        document.getElementById('progress-bar').style.width = ((totalAnswered / totalQs) * 100) + '%';
+
+        var container = document.getElementById('question-container');
+        var optsHtml = q.options.map(function (opt, idx) {
+          var checked = state.answers[q.id] === idx;
+          var cls = checked ? 'border-blue-600 bg-blue-50' : 'border-gray-200 hover:border-blue-300';
+          return (
+            '<label class="flex items-center p-4 border-2 rounded-xl cursor-pointer transition ' + cls + '">' +
+              '<input type="radio" name="active-jbt-q" value="' + idx + '" class="w-4 h-4 text-blue-600 mr-3" ' + (checked ? 'checked' : '') + ' />' +
+              '<span class="text-gray-800 text-base">' + SheetDB.escapeHtml(opt) + '</span>' +
+            '</label>'
+          );
+        }).join('');
+
+        container.innerHTML =
+          '<div class="flex justify-between items-center mb-4">' +
+            '<span class="text-lg font-bold text-gray-900">Question ' + (state.qIdx + 1) + '</span>' +
+            '<span class="bg-blue-100 text-blue-800 text-xs font-semibold px-3 py-1 rounded-full">' + SheetDB.escapeHtml(sec.title) + '</span>' +
+          '</div>' +
+          '<p class="text-lg text-gray-800 leading-relaxed mb-6">' + SheetDB.escapeHtml(q.text) + '</p>' +
+          '<div class="space-y-3">' + optsHtml + '</div>';
+
+        container.querySelectorAll('input[type="radio"]').forEach(function (radio) {
+          radio.addEventListener('change', function () {
+            state.answers[q.id] = parseInt(this.value, 10);
+            renderRunner();
+          });
+        });
+
+        var isFirst = state.sectionIdx === 0 && state.qIdx === 0;
+        var isLast = state.sectionIdx === paperBundle.sections.length - 1 && state.qIdx === sec.questions.length - 1;
+        document.getElementById('prev-btn').disabled = isFirst;
+        var nextBtn = document.getElementById('next-btn');
+        if (isLast) {
+          nextBtn.textContent = 'Submit Test ✓';
+          nextBtn.className = 'bg-green-600 hover:bg-green-700 text-white font-semibold px-5 py-2.5 rounded-lg text-sm transition';
+        } else {
+          nextBtn.textContent = 'Next →';
+          nextBtn.className = 'bg-blue-600 hover:bg-blue-700 text-white font-semibold px-5 py-2.5 rounded-lg text-sm transition';
+        }
+      }
+
+      function startExamMode() {
+        if (!paperBundle.sections.length) return;
+        state.sectionIdx = 0;
+        state.qIdx = 0;
+        state.answers = {};
+        state.timeRemaining = (paperBundle.durationMinutes || 120) * 60;
+        state.isActive = true;
+        confirmBanner.classList.add('hidden');
+
+        landingPage.classList.add('hidden');
+        reviewView.classList.add('hidden');
+        testMode.classList.remove('hidden');
+
+        stopTimer();
+        updateTimerDisplay();
+        state.timerInterval = setInterval(function () {
+          state.timeRemaining--;
+          updateTimerDisplay();
+          if (state.timeRemaining <= 0) {
+            finalizeResults(true, false);
+          }
+        }, 1000);
+
+        renderRunner();
+        window.scrollTo({ top: 0 });
+      }
+
+      function renderReviewQuestions(sectionFilter, isKeyOnly) {
+        var list = [];
+        paperBundle.sections.forEach(function (sec) {
+          if (sectionFilter === 'all' || sec.title === sectionFilter) {
+            sec.questions.forEach(function (q) {
+              list.push({ sec: sec.title, q: q });
+            });
+          }
+        });
+
+        document.getElementById('review-questions-list').innerHTML = list.map(function (entry, idx) {
+          var q = entry.q;
+          var userAns = state.answers[q.id];
+          var isSkipped = userAns === undefined;
+          var isCorrect = userAns === q.correct;
+
+          var statusBadge = isKeyOnly
+            ? '<span class="bg-blue-100 text-blue-800 text-xs font-bold px-2.5 py-0.5 rounded-full">Solved Key</span>'
+            : (isSkipped
+              ? '<span class="bg-gray-100 text-gray-700 text-xs font-bold px-2.5 py-0.5 rounded-full">Skipped</span>'
+              : (isCorrect
+                ? '<span class="bg-green-100 text-green-800 text-xs font-bold px-2.5 py-0.5 rounded-full">Correct</span>'
+                : '<span class="bg-red-100 text-red-700 text-xs font-bold px-2.5 py-0.5 rounded-full">Incorrect</span>'));
+
+          var optsHtml = q.options.map(function (opt, oIdx) {
+            var style = 'border-gray-200 bg-white';
+            if (oIdx === q.correct) style = 'border-green-500 bg-green-50 font-semibold text-green-900';
+            else if (!isKeyOnly && oIdx === userAns && !isCorrect) style = 'border-red-400 bg-red-50 text-red-800';
+            return '<div class="p-2.5 border rounded-lg text-sm ' + style + '">' + SheetDB.escapeHtml(opt) + '</div>';
+          }).join('');
+
+          return (
+            '<div class="border border-gray-200 rounded-xl p-5">' +
+              '<div class="flex justify-between items-center gap-2 mb-2">' +
+                '<span class="font-bold text-gray-900">Q' + (idx + 1) + '. ' + SheetDB.escapeHtml(entry.sec) + '</span>' +
+                statusBadge +
+              '</div>' +
+              '<p class="text-gray-800 font-medium mb-3">' + SheetDB.escapeHtml(q.text) + '</p>' +
+              '<div class="grid sm:grid-cols-2 gap-2 mb-3">' + optsHtml + '</div>' +
+              (q.explanation
+                ? '<div class="bg-blue-50 text-blue-900 text-sm p-3 rounded-lg"><strong>Explanation:</strong> ' + SheetDB.escapeHtml(q.explanation) + '</div>'
+                : '') +
+            '</div>'
+          );
+        }).join('');
+      }
+
+      function finalizeResults(isAuto, keyOnly) {
+        stopTimer();
+        state.isActive = false;
+        confirmBanner.classList.add('hidden');
+        testMode.classList.add('hidden');
+        landingPage.classList.add('hidden');
+        reviewView.classList.remove('hidden');
+
+        var totalQs = getFlatQuestions().length;
+        var correct = 0;
+        var wrong = 0;
+
+        var secCardsHtml = paperBundle.sections.map(function (sec) {
+          var sc = 0;
+          sec.questions.forEach(function (q) {
+            var a = state.answers[q.id];
+            if (a !== undefined) {
+              if (a === q.correct) {
+                sc++;
+                correct++;
+              } else {
+                wrong++;
+              }
+            }
+          });
+          return (
+            '<div class="bg-gray-50 border border-gray-200 rounded-lg p-3">' +
+              '<p class="text-xs font-bold text-gray-500 uppercase">' + SheetDB.escapeHtml(sec.title) + '</p>' +
+              '<p class="text-lg font-bold text-blue-800">' + (keyOnly ? sec.questions.length + ' Qs' : sc + ' / ' + sec.questions.length) + '</p>' +
+            '</div>'
+          );
+        }).join('');
+
+        if (!keyOnly) {
+          saveBestScore(correct, totalQs);
+        }
+
+        document.getElementById('review-heading').textContent = keyOnly
+          ? 'HP JBT 2025 Official Solved Answer Key (' + totalQs + ' Questions)'
+          : ('JBT 2025 Result Summary' + (isAuto ? ' (Time Up)' : ''));
+        document.getElementById('review-sub').textContent = keyOnly
+          ? 'Complete 100-question solved paper synced from Google Sheets.'
+          : ('Attempted: ' + (correct + wrong) + ' of ' + totalQs + ' Questions');
+
+        document.getElementById('score-stats-grid').classList.toggle('hidden', !!keyOnly);
+        document.getElementById('res-score').textContent = correct + ' / ' + totalQs;
+        document.getElementById('res-correct').textContent = correct;
+        document.getElementById('res-wrong').textContent = wrong;
+        document.getElementById('res-accuracy').textContent = ((correct + wrong) > 0 ? Math.round((correct / (correct + wrong)) * 100) : 0) + '%';
+        document.getElementById('section-score-cards').innerHTML = secCardsHtml;
+
+        var filterSelect = document.getElementById('review-section-filter');
+        filterSelect.innerHTML = '<option value="all">All Sections (' + totalQs + ' Questions)</option>' +
+          paperBundle.sections.map(function (sec) {
+            return '<option value="' + SheetDB.escapeHtml(sec.title) + '">' + SheetDB.escapeHtml(sec.title) + ' (' + sec.questions.length + ')</option>';
+          }).join('');
+
+        renderReviewQuestions('all', !!keyOnly);
+        filterSelect.onchange = function () {
+          renderReviewQuestions(this.value, !!keyOnly);
         };
 
-        // DOM elements
-        const landingPage = document.getElementById('landing-page');
-        const testMode = document.getElementById('test-mode');
-        const startTestBtn = document.getElementById('start-test-btn');
-        const submitTestBtn = document.getElementById('submit-test-btn');
-        const testCompleteModal = document.getElementById('test-complete-modal');
-        const reviewTestBtn = document.getElementById('review-test-btn');
-        const retakeTestBtn = document.getElementById('retake-test-btn');
-        const questionContainer = document.getElementById('question-container');
-        const prevBtn = document.getElementById('prev-btn');
-        const nextBtn = document.getElementById('next-btn');
-        const timerElement = document.getElementById('timer');
-        const currentSectionName = document.getElementById('current-section-name');
-        const questionCounter = document.getElementById('question-counter');
-        const answeredCount = document.getElementById('answered-count');
-        const totalQuestions = document.getElementById('total-questions');
-        const testScore = document.getElementById('test-score');
-        const sectionTabsContainer = document.getElementById('section-tabs');
-        const progressBar = document.getElementById('progress-bar');
-        const loadingOverlay = document.getElementById('loading-overlay');
+        SheetDB.renderSupportWidget('review-support-container');
+        SheetDB.renderRecommendedBooks('review-books-container', 'jbt', 'Recommended Books for HP JBT Entrance');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
 
-        // Load test data
-        async function loadTestData() {
-            try {
-                loadingOverlay.classList.remove('hidden');
+      document.getElementById('start-test-btn').addEventListener('click', startExamMode);
+      document.getElementById('view-answer-key-btn').addEventListener('click', function () {
+        finalizeResults(false, true);
+      });
+      document.getElementById('retake-test-btn').addEventListener('click', startExamMode);
+      document.getElementById('back-to-overview-btn').addEventListener('click', function () {
+        reviewView.classList.add('hidden');
+        testMode.classList.add('hidden');
+        landingPage.classList.remove('hidden');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
 
-                // Try to load from JSON file first, fallback to sample data
-                try {
-                    const response = await fetch('pyq-2025.json');
-                    if (response.ok) {
-                        testData = await response.json();
-                    } else {
-                        throw new Error('JSON file not found');
-                    }
-                } catch (error) {
-                    console.log('Loading sample data instead of JSON file');
-                    testData = SAMPLE_TEST_DATA;
-                }
+      document.getElementById('exit-exam-btn').addEventListener('click', function () {
+        stopTimer();
+        state.isActive = false;
+        testMode.classList.add('hidden');
+        landingPage.classList.remove('hidden');
+        window.scrollTo({ top: 0 });
+      });
 
-                // Ensure each section has at least 25 questions by duplicating existing ones
-                testData.sections.forEach(section => {
-                    const originalQuestions = [...section.questions];
-                    while (section.questions.length < 25) {
-                        const sourceQuestion = originalQuestions[section.questions.length % originalQuestions.length];
-                        const newQuestion = {
-                            ...sourceQuestion,
-                            id: `${sourceQuestion.id}_${Math.floor(section.questions.length / originalQuestions.length) + 1}`,
-                            text: sourceQuestion.text + ` (Variant ${Math.floor(section.questions.length / originalQuestions.length) + 1})`
-                        };
-                        section.questions.push(newQuestion);
-                    }
-                });
+      document.getElementById('submit-test-btn').addEventListener('click', function () {
+        document.getElementById('confirm-ans-count').textContent = Object.keys(state.answers).length;
+        document.getElementById('confirm-total-count').textContent = getFlatQuestions().length;
+        confirmBanner.classList.remove('hidden');
+      });
 
-                // Update duration from JSON
-                currentState.timeRemaining = testData.duration * 60;
+      document.getElementById('confirm-submit-yes').addEventListener('click', function () {
+        finalizeResults(false, false);
+      });
+      document.getElementById('confirm-submit-no').addEventListener('click', function () {
+        confirmBanner.classList.add('hidden');
+      });
 
-                // Generate section tabs
-                generateSectionTabs();
-
-                // Update total questions count
-                const total = testData.sections.reduce((sum, section) => sum + section.questions.length, 0);
-                totalQuestions.textContent = total;
-
-                loadingOverlay.classList.add('hidden');
-                return true;
-            } catch (error) {
-                console.error('Error loading test data:', error);
-                loadingOverlay.classList.add('hidden');
-
-                // Fallback to sample data
-                testData = SAMPLE_TEST_DATA;
-                generateSectionTabs();
-                const total = testData.sections.reduce((sum, section) => sum + section.questions.length, 0);
-                totalQuestions.textContent = total;
-                return true;
-            }
+      document.getElementById('prev-btn').addEventListener('click', function () {
+        if (state.qIdx > 0) {
+          state.qIdx--;
+        } else if (state.sectionIdx > 0) {
+          state.sectionIdx--;
+          state.qIdx = paperBundle.sections[state.sectionIdx].questions.length - 1;
         }
+        renderRunner();
+      });
 
-        // Generate section tabs dynamically
-        function generateSectionTabs() {
-            const tabsHTML = testData.sections.map((section, index) => `
-        <button class="section-tab px-6 py-3 font-medium border-b-3 border-transparent hover:bg-gray-50 transition-all duration-200 whitespace-nowrap ${index === 0 ? 'border-blue-500 text-blue-600 bg-blue-50' : 'text-gray-600'}" 
-                data-section="${index}">
-            ${section.title} (${section.questions.length})
-        </button>
-    `).join('');
-
-            sectionTabsContainer.innerHTML = tabsHTML;
-
-            // Add click listeners to tabs
-            document.querySelectorAll('.section-tab').forEach((tab, index) => {
-                tab.addEventListener('click', () => loadSection(index));
-            });
+      document.getElementById('next-btn').addEventListener('click', function () {
+        var sec = paperBundle.sections[state.sectionIdx];
+        if (state.qIdx < sec.questions.length - 1) {
+          state.qIdx++;
+          renderRunner();
+        } else if (state.sectionIdx < paperBundle.sections.length - 1) {
+          state.sectionIdx++;
+          state.qIdx = 0;
+          renderRunner();
+        } else {
+          document.getElementById('confirm-ans-count').textContent = Object.keys(state.answers).length;
+          document.getElementById('confirm-total-count').textContent = getFlatQuestions().length;
+          confirmBanner.classList.remove('hidden');
         }
+      });
 
-        // Initialize the test
-        async function initTest() {
-            if (!testData) {
-                const loaded = await loadTestData();
-                if (!loaded) return;
-            }
-
-            // Hide landing page, show test mode
-            landingPage.style.display = 'none';
-            testMode.style.display = 'block';
-
-            // Set test as active
-            currentState.isTestActive = true;
-            currentState.startTime = new Date();
-
-            // Start timer
-            startTimer();
-
-            // Load first section
-            loadSection(0);
-
-            // Update counters
-            updateUI();
-
-            // Prevent page refresh/back
-            window.addEventListener('beforeunload', handleBeforeUnload);
+      document.addEventListener('keydown', function (e) {
+        if (!state.isActive) return;
+        if (e.key === 'ArrowLeft') {
+          document.getElementById('prev-btn').click();
+        } else if (e.key === 'ArrowRight') {
+          document.getElementById('next-btn').click();
+        } else if (/^[1-4]$/.test(e.key) && !e.ctrlKey && !e.metaKey) {
+          var sec = paperBundle.sections[state.sectionIdx];
+          var q = sec && sec.questions[state.qIdx];
+          var idx = parseInt(e.key, 10) - 1;
+          if (q && q.options && idx < q.options.length) {
+            state.answers[q.id] = idx;
+            renderRunner();
+          }
         }
+      });
 
-        // Handle before unload
-        function handleBeforeUnload(e) {
-            if (currentState.isTestActive) {
-                e.preventDefault();
-                e.returnValue = 'Your test progress will be lost. Are you sure you want to leave?';
-                return e.returnValue;
-            }
+      document.addEventListener('DOMContentLoaded', async function () {
+        paperBundle = await SheetDB.getJbt2025Bundle();
+        renderLandingSummary();
+        SheetDB.renderRecommendedBooks('jbt-books-container', 'jbt', 'Recommended Books for HP JBT Entrance');
+        SheetDB.renderSupportWidget('jbt-support-container');
+
+        if (window.location.search.indexOf('mode=key') !== -1) {
+          finalizeResults(false, true);
         }
-
-        // Load a section
-        function loadSection(sectionIndex) {
-            if (!testData || sectionIndex >= testData.sections.length) return;
-
-            currentState.currentSection = sectionIndex;
-            currentState.currentQuestion = 0;
-
-            const section = testData.sections[sectionIndex];
-            currentSectionName.textContent = section.title;
-
-            // Update active tab
-            document.querySelectorAll('.section-tab').forEach((tab, index) => {
-                if (index === sectionIndex) {
-                    tab.classList.add('border-blue-500', 'text-blue-600', 'bg-blue-50');
-                    tab.classList.remove('text-gray-600');
-                } else {
-                    tab.classList.remove('border-blue-500', 'text-blue-600', 'bg-blue-50');
-                    tab.classList.add('text-gray-600');
-                }
-            });
-
-            // Load first question of the section
-            loadQuestion();
-            updateUI();
-        }
-
-        // Load current question
-        function loadQuestion() {
-            const section = testData.sections[currentState.currentSection];
-            const question = section.questions[currentState.currentQuestion];
-
-            if (!question) return;
-
-            const questionHTML = `
-        <div class="fade-in">
-            <div class="flex justify-between items-center mb-6">
-                <h2 class="text-xl font-semibold text-gray-800">
-                    Question ${currentState.currentQuestion + 1}
-                </h2>
-                <span class="bg-blue-100 text-blue-800 text-sm font-medium px-3 py-1 rounded-full">
-                    ${section.title}
-                </span>
-            </div>
-            
-            <div class="mb-6">
-                <p class="text-lg text-gray-800 leading-relaxed mb-6">${question.text}</p>
-                
-                <div class="space-y-3">
-                    ${question.options.map((option, index) => `
-                        <label class="option-hover flex items-center p-4 border-2 rounded-lg cursor-pointer transition-all
-                                     ${getAnswerForQuestion(question.id) === index ? 'border-blue-500 bg-blue-50' : 'border-gray-200 hover:border-blue-300'}">
-                            <input type="radio" 
-                                   name="question-${question.id}" 
-                                   value="${index}" 
-                                   class="w-4 h-4 text-blue-600 mr-4"
-                                   ${getAnswerForQuestion(question.id) === index ? 'checked' : ''}
-                                   onchange="saveAnswer('${question.id}', ${index})">
-                            <span class="text-gray-700 text-base">${option}</span>
-                        </label>
-                    `).join('')}
-                </div>
-            </div>
-        </div>
-    `;
-
-            questionContainer.innerHTML = questionHTML;
-        }
-
-        // Save answer
-        function saveAnswer(questionId, answerIndex) {
-            currentState.answers[questionId] = answerIndex;
-            updateUI();
-
-            // Add visual feedback
-            const selectedOption = document.querySelector(`input[name="question-${questionId}"][value="${answerIndex}"]`)?.parentElement;
-            if (selectedOption) {
-                selectedOption.classList.add('border-blue-500', 'bg-blue-50');
-
-                // Remove selection from other options
-                document.querySelectorAll(`input[name="question-${questionId}"]`).forEach((input, index) => {
-                    if (index !== answerIndex) {
-                        input.parentElement.classList.remove('border-blue-500', 'bg-blue-50');
-                        input.parentElement.classList.add('border-gray-200');
-                    }
-                });
-            }
-        }
-
-        // Get answer for a question
-        function getAnswerForQuestion(questionId) {
-            return currentState.answers[questionId] !== undefined ? currentState.answers[questionId] : null;
-        }
-
-        // Navigate to next question
-        function nextQuestion() {
-            const section = testData.sections[currentState.currentSection];
-
-            if (currentState.currentQuestion < section.questions.length - 1) {
-                currentState.currentQuestion++;
-                loadQuestion();
-            } else if (currentState.currentSection < testData.sections.length - 1) {
-                // Move to next section
-                loadSection(currentState.currentSection + 1);
-            } else {
-                // Last question of last section - submit test
-                submitTest();
-                return;
-            }
-
-            updateUI();
-        }
-
-        // Navigate to previous question
-        function prevQuestion() {
-            if (currentState.currentQuestion > 0) {
-                currentState.currentQuestion--;
-                loadQuestion();
-            } else if (currentState.currentSection > 0) {
-                // Move to previous section, last question
-                const prevSectionIndex = currentState.currentSection - 1;
-                const prevSection = testData.sections[prevSectionIndex];
-                currentState.currentSection = prevSectionIndex;
-                currentState.currentQuestion = prevSection.questions.length - 1;
-                loadSection(prevSectionIndex);
-            }
-
-            updateUI();
-        }
-
-        // Update UI elements
-        function updateUI() {
-            if (!testData) return;
-
-            const section = testData.sections[currentState.currentSection];
-
-            // Update question counter
-            questionCounter.textContent = `Q${currentState.currentQuestion + 1} of ${section.questions.length}`;
-
-            // Update answered count
-            const totalAnswered = Object.keys(currentState.answers).length;
-            answeredCount.textContent = totalAnswered;
-
-            // Update progress bar
-            const totalQuestionsCount = testData.sections.reduce((sum, s) => sum + s.questions.length, 0);
-            const progressPercentage = (totalAnswered / totalQuestionsCount) * 100;
-            progressBar.style.width = `${progressPercentage}%`;
-
-            // Update navigation buttons
-            const isFirstQuestion = currentState.currentSection === 0 && currentState.currentQuestion === 0;
-            const isLastQuestion = currentState.currentSection === testData.sections.length - 1 &&
-                currentState.currentQuestion === testData.sections[testData.sections.length - 1].questions.length - 1;
-
-            prevBtn.disabled = isFirstQuestion;
-
-            if (isLastQuestion) {
-                nextBtn.textContent = 'Submit Test';
-                nextBtn.classList.remove('btn-primary');
-                nextBtn.classList.add('bg-red-600', 'hover:bg-red-700');
-            } else {
-                nextBtn.textContent = 'Next';
-                nextBtn.classList.add('btn-primary');
-                nextBtn.classList.remove('bg-red-600', 'hover:bg-red-700');
-            }
-
-            if (isFirstQuestion) {
-                prevBtn.classList.add('opacity-50', 'cursor-not-allowed');
-            } else {
-                prevBtn.classList.remove('opacity-50', 'cursor-not-allowed');
-            }
-        }
-
-        // Start timer
-        function startTimer() {
-            currentState.timerInterval = setInterval(() => {
-                currentState.timeRemaining--;
-
-                const hours = Math.floor(currentState.timeRemaining / 3600);
-                const minutes = Math.floor((currentState.timeRemaining % 3600) / 60);
-                const seconds = currentState.timeRemaining % 60;
-
-                const timeString = `${hours.toString().padStart(2, '0')}:${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
-                timerElement.textContent = timeString;
-
-                // Add warning styles
-                timerElement.classList.remove('timer-warning', 'timer-critical');
-                if (currentState.timeRemaining <= 300) { // 5 minutes
-                    timerElement.classList.add('timer-critical');
-                } else if (currentState.timeRemaining <= 900) { // 15 minutes
-                    timerElement.classList.add('timer-warning');
-                }
-
-                // Auto submit when time is up
-                if (currentState.timeRemaining <= 0) {
-                    submitTest(true); // Auto-submit
-                }
-            }, 1000);
-        }
-
-        // Stop timer
-        function stopTimer() {
-            if (currentState.timerInterval) {
-                clearInterval(currentState.timerInterval);
-                currentState.timerInterval = null;
-            }
-        }
-
-        // Calculate score
-        function calculateScore() {
-            try {
-                let score = 0;
-                let sectionScores = {};
-
-                if (!testData || !testData.sections) {
-                    console.error('Test data not available');
-                    return { total: 0, sections: {} };
-                }
-
-                testData.sections.forEach(section => {
-                    let sectionScore = 0;
-                    if (!section.questions) {
-                        console.warn('Section has no questions:', section);
-                        return;
-                    }
-
-                    section.questions.forEach(question => {
-                        const userAnswer = currentState.answers[question.id];
-                        if (userAnswer !== undefined && userAnswer === question.correct) {
-                            score++;
-                            sectionScore++;
-                        }
-                    });
-
-                    sectionScores[section.name || section.title] = {
-                        score: sectionScore,
-                        total: section.questions.length,
-                        percentage: Math.round((sectionScore / section.questions.length) * 100)
-                    };
-                });
-
-                return { total: score, sections: sectionScores };
-            } catch (error) {
-                console.error('Error calculating score:', error);
-                return { total: 0, sections: {} };
-            }
-        }
-
-        // Submit test
-        // Submit test - Fixed version with error handling
-        function submitTest(autoSubmit = false) {
-            try {
-                if (!autoSubmit && !confirm('Are you sure you want to submit the test? You cannot change your answers after submission.')) {
-                    return;
-                }
-
-                console.log('Submitting test...'); // Debug log
-
-                // Stop timer
-                stopTimer();
-                console.log('Timer stopped'); // Debug log
-
-                // Mark test as inactive
-                currentState.isTestActive = false;
-
-                // Remove beforeunload listener
-                window.removeEventListener('beforeunload', handleBeforeUnload);
-
-                // Calculate score
-                console.log('Calculating score...'); // Debug log
-                const results = calculateScore();
-                console.log('Score calculated:', results); // Debug log
-
-                // Check if modal exists
-                const modal = document.getElementById('test-complete-modal');
-                if (!modal) {
-                    console.error('Test complete modal not found!');
-                    alert(`Test completed! Your score: ${results.total}`);
-                    return;
-                }
-
-                // Show results
-                const scoreElement = document.getElementById('test-score');
-                if (scoreElement) {
-                    scoreElement.textContent = results.total;
-                } else {
-                    console.error('Test score element not found!');
-                }
-
-                // Show modal
-                modal.classList.remove('hidden');
-                console.log('Modal should be visible now'); // Debug log
-
-                // Store results for review
-                currentState.testResults = results;
-
-                console.log('Test submitted successfully!', results);
-
-            } catch (error) {
-                console.error('Error in submitTest:', error);
-                alert('An error occurred while submitting the test. Please try again.');
-            }
-        }
-
-        // Review test answers
-        function reviewTest() {
-            testCompleteModal.classList.add('hidden');
-            alert('Review mode will show all questions with correct answers and explanations.');
-            // You can implement detailed review functionality here
-        }
-
-        // Retake test
-        function retakeTest() {
-            if (confirm('Are you sure you want to retake the test? All your current answers will be lost.')) {
-                // Reset state
-                currentState = {
-                    currentSection: 0,
-                    currentQuestion: 0,
-                    answers: {},
-                    startTime: null,
-                    timerInterval: null,
-                    timeRemaining: testData.duration * 60,
-                    isTestActive: false,
-                    testResults: null
-                };
-
-                // Hide modal and restart
-                testCompleteModal.classList.add('hidden');
-                initTest();
-            }
-        }
-
-        // Event listeners
-        document.addEventListener('DOMContentLoaded', () => {
-            // Load test data on page load
-            loadTestData();
-
-            // Button event listeners
-            startTestBtn.addEventListener('click', initTest);
-            submitTestBtn.addEventListener('click', () => submitTest(false));
-            reviewTestBtn.addEventListener('click', reviewTest);
-            retakeTestBtn.addEventListener('click', retakeTest);
-            nextBtn.addEventListener('click', nextQuestion);
-            prevBtn.addEventListener('click', prevQuestion);
-
-            // Close modal when clicking outside
-            testCompleteModal.addEventListener('click', (e) => {
-                if (e.target === testCompleteModal) {
-                    testCompleteModal.classList.add('hidden');
-                }
-            });
-        });
-
-        // Keyboard navigation
-        document.addEventListener('keydown', (e) => {
-            if (!currentState.isTestActive) return;
-
-            switch (e.key) {
-                case 'ArrowLeft':
-                    if (!prevBtn.disabled) prevQuestion();
-                    break;
-                case 'ArrowRight':
-                    nextQuestion();
-                    break;
-                case '1':
-                case '2':
-                case '3':
-                case '4':
-                    if (e.ctrlKey || e.metaKey) return;
-
-                    const section = testData.sections[currentState.currentSection];
-                    const question = section.questions[currentState.currentQuestion];
-                    const answerIndex = parseInt(e.key) - 1;
-
-                    if (answerIndex >= 0 && answerIndex < question.options.length) {
-                        saveAnswer(question.id, answerIndex);
-
-                        // Update radio button visually
-                        const radioButton = document.querySelector(`input[name="question-${question.id}"][value="${answerIndex}"]`);
-                        if (radioButton) {
-                            radioButton.checked = true;
-                            radioButton.dispatchEvent(new Event('change'));
-                        }
-                    }
-                    break;
-            }
-        });
-
-        // Auto-save functionality
-        function autoSave() {
-            const saveData = {
-                currentState: currentState,
-                timestamp: new Date().toISOString()
-            };
-            window.testSaveData = saveData;
-        }
-
-        // Auto-save every 30 seconds
-        setInterval(() => {
-            if (currentState.isTestActive) {
-                autoSave();
-            }
-        }, 30000);
-
-        // Fullscreen functionality
-        function toggleFullscreen() {
-            if (!document.fullscreenElement) {
-                testMode.requestFullscreen().catch(err => {
-                    console.log('Fullscreen not supported');
-                });
-            } else {
-                document.exitFullscreen();
-            }
-        }
-
-    </script>
-
-    <!-- Footer -->
-    <div id="footer-placeholder"></div>
-    <!-- Include the component loader -->
-    <script src="/load-components.js"></script>
-    <!-- Load Analytics Dynamically -->
-    <script src="/assets/load-analytics.js"></script>
-
+      });
+    })();
+  </script>
 </body>
 
 </html>

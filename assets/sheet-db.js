@@ -2,28 +2,22 @@
  * HP Exam Hub - Google Sheets Static CMS Loader (/assets/sheet-db.js)
  * Fetches live CSV data from a public Google Sheet (via gviz CSV or Publish-to-Web CSV),
  * merges updates over local /data/*.json fallbacks, caches in sessionStorage,
- * and dynamically hydrates links, mock tests, govt jobs, books, papers, and settings.
+ * and dynamically hydrates current affairs, daily quizzes, mock tests, govt jobs, books, papers, links, and settings.
  */
 (function (window) {
   'use strict';
 
   var CONFIG = window.HPEXAMHUB_CONFIG || {};
-  var CACHE_PREFIX = 'hpexamhub_sheet_v2_';
+  var CACHE_PREFIX = 'hpexamhub_sheet_v4_';
   var lastFetchMeta = {};
 
-  /**
-   * Accepts EITHER a raw Google Sheet ID OR a full share/edit URL like:
-   * https://docs.google.com/spreadsheets/d/1AbCdEf.../edit?usp=sharing
-   */
   function extractSheetId(input) {
     var val = String(input || '').trim();
     if (!val) return '';
     var m = val.match(/\/spreadsheets\/d\/([a-zA-Z0-9_-]{15,})/);
     if (m && m[1]) return m[1];
-    // Handle old ?key= or id= query params if pasted
     var qm = val.match(/[?&](?:key|id)=([a-zA-Z0-9_-]{15,})/);
     if (qm && qm[1]) return qm[1];
-    // Strip trailing slashes/fragments if someone pasted partial path
     return val.split('/')[0].split('?')[0].trim();
   }
 
@@ -112,7 +106,7 @@
     if (!sheetId) return null;
     var tabName = (CONFIG.tabs && CONFIG.tabs[tabKey]) || tabKey;
     return 'https://docs.google.com/spreadsheets/d/' + encodeURIComponent(sheetId) +
-      '/gviz/tq?tqx=out:csv&sheet=' + encodeURIComponent(tabName);
+      '/gviz/tq?tqx=out:csv&headers=1&sheet=' + encodeURIComponent(tabName);
   }
 
   function shouldBypassCache(options) {
@@ -168,7 +162,7 @@
           ok: false,
           reason: 'HTTP_' + res.status,
           url: url,
-          message: 'Google Sheets returned HTTP ' + res.status
+          message: 'Google Sheets returned HTTP ' + res.status + ' (make sure the tab exists)'
         };
         throw new Error('HTTP ' + res.status);
       }
@@ -178,7 +172,7 @@
           ok: false,
           reason: 'NOT_PUBLIC_OR_HTML',
           url: url,
-          message: 'Google returned a sign-in HTML page instead of CSV. Make sure Share -> General access is set to "Anyone with the link" (Viewer).'
+          message: 'Google returned HTML instead of CSV. Ensure Share is "Anyone with the link" (Viewer).'
         };
         return null;
       }
@@ -226,7 +220,6 @@
     var sheetRows = await fetchSheetTab('settings');
     if (sheetRows && sheetRows.length) {
       sheetRows.forEach(function (row) {
-        // Primary expected header is 'key'; also tolerate single-letter typo like 'd' in A1
         var settingKey = row.key || row.setting || row.name || row.d;
         var settingVal = row.value !== undefined ? row.value : (Object.values(row)[1]);
         if (settingKey) {
@@ -235,6 +228,9 @@
           var lower = String(valClean === undefined || valClean === null ? '' : valClean).trim().toLowerCase();
           if (lower === 'true') valClean = true;
           else if (lower === 'false') valClean = false;
+          if (keyClean === 'upiId' && (lower === 'yourname@okicici' || lower === 'yourupi@okicici' || lower === 'example@okicici')) {
+            valClean = '';
+          }
           base[keyClean] = valClean;
         }
       });
@@ -269,9 +265,237 @@
     return merged;
   }
 
+  function parseQuestionRow(q, idx) {
+    var correctIdx = parseInt(q.correct_index, 10);
+    if (isNaN(correctIdx)) {
+      var letter = String(q.correct_index || 'A').trim().toUpperCase();
+      correctIdx = { A: 0, B: 1, C: 2, D: 3 }[letter] || 0;
+    }
+    return {
+      id: q.question_id || ('sq_' + idx),
+      section: q.section || 'General',
+      text: q.question_text,
+      options: [q.option_a, q.option_b, q.option_c, q.option_d].filter(function (x) { return x !== undefined && x !== ''; }),
+      correct: correctIdx,
+      explanation: q.explanation || ''
+    };
+  }
+
+  async function getCurrentAffairs() {
+    var sheetRows = await fetchSheetTab('currentAffairs');
+    if (!sheetRows || !sheetRows.length) return [];
+    return sheetRows
+      .filter(function (item) {
+        return (item.id || item.title) && parseBoolean(item.active, true);
+      })
+      .sort(function (a, b) {
+        return String(b.date || '').localeCompare(String(a.date || ''));
+      });
+  }
+
+  async function getDailyQuizzes() {
+    var sheetQuizzes = await fetchSheetTab('dailyQuizzes');
+    var sheetQuestions = await fetchSheetTab('questions');
+
+    var quizzes = (sheetQuizzes || [])
+      .filter(function (q) { return q.quiz_id && parseBoolean(q.active, true); })
+      .map(function (q) {
+        return {
+          id: q.quiz_id,
+          quiz_id: q.quiz_id,
+          title: q.title || q.quiz_id,
+          date: q.date || '',
+          category: q.category || 'Daily Quiz',
+          description: q.description || '',
+          durationMinutes: Number(q.duration_minutes) || 10,
+          questions: []
+        };
+      });
+
+    var quizMap = {};
+    quizzes.forEach(function (qz) { quizMap[qz.id] = qz; });
+
+    if (sheetQuestions && sheetQuestions.length) {
+      sheetQuestions.forEach(function (q, idx) {
+        if (!q.question_text) return;
+        var isQuizExam = (q.exam_id === 'daily-quiz' || q.exam_id === 'current-affairs');
+        var target = quizMap[q.test_id];
+        if (!target && isQuizExam && q.test_id) {
+          // Auto-create daily quiz card if owner added questions under exam_id='daily-quiz' or 'current-affairs' without a daily_quizzes row
+          target = {
+            id: q.test_id,
+            quiz_id: q.test_id,
+            title: q.test_id.replace(/-/g, ' ').replace(/\b\w/g, function (c) { return c.toUpperCase(); }),
+            date: '',
+            category: q.section || 'Daily Quiz',
+            description: 'Daily practice questions from Google Sheets.',
+            durationMinutes: 10,
+            questions: []
+          };
+          quizMap[q.test_id] = target;
+          quizzes.unshift(target);
+        }
+        if (!target) return;
+        var qObj = parseQuestionRow(q, idx);
+        var existingIdx = target.questions.findIndex(function (item) { return item.id === qObj.id; });
+        if (existingIdx !== -1) target.questions[existingIdx] = qObj;
+        else target.questions.push(qObj);
+      });
+    }
+
+    return quizzes.sort(function (a, b) {
+      return String(b.date || '').localeCompare(String(a.date || ''));
+    });
+  }
+
+  function groupQuestionsIntoSections(flatList) {
+    var order = ['Hindi', 'English', 'Numerical Ability', 'General Awareness'];
+    var map = {};
+    var keys = [];
+    (flatList || []).forEach(function (q) {
+      var sec = q.section || 'General';
+      if (!map[sec]) {
+        map[sec] = [];
+        keys.push(sec);
+      }
+      map[sec].push(q);
+    });
+    keys.sort(function (a, b) {
+      var ia = order.indexOf(a);
+      var ib = order.indexOf(b);
+      if (ia !== -1 && ib !== -1) return ia - ib;
+      if (ia !== -1) return -1;
+      if (ib !== -1) return 1;
+      return 0;
+    });
+    return keys.map(function (sec) {
+      return { name: sec, title: sec, questions: map[sec] };
+    });
+  }
+
+  async function getTestQuestionsFromSheet(examId, testId, fallbackJsonUrl) {
+    var sheetQuestions = await fetchSheetTab('questions');
+    var matchedSheet = [];
+    if (sheetQuestions && sheetQuestions.length) {
+      sheetQuestions.forEach(function (q, idx) {
+        if (q.exam_id === examId && q.test_id === testId && q.question_text) {
+          matchedSheet.push(parseQuestionRow(q, idx));
+        }
+      });
+    }
+
+    if (matchedSheet.length > 0) {
+      return {
+        source: 'google-sheet',
+        durationMinutes: 120,
+        flatQuestions: matchedSheet,
+        sections: groupQuestionsIntoSections(matchedSheet)
+      };
+    }
+
+    if (fallbackJsonUrl) {
+      var pyq = await fetchLocalJson(fallbackJsonUrl);
+      if (pyq && Array.isArray(pyq.sections)) {
+        var flat = [];
+        var secs = pyq.sections.map(function (sec) {
+          var secTitle = sec.title || sec.name || 'General';
+          var qs = (sec.questions || []).map(function (q, idx) {
+            var item = {
+              id: q.id || ('pyq_' + (flat.length + 1) + '_' + idx),
+              section: secTitle,
+              text: q.text,
+              options: q.options || [],
+              correct: Number(q.correct) || 0,
+              explanation: q.explanation || ''
+            };
+            flat.push(item);
+            return item;
+          });
+          return { name: secTitle, title: secTitle, questions: qs };
+        });
+        return {
+          source: 'local',
+          durationMinutes: Number(pyq.duration) || 120,
+          flatQuestions: flat,
+          sections: secs
+        };
+      }
+    }
+
+    return { source: 'local', durationMinutes: 120, flatQuestions: [], sections: [] };
+  }
+
+  async function getJbt2025Bundle() {
+    var res = await getTestQuestionsFromSheet(
+      'hp-jbt',
+      'jbt-2025-full',
+      '/entrance-exams/jbt/jbt-papers/pyq-2025.json'
+    );
+    var sheetTests = await fetchSheetTab('mockTests');
+    var title = 'HP JBT 2025 Full Solved Paper (' + res.flatQuestions.length + ' Qs)';
+    var subtitle = 'Hindi, English, Numerical Ability & General Awareness (Full 120-min Paper)';
+    var duration = res.durationMinutes || 120;
+
+    if (sheetTests && sheetTests.length) {
+      var row = sheetTests.find(function (t) { return t.test_id === 'jbt-2025-full'; });
+      if (row) {
+        if (row.title) title = row.title;
+        if (row.subtitle) subtitle = row.subtitle;
+        if (row.duration_minutes) duration = Number(row.duration_minutes) || duration;
+      }
+    }
+
+    return {
+      id: 'jbt-2025-full',
+      examId: 'hp-jbt',
+      examName: 'HP JBT Entrance',
+      category: 'Teaching Exams',
+      source: res.source,
+      title: title,
+      subtitle: subtitle,
+      durationMinutes: duration,
+      totalQuestions: res.flatQuestions.length,
+      flatQuestions: res.flatQuestions,
+      questions: res.flatQuestions,
+      sections: res.sections
+    };
+  }
+
+  async function getJbt2025FlatQuestions() {
+    var jbtBundle = await getJbt2025Bundle();
+    return (jbtBundle.questions || []).map(function (q, idx) {
+      return {
+        exam_id: 'hp-jbt',
+        test_id: 'jbt-2025-full',
+        question_id: q.id || ('jbt2025_' + (idx + 1)),
+        section: q.section || 'General',
+        question_text: q.text,
+        option_a: (q.options && q.options[0]) || '',
+        option_b: (q.options && q.options[1]) || '',
+        option_c: (q.options && q.options[2]) || '',
+        option_d: (q.options && q.options[3]) || '',
+        correct_index: q.correct,
+        explanation: q.explanation || '',
+        id: q.id || ('jbt2025_' + (idx + 1)),
+        text: q.text,
+        options: q.options || [],
+        correct: q.correct
+      };
+    });
+  }
+
   async function getBooks(examTag) {
     var local = await fetchLocalJson('/data/books.json') || [];
     var sheetRows = await fetchSheetTab('books');
+    if (sheetRows && sheetRows.length) {
+      sheetRows = sheetRows.map(function (b) {
+        var copy = Object.assign({}, b);
+        if (copy.affiliate_url && (copy.affiliate_url.indexOf('B000000000') !== -1 || copy.affiliate_url.indexOf('YOUR_TAG') !== -1)) {
+          delete copy.affiliate_url;
+        }
+        return copy;
+      });
+    }
     var rows = (sheetRows && sheetRows.length) ? mergeArrayByKey(local, sheetRows, 'id') : local;
     var active = rows.filter(function (b) {
       return parseBoolean(b.active, true);
@@ -310,7 +534,6 @@
     var sheetRows = await fetchSheetTab('links');
     var rows = (sheetRows && sheetRows.length) ? mergeArrayByKey(local, sheetRows, 'key') : local;
 
-    // Also reflect telegramUrl / sponsorUrl from settings tab if configured
     var settings = await getSettings();
     var map = {};
     rows.forEach(function (item) {
@@ -365,16 +588,35 @@
 
   async function getMockTestsBundle() {
     var local = await fetchLocalJson('/data/mock-tests.json') || { exams: [] };
+    var examList = JSON.parse(JSON.stringify(local.exams || []));
+
+    // Attach 2025 JBT Full Paper (prefers Sheet questions over local JSON)
+    var jbtBundle = await getJbt2025Bundle();
+    if (jbtBundle.questions && jbtBundle.questions.length) {
+      var jbtExam = examList.find(function (ex) { return ex.id === 'hp-jbt'; });
+      if (jbtExam) {
+        var existingFullIdx = (jbtExam.tests || []).findIndex(function (t) { return t.id === 'jbt-2025-full'; });
+        var fullObj = {
+          id: 'jbt-2025-full',
+          number: (jbtExam.tests || []).length + 1,
+          title: jbtBundle.title,
+          subtitle: jbtBundle.subtitle,
+          durationMinutes: jbtBundle.durationMinutes || 120,
+          questions: jbtBundle.questions
+        };
+        if (existingFullIdx !== -1) jbtExam.tests[existingFullIdx] = fullObj;
+        else jbtExam.tests.push(fullObj);
+      }
+    }
+
     var sheetExams = await fetchSheetTab('exams');
     var sheetTests = await fetchSheetTab('mockTests');
     var sheetQuestions = await fetchSheetTab('questions');
 
     if ((!sheetExams || !sheetExams.length) && (!sheetTests || !sheetTests.length) && (!sheetQuestions || !sheetQuestions.length)) {
-      return { source: 'local', exams: local.exams || [] };
+      return { source: 'local', exams: examList };
     }
 
-    // Start with deep copy of local exams so adding 1 row in Google Sheets never wipes out built-in exams/tests
-    var examList = JSON.parse(JSON.stringify(local.exams || []));
     var examMap = {};
     examList.forEach(function (ex) { examMap[ex.id] = ex; });
 
@@ -396,7 +638,7 @@
             name: e.name || e.exam_id,
             category: e.category || 'HP Govt Exam',
             description: e.description || '',
-            badge: e.badge || '5 Free Mock Tests',
+            badge: e.badge || 'Mock Tests',
             durationMinutes: Number(e.duration_minutes) || 30,
             negativeMarking: Number(e.negative_marking) || 0,
             tests: []
@@ -420,7 +662,7 @@
       sheetTests.forEach(function (t) {
         if (!t.exam_id || !t.test_id) return;
         var parent = examMap[t.exam_id];
-        if (!parent) return;
+        if (!parent || parent._inactive) return;
         var isActive = parseBoolean(t.active, true);
         var existing = testMap[t.exam_id + '::' + t.test_id];
         if (existing) {
@@ -452,22 +694,31 @@
 
     if (sheetQuestions && sheetQuestions.length) {
       sheetQuestions.forEach(function (q, idx) {
+        if (q.exam_id === 'daily-quiz' || q.exam_id === 'current-affairs' || !q.question_text) return;
+        var parentExam = examMap[q.exam_id];
         var target = testMap[q.exam_id + '::' + q.test_id] || testMap[q.test_id];
-        if (!target || !q.question_text) return;
-        var correctIdx = parseInt(q.correct_index, 10);
-        if (isNaN(correctIdx)) {
-          var letter = String(q.correct_index || 'A').trim().toUpperCase();
-          correctIdx = { A: 0, B: 1, C: 2, D: 3 }[letter] || 0;
+        // Auto-create test inside active exam if owner added a new test_id directly in questions tab
+        if (!target && parentExam && !parentExam._inactive && q.test_id) {
+          target = {
+            id: q.test_id,
+            number: (parentExam.tests || []).length + 1,
+            title: q.test_id.replace(/-/g, ' ').replace(/\b\w/g, function (c) { return c.toUpperCase(); }),
+            subtitle: 'Questions loaded live from Google Sheets',
+            durationMinutes: parentExam.durationMinutes || 30,
+            questions: []
+          };
+          parentExam.tests = parentExam.tests || [];
+          parentExam.tests.push(target);
+          testMap[q.exam_id + '::' + q.test_id] = target;
+          testMap[q.test_id] = target;
         }
-        var qObj = {
-          id: q.question_id || ('sq_' + idx),
-          section: q.section || 'General',
-          text: q.question_text,
-          options: [q.option_a, q.option_b, q.option_c, q.option_d].filter(function (x) { return x !== undefined && x !== ''; }),
-          correct: correctIdx,
-          explanation: q.explanation || ''
-        };
+        if (!target) return;
+        var qObj = parseQuestionRow(q, idx);
         target.questions = target.questions || [];
+        if (qObj.id === 'q1' && target.id === 'police-1' && qObj.text === 'Which river is known as Askini in Vedic texts?') {
+          var hasPol1 = target.questions.some(function (item) { return item.id === 'pol1_1'; });
+          if (hasPol1) return;
+        }
         var existingQIdx = target.questions.findIndex(function (item) { return item.id === qObj.id; });
         if (existingQIdx !== -1) {
           target.questions[existingQIdx] = qObj;
@@ -519,7 +770,7 @@
         '<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-4">' +
           '<div>' +
             '<h3 class="text-2xl font-bold text-blue-800">📚 ' + escapeHtml(heading || 'Recommended Standard Books') + '</h3>' +
-            '<p class="text-sm text-gray-600">Trusted reference books for HP competitive exams (no ads — optional book links help keep this site free).</p>' +
+            '<p class="text-sm text-gray-600">Trusted reference books for Himachal Pradesh competitive exam preparation.</p>' +
           '</div>' +
         '</div>' +
         '<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">' + cards + '</div>' +
@@ -556,7 +807,7 @@
 
     el.innerHTML =
       '<div class="bg-gradient-to-r from-blue-50 to-indigo-50 border border-blue-200 rounded-xl p-6 text-center">' +
-        '<h3 class="text-xl font-bold text-blue-900 mb-2">💙 ' + escapeHtml(s.supportTitle || 'Support Free Education in HP') + '</h3>' +
+        '<h3 class="text-xl font-bold text-blue-900 mb-2">💙 ' + escapeHtml(s.supportTitle || 'Support HP Exam Hub') + '</h3>' +
         '<p class="text-sm text-gray-700 max-w-2xl mx-auto mb-4">' + escapeHtml(s.supportNote || '') + '</p>' +
         '<div class="flex flex-wrap justify-center items-center gap-3">' +
           upiHtml +
@@ -582,6 +833,11 @@
     getLastMeta: function (tabKey) { return tabKey ? lastFetchMeta[tabKey] : lastFetchMeta; },
     fetchSheetTab: fetchSheetTab,
     getSettings: getSettings,
+    getCurrentAffairs: getCurrentAffairs,
+    getDailyQuizzes: getDailyQuizzes,
+    getTestQuestionsFromSheet: getTestQuestionsFromSheet,
+    getJbt2025Bundle: getJbt2025Bundle,
+    getJbt2025FlatQuestions: getJbt2025FlatQuestions,
     getBooks: getBooks,
     getJobs: getJobs,
     getPapers: getPapers,

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "ca-hp-cabinet-2026",
+    "date": "2026-12-09",
+    "month": "December 2026",
+    "category": "Himachal Pradesh",
+    "title": "HPSEBL Women Apprenticeship Drive & Skill Mission Updates",
+    "summary": "Himachal Pradesh State Electricity Board Limited (HPSEBL) launched 110 apprenticeship seats exclusively for female candidates under World Bank HPPSDP to boost technical participation across 15 HP circles.",
+    "key_points": "110 dedicated seats for women across ITI, Diploma, Graduate & Post-Graduate trades | Stipend ₹12,300/month under HPPSDP | Important for HP GK & state power sector current affairs.",
+    "quiz_id": "dq-hp-dec-1",
+    "active": "true"
+  },
+  {
+    "id": "ca-hp-economy-hydro",
+    "date": "2026-12-08",
+    "month": "December 2026",
+    "category": "Himachal Pradesh",
+    "title": "Himachal Green Energy & Solar Push Across Hill Districts",
+    "summary": "Himachal Pradesh continues expanding solar parks and small hydro initiatives in Una, Bilaspur, and Kinnaur under its Green State target, creating new technical and administrative roles.",
+    "key_points": "Focus on Pekhubela & solar micro-grids | Green Hydrogen & e-mobility transition | Frequently asked in HPPSC HAS, Allied & Patwari exams.",
+    "quiz_id": "dq-hp-dec-1",
+    "active": "true"
+  },
+  {
+    "id": "ca-national-rbi-policy",
+    "date": "2026-12-07",
+    "month": "December 2026",
+    "category": "Economy & Banking",
+    "title": "RBI Monetary Policy Review & Cooperative Banking Highlights",
+    "summary": "Key takeaways from the Monetary Policy Committee review on inflation targets, GDP growth outlook, and digital payment caps relevant for HPSCB Junior Clerk and banking exams.",
+    "key_points": "MPC 6-member framework under RBI Act 1934 | UPI & digital cooperative compliance updates | Core revision topic for HP State Cooperative Bank & SSC.",
+    "quiz_id": "dq-national-dec-1",
+    "active": "true"
+  },
+  {
+    "id": "ca-national-polity-schemes",
+    "date": "2026-12-06",
+    "month": "December 2026",
+    "category": "National & Schemes",
+    "title": "Key Constitutional Amendments, Panchayati Raj & Rural Digital Governance",
+    "summary": "Review of recent e-GramSwaraj digitization milestones, 73rd Constitutional Amendment provisions, and flagship central-state rural livelihood schemes.",
+    "key_points": "73rd Amendment (Articles 243 to 243O) | Zila Parishad & Panchayat Secretary powers | Important for HPRCA & HPPSC Allied Services.",
+    "quiz_id": "dq-national-dec-1",
+    "active": "true"
+  }
+]

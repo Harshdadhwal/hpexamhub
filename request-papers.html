@@ -3,13 +3,19 @@
 
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
   <title>Request Previous Year Papers &amp; Mock Tests | HP Exam Hub</title>
   <meta name="description"
     content="Request missing Himachal Pradesh competitive exam papers, HPU college question papers, or mock tests on HP Exam Hub." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://hpexamhub.in/request-papers.html" />
   <link rel="icon" href="/assets/logo.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Request Previous Year Papers &amp; Mock Tests | HP Exam Hub" />
+  <meta property="og:description" content="Tell us which Himachal Pradesh competitive or college paper you need next." />
+  <meta property="og:url" content="https://hpexamhub.in/request-papers.html" />
+  <meta property="og:site_name" content="HP Exam Hub" />
+  <meta name="twitter:card" content="summary" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
@@ -28,7 +34,7 @@
   <nav aria-label="Breadcrumb" class="bg-blue-50 py-3 px-4 border-b border-blue-100">
     <div class="max-w-7xl mx-auto text-sm">
       <a href="/" class="text-blue-600 hover:underline">Home</a> &gt;
-      <a href="/papers/previous-year.html" class="text-blue-600 hover:underline">Previous Year Papers</a> &gt;
+      <a href="/papers/college-previous-year.html" data-sheet-link="nav_college" class="text-blue-600 hover:underline">College &amp; Entrance Papers</a> &gt;
       <span class="text-gray-700 font-medium">Request Papers</span>
     </div>
   </nav>
@@ -62,7 +68,7 @@
             Submit Request
           </button>
           <a href="/mock-tests/index.html" class="bg-yellow-400 hover:bg-yellow-500 text-black font-bold px-6 py-3 rounded-lg text-sm transition">
-            Try Free Mock Tests Meanwhile
+            Try Mock Tests Meanwhile
           </a>
         </div>
       </form>
@@ -79,6 +85,12 @@
   <script src="/assets/sheet-db.js"></script>
   <script>
     document.addEventListener('DOMContentLoaded', async function () {
+      var params = new URLSearchParams(window.location.search);
+      var examQ = params.get('exam');
+      if (examQ) {
+        var titleInput = document.getElementById('req-title');
+        if (titleInput) titleInput.value = examQ;
+      }
       var settings = await SheetDB.getSettings();
       SheetDB.renderSupportWidget('req-support-container');
 

@@ -8,58 +8,60 @@
     <priority>1.0</priority>
   </url>
 
-  <!-- Free Mock Tests Hub -->
+  <!-- Current Affairs -->
+  <url>
+    <loc>https://hpexamhub.in/current-affairs.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+  </url>
+
+  <!-- Mock Tests & Daily Quizzes Hub -->
   <url>
     <loc>https://hpexamhub.in/mock-tests/index.html</loc>
     <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
+    <changefreq>daily</changefreq>
     <priority>0.95</priority>
   </url>
 
   <!-- Latest Government Job Notifications -->
   <url>
     <loc>https://hpexamhub.in/notifications/govt.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://hpexamhub.in/govt/hpsebl-women.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
+    <loc>https://hpexamhub.in/govt/kccb-vacancy-2026.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://hpexamhub.in/govt/hpsebl-women.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://hpexamhub.in/govt/hpscb-clerk-2026.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://hpexamhub.in/govt/panchayat-secretary-2026.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
 
-  <!-- Question Papers & Entrance Guides -->
-  <url>
-    <loc>https://hpexamhub.in/papers/previous-year.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
+  <!-- College & Entrance Papers -->
   <url>
     <loc>https://hpexamhub.in/papers/college-previous-year.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://hpexamhub.in/entrance-exams/entrance.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://hpexamhub.in/entrance-exams/jbt/jbt.html</loc>

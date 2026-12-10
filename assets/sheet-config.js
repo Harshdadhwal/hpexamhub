@@ -1,19 +1,15 @@
 /**
  * HP Exam Hub - Centralized Google Sheets & Site Configuration
  *
- * HOW TO CONNECT YOUR GOOGLE SHEET (works 100% on GitHub Pages):
- * 1. Create a Google Sheet with tabs: exams, mock_tests, questions, jobs, books, papers, links, settings
- * 2. Click Share -> General access -> "Anyone with the link" (Viewer)
- *    (OR File -> Share -> Publish to web -> CSV)
- * 3. Paste EITHER your Sheet ID OR your full Google Sheet share link into `googleSheetId` below:
- *    Example ID:  1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms
- *    Example URL: https://docs.google.com/spreadsheets/d/1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms/edit?usp=sharing
- * 4. Push to GitHub. Any edits you make in Google Sheets update the live website automatically!
+ * Connected Google Sheet tabs:
+ *   current_affairs, daily_quizzes, exams, mock_tests, questions, jobs, books, papers, links, settings
  */
 window.HPEXAMHUB_CONFIG = {
   googleSheetId: "1Vg7AECTRyuNo3wxduHQv_-QBcUI-LHL7rcRfBOPbMRg",
 
   tabs: {
+    currentAffairs: "current_affairs",
+    dailyQuizzes: "daily_quizzes",
     jobs: "jobs",
     exams: "exams",
     mockTests: "mock_tests",
@@ -26,6 +22,8 @@ window.HPEXAMHUB_CONFIG = {
 
   // Optional: If you use "Publish to web" per tab, paste individual CSV URLs here.
   publishedCsvUrls: {
+    currentAffairs: "",
+    dailyQuizzes: "",
     jobs: "",
     exams: "",
     mockTests: "",
@@ -39,12 +37,12 @@ window.HPEXAMHUB_CONFIG = {
   // Cache duration in minutes for Google Sheet CSV responses (5 min default; pass ?refresh=1 in URL to force reload)
   cacheMinutes: 5,
 
-  // Ethical Ad-Free Monetization & Community Defaults (can be overridden by 'settings' tab in Google Sheets)
+  // Support & Community Defaults (overridden by 'settings' tab in Google Sheets)
   monetization: {
-    upiId: "", // e.g. "yourupi@okicici" — leave blank to link to /contact.html#support
+    upiId: "",
     upiName: "HP Exam Hub",
-    supportTitle: "Support Free Education in Himachal Pradesh",
-    supportNote: "HP Exam Hub provides every previous year paper, job alert, and mock test 100% free without banner ads. If our resources helped your preparation, you can support server & domain costs.",
+    supportTitle: "Support HP Exam Hub",
+    supportNote: "If these study materials, current affairs updates, and practice tests helped your preparation, you can support domain and maintenance costs or volunteer by sharing notes.",
     telegramUrl: "https://t.me/hpexamhub",
     contactEmail: "contact@hpexamhub.in",
     formHelpEnabled: true,

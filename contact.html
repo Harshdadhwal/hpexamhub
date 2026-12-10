@@ -3,13 +3,30 @@
 
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
   <title>Contact, Support, Form Help &amp; Partnerships | HP Exam Hub</title>
   <meta name="description"
     content="Contact HP Exam Hub for HP government exam form-filling help, volunteering, optional UPI support, or direct local education sponsorships." />
-  <meta name="robots" content="index, follow" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
   <link rel="canonical" href="https://hpexamhub.in/contact.html" />
   <link rel="icon" href="/assets/logo.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Contact &amp; Support | HP Exam Hub" />
+  <meta property="og:description" content="Get form-filling assistance, volunteer question papers, or partner with HP Exam Hub." />
+  <meta property="og:url" content="https://hpexamhub.in/contact.html" />
+  <meta property="og:site_name" content="HP Exam Hub" />
+  <meta property="og:image" content="https://hpexamhub.in/assets/hpexam.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Contact &amp; Support | HP Exam Hub" />
+  <meta name="twitter:description" content="Get form-filling assistance, volunteer question papers, or partner with HP Exam Hub." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact HP Exam Hub",
+    "url": "https://hpexamhub.in/contact.html"
+  }
+  </script>
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
@@ -21,7 +38,7 @@
   <section class="bg-gradient-to-r from-blue-600 to-blue-800 text-white py-14 text-center">
     <div class="max-w-4xl mx-auto px-4">
       <h1 class="text-3xl sm:text-5xl font-bold mb-3">Contact, Support &amp; Aspirant Help</h1>
-      <p class="text-lg sm:text-xl text-blue-100">Keeping HP Exam Hub 100% free &amp; ad-free for Himachal Pradesh students</p>
+      <p class="text-lg sm:text-xl text-blue-100">Keeping HP Exam Hub accessible and helpful for Himachal Pradesh students</p>
     </div>
   </section>
 
@@ -38,12 +55,12 @@
     <section id="support" class="bg-white rounded-xl shadow p-6 sm:p-8">
       <h2 class="text-2xl font-bold text-blue-800 mb-2">💙 Support HP Exam Hub (100% Optional)</h2>
       <p class="text-gray-700 mb-5">
-        Every previous year paper, govt notification, and mock test on HP Exam Hub is free with zero banner ads. If this website helped you, voluntary contributions help cover our domain &amp; resource costs.
+        If HP Exam Hub's study resources, mock tests, or job alerts helped your preparation, voluntary contributions help cover our domain and hosting costs.
       </p>
       <div id="contact-upi-box" class="bg-blue-50 border border-blue-200 rounded-xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <p class="text-sm text-gray-600">Support Details (Editable via Google Sheets <code>settings</code> tab)</p>
-          <p id="upi-display" class="text-lg font-bold text-blue-900 mt-1">Configure your UPI ID in /assets/sheet-config.js or Google Sheets</p>
+          <p class="text-sm text-gray-600">Voluntary Support &amp; Contribution</p>
+          <p id="upi-display" class="text-lg font-bold text-blue-900 mt-1">Message us on Telegram or contribute by sharing HP Exam Hub with fellow aspirants!</p>
         </div>
         <button type="button" id="copy-upi-btn"
           class="hidden bg-blue-600 hover:bg-blue-700 text-white font-bold px-5 py-2.5 rounded-lg text-sm transition">
@@ -78,7 +95,7 @@
           <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white font-bold px-6 py-2.5 rounded-lg text-sm transition">
             Prepare Message via Email
           </button>
-          <a href="https://t.me/hpexamhub" target="_blank" rel="noopener noreferrer"
+          <a href="https://t.me/hpexamhub" data-sheet-link="telegram_channel" target="_blank" rel="noopener noreferrer"
             class="bg-sky-600 hover:bg-sky-700 text-white font-bold px-6 py-2.5 rounded-lg text-sm transition">
             Message on Telegram
           </a>
@@ -90,9 +107,9 @@
     <!-- Ethical Education Partner / Sponsorships & Volunteering -->
     <div class="grid md:grid-cols-2 gap-6">
       <section id="sponsor" class="bg-white rounded-xl shadow p-6">
-        <h2 class="text-xl font-bold text-blue-800 mb-2">🤝 Local Education Partnerships (No Ad Spam)</h2>
+        <h2 class="text-xl font-bold text-blue-800 mb-2">🤝 Local Education Partnerships</h2>
         <p class="text-sm text-gray-700 mb-4">
-          Instead of distracting banner ads, HP Exam Hub partners with 1–2 verified HP coaching institutes, reading libraries, or book publishers per month as clean Education Partners.
+          HP Exam Hub partners with 1–2 verified HP coaching institutes, reading libraries, or book publishers per month as Education Partners.
         </p>
         <p class="text-sm text-gray-600">
           Partnerships can be enabled directly from your Google Sheet <code>settings</code> tab (<code>sponsorEnabled</code>, <code>sponsorTitle</code>, <code>sponsorUrl</code>).

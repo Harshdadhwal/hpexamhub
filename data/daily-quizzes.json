@@ -1,0 +1,104 @@
+[
+  {
+    "quiz_id": "dq-hp-dec-1",
+    "title": "Daily Quiz: Himachal Pradesh GK & State Current Affairs",
+    "date": "2026-12-09",
+    "category": "HP Current Affairs",
+    "description": "Quick daily practice set covering HP rivers, parks, energy initiatives, and recent Himachal exam updates.",
+    "duration_minutes": "10",
+    "active": "true",
+    "questions": [
+      {
+        "id": "dq_hp_1",
+        "section": "HP Current Affairs",
+        "text": "HPSEBL's Advt. 04-12/2026-2027 Women Apprenticeship Training is funded/supported under which program?",
+        "options": ["World Bank HPPSDP", "PM Kaushal Vikas", "NABARD RIDF", "ADB Urban Mission"],
+        "correct": 0,
+        "explanation": "HPSEBL Advt. 04-12/2026-2027 offers 110 apprenticeship seats for female candidates under the World Bank-assisted Himachal Pradesh Power Sector Development Program (HPPSDP)."
+      },
+      {
+        "id": "dq_hp_2",
+        "section": "HP GK",
+        "text": "At which place in Lahaul-Spiti do the Chandra and Bhaga rivers merge to form the Chenab?",
+        "options": ["Keylong", "Tandi", "Udaipur", "Kaza"],
+        "correct": 1,
+        "explanation": "Chandra and Bhaga meet at Tandi in Lahaul-Spiti district to form the Chandrabhaga (Chenab) river."
+      },
+      {
+        "id": "dq_hp_3",
+        "section": "HP Current Affairs",
+        "text": "Pekhubela Solar Power Project, frequently in HP news, is situated in which district?",
+        "options": ["Una", "Hamirpur", "Kangra", "Solan"],
+        "correct": 0,
+        "explanation": "The 32 MW Pekhubela Solar Power Project is located in Una district of Himachal Pradesh."
+      },
+      {
+        "id": "dq_hp_4",
+        "section": "HP GK",
+        "text": "Which pass connects Kullu district with Lahaul valley in Himachal Pradesh?",
+        "options": ["Baralacha La", "Rohtang Pass", "Kunzum Pass", "Sach Pass"],
+        "correct": 1,
+        "explanation": "Rohtang Pass (3,978 m) on the Pir Panjal range connects Kullu Valley with Lahaul and Spiti."
+      },
+      {
+        "id": "dq_hp_5",
+        "section": "HP Polity",
+        "text": "How many Lok Sabha constituencies are there in Himachal Pradesh?",
+        "options": ["3", "4", "5", "6"],
+        "correct": 1,
+        "explanation": "Himachal Pradesh has 4 Lok Sabha seats (Kangra, Mandi, Hamirpur, Shimla) and 3 Rajya Sabha seats."
+      }
+    ]
+  },
+  {
+    "quiz_id": "dq-national-dec-1",
+    "title": "Daily Quiz: National Affairs, Economy & Polity Revision",
+    "date": "2026-12-08",
+    "category": "National & Polity",
+    "description": "High-yield daily quiz covering Indian Polity, RBI & Banking, Science, and Current Events.",
+    "duration_minutes": "10",
+    "active": "true",
+    "questions": [
+      {
+        "id": "dq_nat_1",
+        "section": "Indian Polity",
+        "text": "Which Constitutional Amendment gave constitutional status to Panchayati Raj Institutions?",
+        "options": ["42nd Amendment", "73rd Amendment", "74th Amendment", "86th Amendment"],
+        "correct": 1,
+        "explanation": "The 73rd Constitutional Amendment Act, 1992 added Part IX (Articles 243–243O) and the Eleventh Schedule for Panchayati Raj."
+      },
+      {
+        "id": "dq_nat_2",
+        "section": "Economy & Banking",
+        "text": "How many members comprise India's Monetary Policy Committee (MPC)?",
+        "options": ["4 members", "5 members", "6 members", "8 members"],
+        "correct": 2,
+        "explanation": "The Monetary Policy Committee consists of 6 members — 3 from the RBI (including the Governor as Chairperson) and 3 nominated by the Central Government."
+      },
+      {
+        "id": "dq_nat_3",
+        "section": "Geography",
+        "text": "Which Indian state has the longest coastline?",
+        "options": ["Maharashtra", "Tamil Nadu", "Gujarat", "Andhra Pradesh"],
+        "correct": 2,
+        "explanation": "Gujarat has the longest coastline in India (~1,600 km), followed by Andhra Pradesh and Tamil Nadu."
+      },
+      {
+        "id": "dq_nat_4",
+        "section": "General Science",
+        "text": "Which vitamin is essential for blood clotting in the human body?",
+        "options": ["Vitamin A", "Vitamin C", "Vitamin D", "Vitamin K"],
+        "correct": 3,
+        "explanation": "Vitamin K helps synthesize clotting factors such as prothrombin required for blood coagulation."
+      },
+      {
+        "id": "dq_nat_5",
+        "section": "Environment",
+        "text": "Ramsar Convention is associated with the conservation of:",
+        "options": ["Coral Reefs", "Wetlands", "Migratory Birds Only", "Glaciers"],
+        "correct": 1,
+        "explanation": "Signed in Ramsar (Iran) in 1971, the Ramsar Convention focuses on the conservation and sustainable use of wetlands. Himachal has 3 Ramsar sites (Pong Dam, Renuka Lake, Chandertal)."
+      }
+    ]
+  }
+]

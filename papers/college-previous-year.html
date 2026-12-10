@@ -2,13 +2,37 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Download free previous year question papers for college exams - BSc, BA, BCom, BBA, BCA, MSc from Himachal Pradesh universities">
-    <title>College Previous Year Papers | HP Exam Hub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+    <meta name="description" content="Download previous year question papers for Himachal Pradesh University college degrees (BSc, BA, BCom, BBA, BCA, MSc) and entrance exams including HP JBT, HPU MCA &amp; HP B.Ed." />
+    <meta name="keywords" content="HPU question papers, HP college previous year papers, BSc Maths Physics papers HPU, MSc Chemistry papers HPU, HP JBT 2025 paper, HPU MCA paper, HP B.Ed entrance" />
+    <title>College &amp; Entrance Papers (HPU Degrees, JBT, MCA &amp; B.Ed) | HP Exam Hub</title>
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+    <link rel="canonical" href="https://hpexamhub.in/papers/college-previous-year.html" />
     <link rel="icon" href="/assets/logo.png" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="HPU College &amp; Entrance Question Papers (JBT, MCA, B.Ed, BSc, MSc) | HP Exam Hub" />
+    <meta property="og:description" content="Previous year question papers for Himachal Pradesh University college courses and JBT, MCA &amp; B.Ed entrance exams." />
+    <meta property="og:url" content="https://hpexamhub.in/papers/college-previous-year.html" />
+    <meta property="og:site_name" content="HP Exam Hub" />
+    <meta property="og:image" content="https://hpexamhub.in/assets/hpexam.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="HPU College &amp; Entrance Question Papers | HP Exam Hub" />
+    <meta name="twitter:description" content="University degree question papers and JBT, MCA &amp; B.Ed entrance exam resources for Himachal Pradesh students." />
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "HP Exam Hub College & Entrance Papers",
+      "url": "https://hpexamhub.in/papers/college-previous-year.html",
+      "publisher": { "@type": "EducationalOrganization", "name": "HP Exam Hub", "url": "https://hpexamhub.in/" }
+    }
+    </script>
+
     <script src="https://cdn.tailwindcss.com"></script>
     <link
-      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="/styles.css" />
@@ -21,73 +45,219 @@
     <!-- Hero Section -->
     <section class="bg-gradient-to-r from-blue-600 to-blue-800 text-white py-12 text-center">
       <div class="max-w-4xl mx-auto px-4">
-        <h1 class="text-3xl sm:text-4xl font-bold mb-4">College Previous Year Papers</h1>
-        <p class="text-lg sm:text-xl mb-6">Free question papers for HP University and other colleges</p>
+        <span class="inline-block bg-yellow-400 text-black text-xs sm:text-sm font-bold px-3 py-1 rounded-full mb-3">
+          HPU / SPU Degrees + JBT, MCA &amp; B.Ed Entrance
+        </span>
+        <h1 class="text-3xl sm:text-4xl font-bold mb-4">College &amp; Entrance Question Papers</h1>
+        <p class="text-lg sm:text-xl text-blue-100 mb-6">
+          Previous year university papers for BSc, BA, BCom, BBA, BCA, MSc along with HP JBT, HPU MCA, and HP B.Ed entrance resources.
+        </p>
+        <div class="flex flex-wrap justify-center gap-3">
+          <a href="#entrance-section" class="bg-yellow-400 hover:bg-yellow-500 text-black font-bold px-5 py-2.5 rounded-lg text-sm transition">
+            JBT, MCA &amp; B.Ed Entrance
+          </a>
+          <a href="#college-degrees-section" class="bg-white hover:bg-blue-50 text-blue-800 font-bold px-5 py-2.5 rounded-lg text-sm transition">
+            Browse College Degrees ↓
+          </a>
+        </div>
       </div>
     </section>
 
     <!-- Breadcrumbs -->
-    <div class="max-w-7xl mx-auto px-4 py-4 text-sm">
-      <a href="/" class="text-blue-600 hover:underline">Home</a> > 
-      <a href="/papers/previous-year.html" data-sheet-link="nav_papers" class="text-blue-600 hover:underline">Papers</a> > 
-      <span class="text-gray-600">College Papers</span>
-    </div>
+    <nav aria-label="Breadcrumb" class="bg-blue-50 py-3 px-4 border-b border-blue-100">
+      <div class="max-w-7xl mx-auto text-sm">
+        <a href="/" class="text-blue-600 hover:underline">Home</a> &gt;
+        <span class="text-gray-700 font-medium">College &amp; Entrance Papers</span>
+      </div>
+    </nav>
 
-    <!-- Main Content -->
-    <section class="py-8 bg-white">
+    <!-- Live Search & Directory (Synced with Google Sheets 'papers' tab) -->
+    <section class="max-w-6xl mx-auto px-4 pt-8">
+      <div class="bg-white rounded-xl shadow p-6">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-5">
+          <div>
+            <h2 class="text-2xl font-bold text-blue-800">Quick Search: College &amp; Entrance Papers</h2>
+            <p class="text-sm text-gray-600">Find available papers, solved guides, and university question sets.</p>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-3">
+            <input type="text" id="college-paper-search" placeholder="Search (e.g. JBT, MCA, BSc, Chemistry)..."
+              class="px-4 py-2 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+            <select id="college-paper-filter"
+              class="px-4 py-2 border border-gray-300 rounded-lg text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+              <option value="all">All Categories</option>
+              <option value="Teaching Exams">Teaching &amp; JBT / B.Ed</option>
+              <option value="Entrance Exams">University Entrance (MCA)</option>
+              <option value="College Exams">HPU College Degrees</option>
+            </select>
+          </div>
+        </div>
+        <div id="college-live-papers" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div class="col-span-full text-center text-gray-500 py-4 text-sm">Loading college &amp; entrance papers...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Merged Entrance Exams Section: JBT, MCA & B.Ed -->
+    <section id="entrance-section" class="max-w-6xl mx-auto px-4 py-8">
+      <div class="bg-white rounded-xl shadow p-6 sm:p-8 border-t-4 border-indigo-600">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
+          <div>
+            <span class="inline-block bg-indigo-100 text-indigo-800 text-xs font-bold px-2.5 py-0.5 rounded-full mb-1">Merged Entrance Hub</span>
+            <h2 class="text-2xl font-bold text-blue-800">Entrance Exam Papers (JBT, MCA &amp; B.Ed)</h2>
+            <p class="text-sm text-gray-600">HP JBT, HPU MCA, and HP B.Ed syllabus, previous year papers, and interactive 2025 JBT test.</p>
+          </div>
+          <a href="/mock-tests/index.html" class="text-sm font-bold text-blue-600 hover:underline flex-shrink-0">
+            Practice Online Mock Tests →
+          </a>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <!-- HP JBT Entrance -->
+          <div class="bg-blue-50 border border-blue-200 rounded-xl p-5 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="bg-green-100 text-green-800 text-xs font-bold px-2.5 py-0.5 rounded-full">2025 Paper Included</span>
+                <span class="text-xs text-gray-500">100 Qs</span>
+              </div>
+              <h3 class="text-xl font-bold text-blue-900 mb-2">HP JBT Entrance</h3>
+              <p class="text-sm text-gray-700 mb-4">
+                Junior Basic Training (DElEd) syllabus, cutoff, 2025 100-question solved paper, and topic-wise practice sets.
+              </p>
+            </div>
+            <div class="space-y-2">
+              <a href="/mock-tests/index.html?exam=hp-jbt&test=jbt-2025-full"
+                class="block w-full bg-green-600 hover:bg-green-700 text-white text-center font-bold py-2 px-3 rounded-lg text-sm transition">
+                Attempt 2025 JBT Full Paper →
+              </a>
+              <a href="/entrance-exams/jbt/jbt.html" data-sheet-link="entrance_jbt"
+                class="block w-full bg-blue-600 hover:bg-blue-700 text-white text-center font-semibold py-2 px-3 rounded-lg text-sm transition">
+                JBT Guide &amp; Syllabus
+              </a>
+            </div>
+          </div>
+
+          <!-- HPU MCA Entrance -->
+          <div class="bg-blue-50 border border-blue-200 rounded-xl p-5 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="bg-green-100 text-green-800 text-xs font-bold px-2.5 py-0.5 rounded-full">2024 PDF Ready</span>
+                <span class="text-xs text-gray-500">100 MCQs</span>
+              </div>
+              <h3 class="text-xl font-bold text-blue-900 mb-2">HPU MCA Entrance</h3>
+              <p class="text-sm text-gray-700 mb-4">
+                Himachal Pradesh University MCA entrance question paper PDF, computer awareness syllabus, maths, and aptitude topics.
+              </p>
+            </div>
+            <div class="space-y-2">
+              <a href="https://archive.org/download/hpu-mca-2024-hpexamhub.in/HPU%20MCA%202024%20%28hpexamhub.in%29.pdf" target="_blank" rel="noopener noreferrer"
+                class="block w-full bg-green-600 hover:bg-green-700 text-white text-center font-bold py-2 px-3 rounded-lg text-sm transition">
+                Download MCA 2024 PDF →
+              </a>
+              <a href="/entrance-exams/mca/mca.html" data-sheet-link="entrance_mca"
+                class="block w-full bg-blue-600 hover:bg-blue-700 text-white text-center font-semibold py-2 px-3 rounded-lg text-sm transition">
+                MCA Syllabus &amp; Papers
+              </a>
+            </div>
+          </div>
+
+          <!-- HP B.Ed & Teaching -->
+          <div class="bg-blue-50 border border-blue-200 rounded-xl p-5 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="bg-blue-100 text-blue-800 text-xs font-bold px-2.5 py-0.5 rounded-full">HPU / SPU</span>
+                <span class="text-xs text-gray-500">150 Marks</span>
+              </div>
+              <h3 class="text-xl font-bold text-blue-900 mb-2">HP B.Ed Entrance &amp; TET</h3>
+              <p class="text-sm text-gray-700 mb-4">
+                Complete HPU / SPU B.Ed entrance pattern, teaching aptitude breakdown, and linked HP TET mock tests.
+              </p>
+            </div>
+            <div class="space-y-2">
+              <a href="/entrance-exams/bed/bed.html" data-sheet-link="entrance_bed"
+                class="block w-full bg-blue-600 hover:bg-blue-700 text-white text-center font-bold py-2 px-3 rounded-lg text-sm transition">
+                View B.Ed Entrance Guide →
+              </a>
+              <a href="/mock-tests/index.html?exam=hp-tet"
+                class="block w-full bg-white border border-blue-600 text-blue-700 hover:bg-blue-100 text-center font-semibold py-2 px-3 rounded-lg text-sm transition">
+                Practice HP TET Mock Tests
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main College Degrees Section -->
+    <section id="college-degrees-section" class="py-8 bg-white">
       <div class="max-w-6xl mx-auto px-4">
         <div class="mb-8">
-          <h2 class="text-2xl font-bold text-blue-800 mb-4">Browse by Degree</h2>
-          <p class="text-gray-700">Select your course to access previous year question papers:</p>
+          <h2 class="text-2xl font-bold text-blue-800 mb-2">Browse College Papers by Degree</h2>
+          <p class="text-gray-700">Select your university course below. Available papers open directly; additional subjects can be requested or linked via Google Sheets.</p>
         </div>
 
         <!-- Bachelor's and Master's Degree Accordions -->
         <div class="space-y-6">
           <!-- BSc Section -->
           <div class="bg-blue-50 rounded-xl overflow-hidden">
-            <button class="accordion-toggle w-full flex justify-between items-center p-4 bg-blue-600 text-white font-semibold">
+            <button type="button" class="accordion-toggle w-full flex justify-between items-center p-4 bg-blue-600 text-white font-semibold">
               <span>Bachelor of Science (BSc)</span>
-              <svg class="h-5 w-5 transform transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <svg class="h-5 w-5 transform transition-transform rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
               </svg>
             </button>
-            <div class="accordion-content hidden p-4">
+            <div class="accordion-content p-4">
               <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
                 <!-- BSc 1st Year -->
                 <div class="bg-white p-4 rounded-lg shadow hover:shadow-md transition">
                   <h3 class="font-semibold text-lg mb-2 text-blue-800">BSc 1st Year</h3>
-                  <ul class="space-y-2">
-                    <li><a href="/papers/college/bsc-1-maths.html" class="text-blue-600 hover:underline">Mathematics</a>
-                    <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full">Available</span> </li> 
-                    <li><a href="/papers/college/bsc-1-physics.html" class="text-blue-600 hover:underline">Physics</a></li>
-                    <li><a href="/papers/college/bsc-1-chemistry.html" class="text-blue-600 hover:underline">Chemistry</a></li>
-                    <li><a href="/papers/college/bsc-1-botany.html" class="text-blue-600 hover:underline">Botany</a></li>
-                    <li><a href="/papers/college/bsc-1-zoology.html" class="text-blue-600 hover:underline">Zoology</a></li>
+                  <ul class="space-y-2 text-sm">
+                    <li class="flex items-center justify-between">
+                      <a href="/papers/college/bsc-1-maths.html" data-sheet-link="college_bsc1_maths" class="text-blue-600 hover:underline font-semibold">Mathematics</a>
+                      <span class="bg-green-100 text-green-800 text-xs px-2 py-0.5 rounded-full">Available</span>
+                    </li>
+                    <li class="flex items-center justify-between">
+                      <a href="/request-papers.html?exam=BSc+1st+Year+Physics" data-sheet-link="college_bsc1_physics" class="text-blue-600 hover:underline">Physics</a>
+                      <span class="text-xs text-gray-400">Request / Sheet</span>
+                    </li>
+                    <li class="flex items-center justify-between">
+                      <a href="/request-papers.html?exam=BSc+1st+Year+Chemistry" data-sheet-link="college_bsc1_chemistry" class="text-blue-600 hover:underline">Chemistry</a>
+                      <span class="text-xs text-gray-400">Request / Sheet</span>
+                    </li>
+                    <li class="flex items-center justify-between">
+                      <a href="/request-papers.html?exam=BSc+1st+Year+Botany" data-sheet-link="college_bsc1_botany" class="text-blue-600 hover:underline">Botany</a>
+                      <span class="text-xs text-gray-400">Request / Sheet</span>
+                    </li>
+                    <li class="flex items-center justify-between">
+                      <a href="/request-papers.html?exam=BSc+1st+Year+Zoology" data-sheet-link="college_bsc1_zoology" class="text-blue-600 hover:underline">Zoology</a>
+                      <span class="text-xs text-gray-400">Request / Sheet</span>
+                    </li>
                   </ul>
                 </div>
-                
+
                 <!-- BSc 2nd Year -->
                 <div class="bg-white p-4 rounded-lg shadow hover:shadow-md transition">
                   <h3 class="font-semibold text-lg mb-2 text-blue-800">BSc 2nd Year</h3>
-                  <ul class="space-y-2">
-                    <li><a href="/papers/college/bsc-2-maths.html" class="text-blue-600 hover:underline">Mathematics</a></li>
-                    <li><a href="/papers/college/bsc-2-physics.html" class="text-blue-600 hover:underline">Physics</a></li>
-                    <li><a href="/papers/college/bsc-2-chemistry.html" class="text-blue-600 hover:underline">Chemistry</a></li>
-                    <li><a href="/papers/college/bsc-2-botany.html" class="text-blue-600 hover:underline">Botany</a></li>
-                    <li><a href="/papers/college/bsc-2-zoology.html" class="text-blue-600 hover:underline">Zoology</a></li>
+                  <ul class="space-y-2 text-sm">
+                    <li><a href="/request-papers.html?exam=BSc+2nd+Year+Mathematics" data-sheet-link="college_bsc2_maths" class="text-blue-600 hover:underline">Mathematics</a></li>
+                    <li><a href="/request-papers.html?exam=BSc+2nd+Year+Physics" data-sheet-link="college_bsc2_physics" class="text-blue-600 hover:underline">Physics</a></li>
+                    <li><a href="/request-papers.html?exam=BSc+2nd+Year+Chemistry" data-sheet-link="college_bsc2_chemistry" class="text-blue-600 hover:underline">Chemistry</a></li>
+                    <li><a href="/request-papers.html?exam=BSc+2nd+Year+Botany" data-sheet-link="college_bsc2_botany" class="text-blue-600 hover:underline">Botany</a></li>
+                    <li><a href="/request-papers.html?exam=BSc+2nd+Year+Zoology" data-sheet-link="college_bsc2_zoology" class="text-blue-600 hover:underline">Zoology</a></li>
                   </ul>
                 </div>
-                
+
                 <!-- BSc 3rd Year -->
                 <div class="bg-white p-4 rounded-lg shadow hover:shadow-md transition">
                   <h3 class="font-semibold text-lg mb-2 text-blue-800">BSc 3rd Year</h3>
-                  <ul class="space-y-2">
-                    <li><a href="/papers/college/bsc-3-maths.html" class="text-blue-600 hover:underline">Mathematics</a></li>
-                    <li><a href="/papers/college/bsc-3-physics.html" class="text-blue-600 hover:underline">Physics</a> 
-                    <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full">Available</span> </li>
-                    <li><a href="/papers/college/bsc-3-chemistry.html" class="text-blue-600 hover:underline">Chemistry</a></li>
-                    <li><a href="/papers/college/bsc-3-botany.html" class="text-blue-600 hover:underline">Botany</a></li>
-                    <li><a href="/papers/college/bsc-3-zoology.html" class="text-blue-600 hover:underline">Zoology</a></li>
+                  <ul class="space-y-2 text-sm">
+                    <li><a href="/request-papers.html?exam=BSc+3rd+Year+Mathematics" data-sheet-link="college_bsc3_maths" class="text-blue-600 hover:underline">Mathematics</a></li>
+                    <li class="flex items-center justify-between">
+                      <a href="/papers/college/bsc-3-physics.html" data-sheet-link="college_bsc3_physics" class="text-blue-600 hover:underline font-semibold">Physics</a>
+                      <span class="bg-green-100 text-green-800 text-xs px-2 py-0.5 rounded-full">Available</span>
+                    </li>
+                    <li><a href="/request-papers.html?exam=BSc+3rd+Year+Chemistry" data-sheet-link="college_bsc3_chemistry" class="text-blue-600 hover:underline">Chemistry</a></li>
+                    <li><a href="/request-papers.html?exam=BSc+3rd+Year+Botany" data-sheet-link="college_bsc3_botany" class="text-blue-600 hover:underline">Botany</a></li>
+                    <li><a href="/request-papers.html?exam=BSc+3rd+Year+Zoology" data-sheet-link="college_bsc3_zoology" class="text-blue-600 hover:underline">Zoology</a></li>
                   </ul>
                 </div>
               </div>
@@ -96,45 +266,47 @@
 
           <!-- MSc Section -->
           <div class="bg-green-50 rounded-xl overflow-hidden">
-            <button class="accordion-toggle w-full flex justify-between items-center p-4 bg-green-600 text-white font-semibold">
+            <button type="button" class="accordion-toggle w-full flex justify-between items-center p-4 bg-green-600 text-white font-semibold">
               <span>Master of Science (MSc)</span>
-              <svg class="h-5 w-5 transform transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <svg class="h-5 w-5 transform transition-transform rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
               </svg>
             </button>
-            <div class="accordion-content hidden p-4">
+            <div class="accordion-content p-4">
               <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
                 <!-- MSc Chemistry -->
                 <div class="bg-white p-4 rounded-lg shadow hover:shadow-md transition">
                   <h3 class="font-semibold text-lg mb-2 text-green-800">MSc Chemistry</h3>
-                  <ul class="space-y-2">
-                    <li><a href="/papers/college/msc-chemistry-sem1.html" class="text-green-600 hover:underline">Semester 1</a>
-                    <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full">Available</span></li>
-                    <li><a href="/papers/college/msc-chemistry-sem2.html" class="text-green-600 hover:underline">Semester 2</a></li>
-                    <li><a href="/papers/college/msc-chemistry-sem3.html" class="text-green-600 hover:underline">Semester 3</a></li>
-                    <li><a href="/papers/college/msc-chemistry-sem4.html" class="text-green-600 hover:underline">Semester 4</a></li>
+                  <ul class="space-y-2 text-sm">
+                    <li class="flex items-center justify-between">
+                      <a href="/papers/college/msc-chemistry-sem1.html" data-sheet-link="college_msc_chem" class="text-green-600 hover:underline font-semibold">Semester 1</a>
+                      <span class="bg-green-100 text-green-800 text-xs px-2 py-0.5 rounded-full">Available</span>
+                    </li>
+                    <li><a href="/request-papers.html?exam=MSc+Chemistry+Sem+2" data-sheet-link="college_msc_chem_sem2" class="text-green-600 hover:underline">Semester 2</a></li>
+                    <li><a href="/request-papers.html?exam=MSc+Chemistry+Sem+3" data-sheet-link="college_msc_chem_sem3" class="text-green-600 hover:underline">Semester 3</a></li>
+                    <li><a href="/request-papers.html?exam=MSc+Chemistry+Sem+4" data-sheet-link="college_msc_chem_sem4" class="text-green-600 hover:underline">Semester 4</a></li>
                   </ul>
                 </div>
-                
+
                 <!-- MSc Physics -->
                 <div class="bg-white p-4 rounded-lg shadow hover:shadow-md transition">
                   <h3 class="font-semibold text-lg mb-2 text-green-800">MSc Physics</h3>
-                  <ul class="space-y-2">
-                    <li><a href="/papers/college/msc-physics-sem1.html" class="text-green-600 hover:underline">Semester 1</a></li>
-                    <li><a href="/papers/college/msc-physics-sem2.html" class="text-green-600 hover:underline">Semester 2</a></li>
-                    <li><a href="/papers/college/msc-physics-sem3.html" class="text-green-600 hover:underline">Semester 3</a></li>
-                    <li><a href="/papers/college/msc-physics-sem4.html" class="text-green-600 hover:underline">Semester 4</a></li>
+                  <ul class="space-y-2 text-sm">
+                    <li><a href="/request-papers.html?exam=MSc+Physics+Sem+1" data-sheet-link="college_msc_phy_sem1" class="text-green-600 hover:underline">Semester 1</a></li>
+                    <li><a href="/request-papers.html?exam=MSc+Physics+Sem+2" data-sheet-link="college_msc_phy_sem2" class="text-green-600 hover:underline">Semester 2</a></li>
+                    <li><a href="/request-papers.html?exam=MSc+Physics+Sem+3" data-sheet-link="college_msc_phy_sem3" class="text-green-600 hover:underline">Semester 3</a></li>
+                    <li><a href="/request-papers.html?exam=MSc+Physics+Sem+4" data-sheet-link="college_msc_phy_sem4" class="text-green-600 hover:underline">Semester 4</a></li>
                   </ul>
                 </div>
-                
+
                 <!-- MSc Mathematics -->
                 <div class="bg-white p-4 rounded-lg shadow hover:shadow-md transition">
                   <h3 class="font-semibold text-lg mb-2 text-green-800">MSc Mathematics</h3>
-                  <ul class="space-y-2">
-                    <li><a href="/papers/college/msc-maths-sem1.html" class="text-green-600 hover:underline">Semester 1</a></li>
-                    <li><a href="/papers/college/msc-maths-sem2.html" class="text-green-600 hover:underline">Semester 2</a></li>
-                    <li><a href="/papers/college/msc-maths-sem3.html" class="text-green-600 hover:underline">Semester 3</a></li>
-                    <li><a href="/papers/college/msc-maths-sem4.html" class="text-green-600 hover:underline">Semester 4</a></li>
+                  <ul class="space-y-2 text-sm">
+                    <li><a href="/request-papers.html?exam=MSc+Maths+Sem+1" data-sheet-link="college_msc_math_sem1" class="text-green-600 hover:underline">Semester 1</a></li>
+                    <li><a href="/request-papers.html?exam=MSc+Maths+Sem+2" data-sheet-link="college_msc_math_sem2" class="text-green-600 hover:underline">Semester 2</a></li>
+                    <li><a href="/request-papers.html?exam=MSc+Maths+Sem+3" data-sheet-link="college_msc_math_sem3" class="text-green-600 hover:underline">Semester 3</a></li>
+                    <li><a href="/request-papers.html?exam=MSc+Maths+Sem+4" data-sheet-link="college_msc_math_sem4" class="text-green-600 hover:underline">Semester 4</a></li>
                   </ul>
                 </div>
               </div>
@@ -143,7 +315,7 @@
 
           <!-- BA (Arts) Section -->
           <div class="bg-blue-50 rounded-xl overflow-hidden">
-            <button class="accordion-toggle w-full flex justify-between items-center p-4 bg-blue-600 text-white font-semibold">
+            <button type="button" class="accordion-toggle w-full flex justify-between items-center p-4 bg-blue-600 text-white font-semibold">
               <span>Bachelor of Arts (BA)</span>
               <svg class="h-5 w-5 transform transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
@@ -151,39 +323,36 @@
             </button>
             <div class="accordion-content hidden p-4">
               <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-                <!-- BA 1st Year -->
                 <div class="bg-white p-4 rounded-lg shadow hover:shadow-md transition">
                   <h3 class="font-semibold text-lg mb-2 text-blue-800">BA 1st Year</h3>
-                  <ul class="space-y-2">
-                    <li><a href="/papers/college/ba-1-english.html" class="text-blue-600 hover:underline">English</a></li>
-                    <li><a href="/papers/college/ba-1-history.html" class="text-blue-600 hover:underline">History</a></li>
-                    <li><a href="/papers/college/ba-1-pol-science.html" class="text-blue-600 hover:underline">Political Science</a></li>
-                    <li><a href="/papers/college/ba-1-economics.html" class="text-blue-600 hover:underline">Economics</a></li>
-                    <li><a href="/papers/college/ba-1-hindi.html" class="text-blue-600 hover:underline">Hindi</a></li>
+                  <ul class="space-y-2 text-sm">
+                    <li><a href="/request-papers.html?exam=BA+1st+Year+English" data-sheet-link="college_ba1_english" class="text-blue-600 hover:underline">English</a></li>
+                    <li><a href="/request-papers.html?exam=BA+1st+Year+History" data-sheet-link="college_ba1_history" class="text-blue-600 hover:underline">History</a></li>
+                    <li><a href="/request-papers.html?exam=BA+1st+Year+Political+Science" data-sheet-link="college_ba1_polsci" class="text-blue-600 hover:underline">Political Science</a></li>
+                    <li><a href="/request-papers.html?exam=BA+1st+Year+Economics" data-sheet-link="college_ba1_economics" class="text-blue-600 hover:underline">Economics</a></li>
+                    <li><a href="/request-papers.html?exam=BA+1st+Year+Hindi" data-sheet-link="college_ba1_hindi" class="text-blue-600 hover:underline">Hindi</a></li>
                   </ul>
                 </div>
-                
-                <!-- BA 2nd Year -->
+
                 <div class="bg-white p-4 rounded-lg shadow hover:shadow-md transition">
                   <h3 class="font-semibold text-lg mb-2 text-blue-800">BA 2nd Year</h3>
-                  <ul class="space-y-2">
-                    <li><a href="/papers/college/ba-2-english.html" class="text-blue-600 hover:underline">English</a></li>
-                    <li><a href="/papers/college/ba-2-history.html" class="text-blue-600 hover:underline">History</a></li>
-                    <li><a href="/papers/college/ba-2-pol-science.html" class="text-blue-600 hover:underline">Political Science</a></li>
-                    <li><a href="/papers/college/ba-2-economics.html" class="text-blue-600 hover:underline">Economics</a></li>
-                    <li><a href="/papers/college/ba-2-hindi.html" class="text-blue-600 hover:underline">Hindi</a></li>
+                  <ul class="space-y-2 text-sm">
+                    <li><a href="/request-papers.html?exam=BA+2nd+Year+English" data-sheet-link="college_ba2_english" class="text-blue-600 hover:underline">English</a></li>
+                    <li><a href="/request-papers.html?exam=BA+2nd+Year+History" data-sheet-link="college_ba2_history" class="text-blue-600 hover:underline">History</a></li>
+                    <li><a href="/request-papers.html?exam=BA+2nd+Year+Political+Science" data-sheet-link="college_ba2_polsci" class="text-blue-600 hover:underline">Political Science</a></li>
+                    <li><a href="/request-papers.html?exam=BA+2nd+Year+Economics" data-sheet-link="college_ba2_economics" class="text-blue-600 hover:underline">Economics</a></li>
+                    <li><a href="/request-papers.html?exam=BA+2nd+Year+Hindi" data-sheet-link="college_ba2_hindi" class="text-blue-600 hover:underline">Hindi</a></li>
                   </ul>
                 </div>
-                
-                <!-- BA 3rd Year -->
+
                 <div class="bg-white p-4 rounded-lg shadow hover:shadow-md transition">
                   <h3 class="font-semibold text-lg mb-2 text-blue-800">BA 3rd Year</h3>
-                  <ul class="space-y-2">
-                    <li><a href="/papers/college/ba-3-english.html" class="text-blue-600 hover:underline">English</a></li>
-                    <li><a href="/papers/college/ba-3-history.html" class="text-blue-600 hover:underline">History</a></li>
-                    <li><a href="/papers/college/ba-3-pol-science.html" class="text-blue-600 hover:underline">Political Science</a></li>
-                    <li><a href="/papers/college/ba-3-economics.html" class="text-blue-600 hover:underline">Economics</a></li>
-                    <li><a href="/papers/college/ba-3-hindi.html" class="text-blue-600 hover:underline">Hindi</a></li>
+                  <ul class="space-y-2 text-sm">
+                    <li><a href="/request-papers.html?exam=BA+3rd+Year+English" data-sheet-link="college_ba3_english" class="text-blue-600 hover:underline">English</a></li>
+                    <li><a href="/request-papers.html?exam=BA+3rd+Year+History" data-sheet-link="college_ba3_history" class="text-blue-600 hover:underline">History</a></li>
+                    <li><a href="/request-papers.html?exam=BA+3rd+Year+Political+Science" data-sheet-link="college_ba3_polsci" class="text-blue-600 hover:underline">Political Science</a></li>
+                    <li><a href="/request-papers.html?exam=BA+3rd+Year+Economics" data-sheet-link="college_ba3_economics" class="text-blue-600 hover:underline">Economics</a></li>
+                    <li><a href="/request-papers.html?exam=BA+3rd+Year+Hindi" data-sheet-link="college_ba3_hindi" class="text-blue-600 hover:underline">Hindi</a></li>
                   </ul>
                 </div>
               </div>
@@ -192,7 +361,7 @@
 
           <!-- BCom Section -->
           <div class="bg-blue-50 rounded-xl overflow-hidden">
-            <button class="accordion-toggle w-full flex justify-between items-center p-4 bg-blue-600 text-white font-semibold">
+            <button type="button" class="accordion-toggle w-full flex justify-between items-center p-4 bg-blue-600 text-white font-semibold">
               <span>Bachelor of Commerce (BCom)</span>
               <svg class="h-5 w-5 transform transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
@@ -200,36 +369,33 @@
             </button>
             <div class="accordion-content hidden p-4">
               <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-                <!-- BCom 1st Year -->
                 <div class="bg-white p-4 rounded-lg shadow hover:shadow-md transition">
                   <h3 class="font-semibold text-lg mb-2 text-blue-800">BCom 1st Year</h3>
-                  <ul class="space-y-2">
-                    <li><a href="/papers/bcom-1-accounting.html" class="text-blue-600 hover:underline">Financial Accounting</a></li>
-                    <li><a href="/papers/bcom-1-business.html" class="text-blue-600 hover:underline">Business Law</a></li>
-                    <li><a href="/papers/bcom-1-economics.html" class="text-blue-600 hover:underline">Economics</a></li>
-                    <li><a href="/papers/bcom-1-maths.html" class="text-blue-600 hover:underline">Business Mathematics</a></li>
+                  <ul class="space-y-2 text-sm">
+                    <li><a href="/request-papers.html?exam=BCom+1st+Year+Financial+Accounting" data-sheet-link="college_bcom1_accounting" class="text-blue-600 hover:underline">Financial Accounting</a></li>
+                    <li><a href="/request-papers.html?exam=BCom+1st+Year+Business+Law" data-sheet-link="college_bcom1_business" class="text-blue-600 hover:underline">Business Law</a></li>
+                    <li><a href="/request-papers.html?exam=BCom+1st+Year+Economics" data-sheet-link="college_bcom1_economics" class="text-blue-600 hover:underline">Economics</a></li>
+                    <li><a href="/request-papers.html?exam=BCom+1st+Year+Business+Maths" data-sheet-link="college_bcom1_maths" class="text-blue-600 hover:underline">Business Mathematics</a></li>
                   </ul>
                 </div>
-                
-                <!-- BCom 2nd Year -->
+
                 <div class="bg-white p-4 rounded-lg shadow hover:shadow-md transition">
                   <h3 class="font-semibold text-lg mb-2 text-blue-800">BCom 2nd Year</h3>
-                  <ul class="space-y-2">
-                    <li><a href="/papers/bcom-2-cost-accounting.html" class="text-blue-600 hover:underline">Cost Accounting</a></li>
-                    <li><a href="/papers/bcom-2-taxation.html" class="text-blue-600 hover:underline">Taxation</a></li>
-                    <li><a href="/papers/bcom-2-banking.html" class="text-blue-600 hover:underline">Banking</a></li>
-                    <li><a href="/papers/bcom-2-statistics.html" class="text-blue-600 hover:underline">Business Statistics</a></li>
+                  <ul class="space-y-2 text-sm">
+                    <li><a href="/request-papers.html?exam=BCom+2nd+Year+Cost+Accounting" data-sheet-link="college_bcom2_cost" class="text-blue-600 hover:underline">Cost Accounting</a></li>
+                    <li><a href="/request-papers.html?exam=BCom+2nd+Year+Taxation" data-sheet-link="college_bcom2_taxation" class="text-blue-600 hover:underline">Taxation</a></li>
+                    <li><a href="/request-papers.html?exam=BCom+2nd+Year+Banking" data-sheet-link="college_bcom2_banking" class="text-blue-600 hover:underline">Banking</a></li>
+                    <li><a href="/request-papers.html?exam=BCom+2nd+Year+Business+Statistics" data-sheet-link="college_bcom2_statistics" class="text-blue-600 hover:underline">Business Statistics</a></li>
                   </ul>
                 </div>
-                
-                <!-- BCom 3rd Year -->
+
                 <div class="bg-white p-4 rounded-lg shadow hover:shadow-md transition">
                   <h3 class="font-semibold text-lg mb-2 text-blue-800">BCom 3rd Year</h3>
-                  <ul class="space-y-2">
-                    <li><a href="/papers/bcom-3-auditing.html" class="text-blue-600 hover:underline">Auditing</a></li>
-                    <li><a href="/papers/bcom-3-finance.html" class="text-blue-600 hover:underline">Corporate Finance</a></li>
-                    <li><a href="/papers/bcom-3-marketing.html" class="text-blue-600 hover:underline">Marketing</a></li>
-                    <li><a href="/papers/bcom-3-management.html" class="text-blue-600 hover:underline">Management</a></li>
+                  <ul class="space-y-2 text-sm">
+                    <li><a href="/request-papers.html?exam=BCom+3rd+Year+Auditing" data-sheet-link="college_bcom3_auditing" class="text-blue-600 hover:underline">Auditing</a></li>
+                    <li><a href="/request-papers.html?exam=BCom+3rd+Year+Corporate+Finance" data-sheet-link="college_bcom3_finance" class="text-blue-600 hover:underline">Corporate Finance</a></li>
+                    <li><a href="/request-papers.html?exam=BCom+3rd+Year+Marketing" data-sheet-link="college_bcom3_marketing" class="text-blue-600 hover:underline">Marketing</a></li>
+                    <li><a href="/request-papers.html?exam=BCom+3rd+Year+Management" data-sheet-link="college_bcom3_management" class="text-blue-600 hover:underline">Management</a></li>
                   </ul>
                 </div>
               </div>
@@ -238,33 +404,31 @@
 
           <!-- BBA/BCA Section -->
           <div class="bg-blue-50 rounded-xl overflow-hidden">
-            <button class="accordion-toggle w-full flex justify-between items-center p-4 bg-blue-600 text-white font-semibold">
-              <span>Professional Degrees (BBA/BCA)</span>
+            <button type="button" class="accordion-toggle w-full flex justify-between items-center p-4 bg-blue-600 text-white font-semibold">
+              <span>Professional Degrees (BBA / BCA)</span>
               <svg class="h-5 w-5 transform transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
               </svg>
             </button>
             <div class="accordion-content hidden p-4">
               <div class="grid sm:grid-cols-2 gap-4">
-                <!-- BBA -->
                 <div class="bg-white p-4 rounded-lg shadow hover:shadow-md transition">
                   <h3 class="font-semibold text-lg mb-2 text-blue-800">BBA (All Years)</h3>
-                  <ul class="space-y-2">
-                    <li><a href="/papers/bba-1-management.html" class="text-blue-600 hover:underline">1st Year: Principles of Management</a></li>
-                    <li><a href="/papers/bba-2-finance.html" class="text-blue-600 hover:underline">2nd Year: Financial Management</a></li>
-                    <li><a href="/papers/bba-3-marketing.html" class="text-blue-600 hover:underline">3rd Year: Marketing Management</a></li>
-                    <li><a href="/papers/bba-hrm.html" class="text-blue-600 hover:underline">Human Resource Management</a></li>
+                  <ul class="space-y-2 text-sm">
+                    <li><a href="/request-papers.html?exam=BBA+Principles+of+Management" data-sheet-link="college_bba1_mgmt" class="text-blue-600 hover:underline">1st Year: Principles of Management</a></li>
+                    <li><a href="/request-papers.html?exam=BBA+Financial+Management" data-sheet-link="college_bba2_finance" class="text-blue-600 hover:underline">2nd Year: Financial Management</a></li>
+                    <li><a href="/request-papers.html?exam=BBA+Marketing+Management" data-sheet-link="college_bba3_marketing" class="text-blue-600 hover:underline">3rd Year: Marketing Management</a></li>
+                    <li><a href="/request-papers.html?exam=BBA+Human+Resource+Management" data-sheet-link="college_bba_hrm" class="text-blue-600 hover:underline">Human Resource Management</a></li>
                   </ul>
                 </div>
-                
-                <!-- BCA -->
+
                 <div class="bg-white p-4 rounded-lg shadow hover:shadow-md transition">
                   <h3 class="font-semibold text-lg mb-2 text-blue-800">BCA (All Years)</h3>
-                  <ul class="space-y-2">
-                    <li><a href="/papers/bca-1-programming.html" class="text-blue-600 hover:underline">1st Year: Programming in C</a></li>
-                    <li><a href="/papers/bca-2-database.html" class="text-blue-600 hover:underline">2nd Year: Database Management</a></li>
-                    <li><a href="/papers/bca-3-web.html" class="text-blue-600 hover:underline">3rd Year: Web Technologies</a></li>
-                    <li><a href="/papers/bca-java.html" class="text-blue-600 hover:underline">Java Programming</a></li>
+                  <ul class="space-y-2 text-sm">
+                    <li><a href="/request-papers.html?exam=BCA+Programming+in+C" data-sheet-link="college_bca1_c" class="text-blue-600 hover:underline">1st Year: Programming in C</a></li>
+                    <li><a href="/request-papers.html?exam=BCA+Database+Management" data-sheet-link="college_bca2_dbms" class="text-blue-600 hover:underline">2nd Year: Database Management</a></li>
+                    <li><a href="/request-papers.html?exam=BCA+Web+Technologies" data-sheet-link="college_bca3_web" class="text-blue-600 hover:underline">3rd Year: Web Technologies</a></li>
+                    <li><a href="/request-papers.html?exam=BCA+Java+Programming" data-sheet-link="college_bca_java" class="text-blue-600 hover:underline">Java Programming</a></li>
                   </ul>
                 </div>
               </div>
@@ -276,49 +440,110 @@
 
     <!-- How to Use Section -->
     <section class="py-12 bg-gray-50">
-      <div class="max-w-6xl mx-auto px-4">
-        <h2 class="text-2xl font-bold text-center mb-8 text-blue-800">How to Use These Papers Effectively</h2>
-        
-        <div class="grid md:grid-cols-3 gap-6">
-          <div class="bg-white p-6 rounded-xl shadow">
-            <div class="text-blue-600 text-3xl mb-4">1</div>
-            <h3 class="font-semibold text-lg mb-2">Identify Important Topics</h3>
-            <p class="text-gray-700">Analyze 3-5 years of papers to see which topics are frequently asked.</p>
-          </div>
-          
-          <div class="bg-white p-6 rounded-xl shadow">
-            <div class="text-blue-600 text-3xl mb-4">2</div>
-            <h3 class="font-semibold text-lg mb-2">Practice Under Exam Conditions</h3>
-            <p class="text-gray-700">Solve papers within time limits to improve speed and accuracy.</p>
-          </div>
-          
-          <div class="bg-white p-6 rounded-xl shadow">
-            <div class="text-blue-600 text-3xl mb-4">3</div>
-            <h3 class="font-semibold text-lg mb-2">Compare With Syllabus</h3>
-            <p class="text-gray-700">Check that your preparation covers all syllabus areas mentioned in papers.</p>
+      <div class="max-w-6xl mx-auto px-4 space-y-10">
+        <div>
+          <h2 class="text-2xl font-bold text-center mb-8 text-blue-800">How to Use These Papers Effectively</h2>
+          <div class="grid md:grid-cols-3 gap-6">
+            <div class="bg-white p-6 rounded-xl shadow">
+              <div class="text-blue-600 text-3xl font-bold mb-3">1</div>
+              <h3 class="font-semibold text-lg mb-2">Identify Important Topics</h3>
+              <p class="text-gray-700 text-sm">Analyze 3–5 years of university and entrance papers to spot high-weightage units.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow">
+              <div class="text-blue-600 text-3xl font-bold mb-3">2</div>
+              <h3 class="font-semibold text-lg mb-2">Practice Timed Tests</h3>
+              <p class="text-gray-700 text-sm">Solve entrance papers like the 100-question 2025 JBT set under real exam timers.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow">
+              <div class="text-blue-600 text-3xl font-bold mb-3">3</div>
+              <h3 class="font-semibold text-lg mb-2">Compare With Syllabus</h3>
+              <p class="text-gray-700 text-sm">Cross-check question trends with official HPU, SPU, and HPBOSE syllabus outlines.</p>
+            </div>
           </div>
         </div>
+
+        <div id="college-books-container"></div>
+        <div id="college-support-container"></div>
       </div>
     </section>
 
-    <!-- Footer (Same as your main site) -->
+    <!-- Footer -->
     <div id="footer-placeholder"></div>
-   <!-- Include the component loader -->
-  <script src="/load-components.js"></script>
+    <script src="/load-components.js"></script>
+    <script src="/assets/load-analytics.js"></script>
+    <script src="/assets/sheet-config.js"></script>
+    <script src="/assets/sheet-db.js"></script>
 
-    <!-- Accordion Script -->
+    <!-- Accordion + Live Papers Script -->
     <script>
-      document.querySelectorAll('.accordion-toggle').forEach(button => {
-        button.addEventListener('click', () => {
-          const content = button.nextElementSibling;
-          const icon = button.querySelector('svg');
-          
-          content.classList.toggle('hidden');
-          icon.classList.toggle('rotate-180');
+      (function () {
+        document.querySelectorAll('.accordion-toggle').forEach(function (button) {
+          button.addEventListener('click', function () {
+            var content = button.nextElementSibling;
+            var icon = button.querySelector('svg');
+            content.classList.toggle('hidden');
+            icon.classList.toggle('rotate-180');
+          });
         });
-      });
+
+        var papersData = [];
+        var liveGrid = document.getElementById('college-live-papers');
+        var searchInput = document.getElementById('college-paper-search');
+        var filterSelect = document.getElementById('college-paper-filter');
+
+        function renderCollegePapers() {
+          var q = (searchInput.value || '').trim().toLowerCase();
+          var cat = filterSelect.value;
+          var list = papersData.filter(function (p) {
+            var catOk = (cat === 'all' || p.category === cat);
+            var hay = ((p.title || '') + ' ' + (p.category || '') + ' ' + (p.description || '') + ' ' + (p.year || '')).toLowerCase();
+            var qOk = (!q || hay.indexOf(q) !== -1);
+            return catOk && qOk;
+          });
+
+          if (!list.length) {
+            liveGrid.innerHTML = '<div class="col-span-full text-center text-gray-500 py-6 text-sm">No matching papers found. Try another keyword or <a href="/request-papers.html" class="text-blue-600 underline font-semibold">request a paper</a>.</div>';
+            return;
+          }
+
+          liveGrid.innerHTML = list.map(function (p) {
+            var ext = /^https?:\/\//i.test(p.url || '');
+            return (
+              '<div class="border border-gray-200 rounded-xl p-4 bg-blue-50/40 flex flex-col justify-between hover:shadow transition">' +
+                '<div>' +
+                  '<div class="flex items-center justify-between gap-2 mb-2">' +
+                    '<span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2 py-0.5 rounded-full">' + SheetDB.escapeHtml(p.category || 'Paper') + '</span>' +
+                    (p.year ? '<span class="text-xs font-bold text-gray-500">' + SheetDB.escapeHtml(p.year) + '</span>' : '') +
+                  '</div>' +
+                  '<h3 class="font-bold text-gray-900 text-base mb-1">' + SheetDB.escapeHtml(p.title) + '</h3>' +
+                  '<p class="text-xs text-gray-600 mb-3">' + SheetDB.escapeHtml(p.description || '') + '</p>' +
+                '</div>' +
+                '<a href="' + SheetDB.escapeHtml(p.url || '#') + '"' +
+                  (ext ? ' target="_blank" rel="noopener noreferrer"' : '') +
+                  ' class="inline-block text-center bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-3 rounded-lg text-xs transition">' +
+                  SheetDB.escapeHtml(p.action_label || 'Open Resource') + ' →' +
+                '</a>' +
+              '</div>'
+            );
+          }).join('');
+        }
+
+        searchInput.addEventListener('input', renderCollegePapers);
+        filterSelect.addEventListener('change', renderCollegePapers);
+
+        document.addEventListener('DOMContentLoaded', async function () {
+          var all = await SheetDB.getPapers();
+          // Keep College & Entrance papers in focus on this page
+          papersData = all.filter(function (p) {
+            return p.category === 'College Exams' || p.category === 'Entrance Exams' || p.category === 'Teaching Exams' ||
+              String(p.id || '').indexOf('jbt') !== -1 || String(p.id || '').indexOf('mca') !== -1 || String(p.id || '').indexOf('bed') !== -1;
+          });
+          if (!papersData.length) papersData = all;
+          renderCollegePapers();
+          SheetDB.renderRecommendedBooks('college-books-container', 'all', 'Recommended University & Entrance Exam Books');
+          SheetDB.renderSupportWidget('college-support-container');
+        });
+      })();
     </script>
-  <!-- Load Analytics Dynamically -->
-<script src="/assets/load-analytics.js"></script>
-</body>
+  </body>
 </html>
